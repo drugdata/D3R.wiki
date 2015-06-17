@@ -4,7 +4,7 @@ Welcome to the D3R wiki!
 
 # Current Processing on nif1
 
-## Every Friday at 1 am Pacific Time the following two scripts are run:**
+### Every Friday at 1 am Pacific Time the following two scripts are run:
 
 * **/usr/local/bin/blast-updater.sh**
   This script downloads ftp://ftp.rcsb.org/pub/pdb/derived_data/pdb_seqres.txt.gz
@@ -16,7 +16,7 @@ Welcome to the D3R wiki!
   /data/pdb is then copied to /data/pdb.new and all files are gunzipped.  Once complete /data/pdb.new
   is renamed to /data/pdb.extracted
 
-## Every Saturday at 1 am Pacific Time the following script is run:**
+### Every Saturday at 1 am Pacific Time the following script is run:
 
 * **/usr/local/bin/blast-updater.sh**
   This script creates a directory /data/celpp/<CURRENT YEAR>/dataset.week.<current week #>
