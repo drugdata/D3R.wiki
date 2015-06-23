@@ -20,7 +20,7 @@ Welcome to the D3R wiki!
 
 #### Every Saturday at 1 am Pacific Time the following script is run:
 
-* **/usr/local/bin/blast-updater.sh**
+* **/usr/local/bin/weekly-new-seq-pdb-updater.sh**
 
   This script creates a directory /data/celpp/<CURRENT YEAR>/dataset.week.<current week #>
   bailing if that path exists.  Once created script creates 'start' file and calls wget to download    
