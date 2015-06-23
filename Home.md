@@ -14,15 +14,15 @@ Welcome to the D3R wiki!
 
 * **/usr/local/bin/pdb-data-updater.sh**
   
-  This script performs rsync from rsync.wwpdb.org::ftp_data/structures/divided/pdb/ to /data/pdb.
-  /data/pdb is then copied to /data/pdb.new and all files are gunzipped.  Once complete /data/pdb.new
-  is renamed to /data/pdb.extracted
+  This script performs rsync from rsync.wwpdb.org::ftp_data/structures/divided/pdb/ to **/data/pdb**.
+  **/data/pdb** is then copied to **/data/pdb.new** and all files are gunzipped.  Once complete **/data/pdb.new**
+  is renamed to **/data/pdb.extracted**
 
 #### Every Saturday at 1 am Pacific Time the following script is run:
 
 * **/usr/local/bin/weekly-new-seq-pdb-updater.sh**
 
-  This script creates a directory /data/celpp/<CURRENT YEAR>/dataset.week.<current week #>
+  This script creates a directory **/data/celpp/CURRENT YEAR/dataset.week.current week #**
   bailing if that path exists.  Once created script creates 'start' file and calls wget to download    
   http://www.wwpdb.org/files/new_release_structure_sequence.tsv
   and
