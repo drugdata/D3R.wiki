@@ -22,8 +22,8 @@ Welcome to the D3R wiki!
 
 * **/usr/local/bin/weekly-new-seq-pdb-updater.sh**
 
-  This script creates a directory **/data/celpp/CURRENT YEAR/dataset.week.current week #**
-  bailing if that path exists.  Once created script creates 'start' file and calls wget to download    
+  This script creates a directory **/data/celpp/CURRENT YEAR/dataset.week.current week # **
+  bailing if that path exists.  Once created script creates **'start'** file and calls wget to download    
   http://www.wwpdb.org/files/new_release_structure_sequence.tsv
   and
   http://www.wwpdb.org/files/new_release_structure_nonpolymer.tsv
