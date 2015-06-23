@@ -9,8 +9,8 @@ Welcome to the D3R wiki!
 * **/usr/local/bin/blast-updater.sh**
   
   This script downloads ftp://ftp.rcsb.org/pub/pdb/derived_data/pdb_seqres.txt.gz
-  unzipps it and invokes makeblastdb dumping results in /data/blast-output/current which is a symlink
-  to /data/blast-output/pdb_seqres_blast.<seconds since epoch>
+  unzipps it and invokes makeblastdb dumping results in **/data/blast-output/current** which is a symlink
+  to **/data/blast-output/pdb_seqres_blast.<seconds since epoch>**
 
 * **/usr/local/bin/pdb-data-updater.sh**
   
@@ -27,6 +27,6 @@ Welcome to the D3R wiki!
   http://www.wwpdb.org/files/new_release_structure_sequence.tsv
   and
   http://www.wwpdb.org/files/new_release_structure_nonpolymer.tsv
-  Once done 'start' file is removed and 'complete' file is created if successful
+  Once done **'start'** file is removed and **'complete'** file is created if successful
   
   
