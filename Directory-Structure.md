@@ -14,6 +14,6 @@ The directory **/data** contains CELPP weekly processing and analysis.
 **pdb-extracted/**
    Unzipped version of **pdb/** folder.  Every week this folder gets replaced.
 
-**celpp/**
+**[celpp/](CELPP-Directory-Structure)**
    Where the blastnfilter, docking, and scoring of newest data into pdb is
    done.
