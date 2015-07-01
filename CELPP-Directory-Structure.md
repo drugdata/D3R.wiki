@@ -17,9 +17,10 @@ Directory Structure
 ===================
 
 The directory structure is as follows:
-``
-<year>/dataset.week.#/stage.#.<task>
-``
+
+\<year\>/dataset.week.#/stage.#.\<task\>
+
+
 <year>
    This will be 4 digit year ie 2015
 
