@@ -35,6 +35,7 @@ Basically each stage.#.<task> folder is the output of a processing
 step.  The <task> defines is the label for the task and the # is the 
 step in the overall flow of processing.  The current flow of processing 
 is as follows:
+```Bash
                       ---------------------
                      |  stage.1.dataimport |
                       ---------------------
@@ -53,7 +54,7 @@ is as follows:
             ----------------------    --------------------------
            | stage.4.fred.scoring |  | stage.4.surflex.scoring* |
             ----------------------    --------------------------
-
+```
 * May not be implemented, but shows structure can support multiple
   algorithms.
 
