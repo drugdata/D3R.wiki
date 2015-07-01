@@ -1,6 +1,3 @@
-Directory Structure
-===================
-
 The directory **/data** contains CELPP weekly processing and analysis.
 
 #### blast-output/
