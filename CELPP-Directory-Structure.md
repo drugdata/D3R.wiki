@@ -18,16 +18,16 @@ Directory Structure
 
 The directory structure is as follows:
 
-\<year\>/dataset.week.#/stage.#.\<task\>
+**\<year\>/dataset.week.#/stage.#.\<task\>**
 
 
-<year>
+**\<year\>**
    This will be 4 digit year ie 2015
 
-dataset.week.#/
+**dataset.week.#/**
    The # is week of year (1-52) ie 1 for first week of year.
 
-stage.#.<task>/
+**stage.#.\<task\>/**
    The # will be a numeric value 1+ ie (1,2,3...) and task
    will be the operation performed.  Currently supported tasks are
    dataimport, blastnfilter, fred, and fred.scoring
@@ -59,19 +59,19 @@ is as follows:
 * May not be implemented, but shows structure can support multiple
   algorithms.
 
-stage.1.dataimport/
+**stage.1.dataimport/**
     The cron script /usr/local/bin/weekly-new-seq-pdb-updater.sh
     runs 6am on saturday and creates this folder and dumps in the
     new sequences from wwpdb.org site.
 
-stage.2.blastnfilter/
+**stage.2.blastnfilter/**
     Output in here is result of Rob's python script to blast new 
     sequences against pdb for high matches.
 
-stage.3.fred/
+**stage.3.fred/**
     Output of running fred on results from stage.2.blastnfilter
 
-stage.4.fred.scoring/
+**stage.4.fred.scoring/**
     Output of runnning scoring scripts on fred output stage.3.fred 
 
 In all the steps above when the process starts a "start" file should 
