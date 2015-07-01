@@ -1,4 +1,4 @@
-This directory contains the weekly CELPP runs
+``This directory contains the weekly CELPP runs
 which involve the additions of sequence(s) to 
 the WWPDB (http://www.wwpdb.org/download/downloads)
 namely the new_release_structure_sequence.tsv and
@@ -18,7 +18,7 @@ Directory Structure
 
 The directory structure is as follows:
 
-<year>/dataset.week.#/stage.#.<task>
+``<year>/dataset.week.#/stage.#.<task>
 
 <year>
    This will be 4 digit year ie 2015
