@@ -29,7 +29,6 @@ Welcome to the D3R wiki!
   http://www.wwpdb.org/files/new_release_structure_nonpolymer.tsv
   Once done **'start'** file is removed and **'complete'** file is created if successful
   
-# Directory structure
   
 CELPP Data Directory
 ====================
