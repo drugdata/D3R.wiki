@@ -1,4 +1,6 @@
-celpprunner.py is a commandline tool that is part of this source tree.  
+celpprunner.py is a commandline tool to run last 3 stages of CELPP processing pipeline.
+
+Documentation from calling **celpprunner.py -h**:
 
     usage: celpprunner.py [-h] [--blastdir BLASTDIR] [--email EMAIL] --stage
                           {blast,dock,score} --blastnfilter BLASTNFILTER
