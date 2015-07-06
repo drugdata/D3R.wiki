@@ -33,3 +33,19 @@
    operation.  The output of this operation will be written to 
    **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.2.blastnfilter**
 
+#### NOT IMPLEMENTED -- Every 4 hours following script is run:
+
+* **to be decided**
+
+   This script invokes **celpprunner.py** with **--stage dock** flag to run the docking
+   operations (currently only **fred**) writing the results to:
+   **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.3.fred**
+
+#### NOT IMPLEMENTED -- Every 4 hours following script is run:
+
+* **to be decided**
+
+   This script invokes **celpprunner.py** with **--stage score** flag to run the scoring
+   operations (currently only **fred**) writing the results to:
+   **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.4.fred.scoring**
+
