@@ -24,3 +24,12 @@
   and
   http://www.wwpdb.org/files/new_release_structure_nonpolymer.tsv
   Once done **'start'** file is removed and **'complete'** file is created if successful
+
+#### NOT IMPLEMENTED -- Every Saturday at 4 am Pacific Time the following script is run:
+
+* **to be decided**
+
+   This script invokes **celpprunner.py** with **--stage blast** flag to run the **blastnfilter**
+   operation.  The output of this operation will be written to 
+   **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.2.blastnfilter**
+
