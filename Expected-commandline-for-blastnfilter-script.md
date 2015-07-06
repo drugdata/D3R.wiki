@@ -1,12 +1,12 @@
 This is the commandline that will be passed to the **blastnfilter** script by **celpprunner.py**.  The following will be set with the following values:
 
-* --nonpolymertsv \<value\>
+#### --nonpolymertsv \<value\>
 The **\<value\>** will be set to the full path to the **new_release_structure_nonpolymer.tsv** file
 
-* --sequencetsv \<value\>
+#### --sequencetsv \<value\>
 The **\<value\>** will be set to the full path to the **new_release_structure_sequence.tsv** file
 
-* --outdir \<value\>
+#### --outdir \<value\>
 The **\<value\>** will be a full directory path where output from **blastnfilter** should be written
 
 ### Example
