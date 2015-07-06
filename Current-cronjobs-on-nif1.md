@@ -1,4 +1,4 @@
-# Current Processing on nif1
+# Current cronjobs on nif1
 
 #### Every Friday at 1 am Pacific Time the following two scripts are run:
 
