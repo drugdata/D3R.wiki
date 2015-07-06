@@ -6,12 +6,17 @@ The **\<value\>** will be set to the full path to the **new_release_structure_no
 #### --sequencetsv \<value\>
 The **\<value\>** will be set to the full path to the **new_release_structure_sequence.tsv** file
 
+#### --pdbblastdb \<value\>
+The **\<value\>** will be set to output directory of pdb blast database (/data/blast-output/current on nif1
+which contains pdb_db.phr, pdb_db.pin, pdb_db.psq, pdb_seqres.txt files)
+
 #### --outdir \<value\>
 The **\<value\>** will be a full directory path where output from **blastnfilter** should be written
 
 ### Example
 ```Bash
-<script> --nonpolymertsv /data/2015/dataset.week.1/stage.1.dataimport/new_release_structure_nonpolymer.tsv \ 
---sequencetsv /data/2015/dataset.week.1/stage.1.dataimport/new_release_structure_sequence.tsv \
---outdir /data/2015/dataset.week.1/stage.2.blastnfilter
+<script> --nonpolymertsv /data/celpp/2015/dataset.week.1/stage.1.dataimport/new_release_structure_nonpolymer.tsv \ 
+--sequencetsv /data/celpp/2015/dataset.week.1/stage.1.dataimport/new_release_structure_sequence.tsv \
+--pdbblastdb /data/blast-output/current
+--outdir /data/celpp/2015/dataset.week.1/stage.2.blastnfilter
 ```
