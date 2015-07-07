@@ -63,6 +63,6 @@ The tag should be visible from github now.  If not something is wrong.
 
 # Running bamboo plan
 
-1) Click **Run** button in the upper right corner of screen and select **Run plan**
-2) If all goes well the plan will succeed and the new version will be deployed to nif1. 
-3) To verify deploy log onto nif1 and run **celpprunner.py --version** The version number should match the tag minus the **v**
+1. Click **Run** button in the upper right corner of screen and select **Run plan**
+1. If all goes well the plan will succeed and the new version will be deployed to nif1. 
+1. To verify deploy log onto nif1 and run **celpprunner.py --version** The version number should match the tag minus the **v**
