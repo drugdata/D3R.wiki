@@ -56,10 +56,10 @@ The tag should be visible from github now.  If not something is wrong.
 
 # Updating bamboo plan
 
-1) Under D3R project click on the **D3R Prod Deploy** plan.  
-2) Click on the **Actions** link and select **Configure plan** 
-3) Click on **Source repositories** tab and click on **Git** link just above **Add repository** button
-4) Adjust **Branch** field to new tag committed and click **Save repository** button
+1. Under D3R project click on the **D3R Prod Deploy** plan.  
+1. Click on the **Actions** link and select **Configure plan** 
+1. Click on **Source repositories** tab and click on **Git** link just above **Add repository** button
+1. Adjust **Branch** field to new tag committed and click **Save repository** button
 
 # Running bamboo plan
 
