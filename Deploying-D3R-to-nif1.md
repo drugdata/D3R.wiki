@@ -43,13 +43,26 @@ Now tag source with version:
 git tag -a v0.4.0 -m 'Information describing release'
 ```
 
-Don't worry if you screw up you can add commit more changes, push those changes and then perform **git tag** adding -f flag for change the tag (WARNING: don't do this if you have already deployed the app)
+Don't worry if you screw up you can add commit more changes, push those changes and then perform **git tag** adding -f flag for change the tag (Warning: don't do this if you have pushed the tag which is the next step)
+
+Push the tag to github:
+
+```Bash
+git push origin v0.4.0
+```
+
+The tag should be visible from github now.  If not something is wrong.
 
 
 # Updating bamboo plan
 
 1) Under D3R project click on the **D3R Prod Deploy** plan.  
 2) Click on the **Actions** link and select **Configure plan** 
-3) 
+3) Click on **Source repositories** tab and click on **Git** link just above **Add repository** button
+4) Adjust **Branch** field to new tag committed and click **Save repository** button
 
 # Running bamboo plan
+
+1) Click **Run** button in the upper right corner of screen and select **Run plan**
+2) If all goes well the plan will succeed and the new version will be deployed to nif1. 
+3) To verify deploy log onto nif1 and run **celpprunner.py --version** The version number should match the tag minus the **v**
