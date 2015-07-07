@@ -27,6 +27,64 @@ To run unit tests on currently installed version of python
 make test
 ```
 
+**Example**
+```Bash
+$ make test
+python setup.py test
+running test
+running egg_info
+writing requirements to d3r.egg-info/requires.txt
+writing d3r.egg-info/PKG-INFO
+writing top-level names to d3r.egg-info/top_level.txt
+writing dependency_links to d3r.egg-info/dependency_links.txt
+reading manifest file 'd3r.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no previously-included files matching '__pycache__' found under directory '*'
+writing manifest file 'd3r.egg-info/SOURCES.txt'
+running build_ext
+test_BlastNFilterTask (tests.test_task.TestD3rTask) ... ok
+test_BlastNFilterTask_can_run (tests.test_task.TestD3rTask) ... No handlers could be found for logger "d3r.task"
+ok
+test_BlastNFilterTask_run_with_can_run_already_set_false (tests.test_task.TestD3rTask) ... ok
+test_BlastNFilterTask_run_with_error (tests.test_task.TestD3rTask) ... ok
+test_BlastNFilterTask_run_with_exception (tests.test_task.TestD3rTask) ... ok
+test_BlastNFilterTask_run_with_success (tests.test_task.TestD3rTask) ... ok
+test_BlastNFilterTask_update_status_from_filesystem (tests.test_task.TestD3rTask) ... ok
+test_D3RTask (tests.test_task.TestD3rTask) ... ok
+test_D3RTask_build_from_address (tests.test_task.TestD3rTask) ... ok
+test_D3RTask_can_run (tests.test_task.TestD3rTask) ... ok
+test_D3RTask_create_dir (tests.test_task.TestD3rTask) ... ok
+test_D3RTask_end (tests.test_task.TestD3rTask) ... ok
+test_D3RTask_get_dir (tests.test_task.TestD3rTask) ... ok
+test_D3RTask_get_smtp_server (tests.test_task.TestD3rTask) ... ok
+test_D3RTask_run (tests.test_task.TestD3rTask) ... ok
+test_D3RTask_start (tests.test_task.TestD3rTask) ... ok
+test_D3RTask_update_status_from_filesystem (tests.test_task.TestD3rTask) ... ok
+test_D3RTask_write_to_file (tests.test_task.TestD3rTask) ... ok
+test_DataImportTask_get_nonpolymer_tsv (tests.test_task.TestD3rTask) ... ok
+test_DataImportTask_get_sequence_tsv (tests.test_task.TestD3rTask) ... ok
+test_DataImportTask_update_status_from_filesystem (tests.test_task.TestD3rTask) ... ok
+test_MakeBlastDBTask (tests.test_task.TestD3rTask) ... ok
+test_get_dir_name (tests.test_task.TestD3rTask) ... ok
+test_find_latest_weekly_dataset (tests.test_util.TestUtil) ... ok
+test_find_latest_year (tests.test_util.TestUtil) ... ok
+test_get_lock (tests.test_celpprunner.TestCelppRunner) ... ok
+test_parse_arguments (tests.test_celpprunner.TestCelppRunner) ... ok
+test_run_stage_blast (tests.test_celpprunner.TestCelppRunner) ... ok
+test_run_stage_blast_data_import_missing (tests.test_celpprunner.TestCelppRunner) ... ok
+test_run_stage_blast_has_error (tests.test_celpprunner.TestCelppRunner) ... ok
+test_run_stage_dock (tests.test_celpprunner.TestCelppRunner) ... ok
+test_run_stage_no_weekly_datasetfound (tests.test_celpprunner.TestCelppRunner) ... ok
+test_run_stage_score (tests.test_celpprunner.TestCelppRunner) ... ok
+test_setup_logging (tests.test_celpprunner.TestCelppRunner) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.055s
+
+OK
+
+```
+
 To run unit tests on multiple versions of python.  This requires **tox** be installed
 ```Bash
 make test-all
