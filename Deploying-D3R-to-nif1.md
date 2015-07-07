@@ -48,4 +48,8 @@ Don't worry if you screw up you can add commit more changes, push those changes 
 
 # Updating bamboo plan
 
+1) Under D3R project click on the **D3R Prod Deploy** plan.  
+2) Click on the **Actions** link and select **Configure plan** 
+3) 
+
 # Running bamboo plan
