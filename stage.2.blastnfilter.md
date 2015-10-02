@@ -1,10 +1,10 @@
 [blast]: http://blast.ncbi.nlm.nih.gov/Blast.cgi
 [d3r]: https://github.com/nbcrrolls/D3R
 
-In this stage candidate molecules are filtered via [blast][blast] by the program **blastnfilter.py** found in the [D3R source tree][d3r].  
+
+In this stage candidate molecules are filtered via [blast][blast] by the [blastnfilter.py](blastnfilter.py) script.  Upon successful completion [postanalysis.py](postanalysis.py) is then run.
 
 The output is put in **stage.2.blastnfilter** directory. 
-
 
 **Example output files in stage.2.blastnfilter after completed run**
 
