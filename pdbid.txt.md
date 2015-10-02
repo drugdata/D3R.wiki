@@ -19,7 +19,7 @@
 * **apo** -- The PDBID of the highest resolution apo, or unbound, blast hit.
 
 
-**Example:**
+**Example 4za4.txt:**
 
 ```Bash
 query, 4za4
