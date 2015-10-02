@@ -8,4 +8,10 @@ This wiki describes the D3R system and software
 
 [Developer Topics](Developer-topics)
 
+#### D3R scripts
+
 [celpprunner.py](celpprunner.py)
+
+[blastnfilter.py](blastnfilter.py)
+
+[postanalysis.py](postanalysis.py)
