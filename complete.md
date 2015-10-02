@@ -1,0 +1,1 @@
+**complete** file is created by [celpprunner.py](celpprunner.py) after the completion of successful processing of a stage.  If processing fails or does not finish this file is not created, but the [error](error) may be generated.
