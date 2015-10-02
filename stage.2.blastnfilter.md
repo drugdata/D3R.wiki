@@ -18,7 +18,7 @@ The output is put in **stage.2.blastnfilter** directory.
                          .
                          .
     
-### Breakdown of files output from blastnfilter.py
+#### Breakdown of files output from blastnfilter.py
 
 [summary.txt](summary.txt)
 
