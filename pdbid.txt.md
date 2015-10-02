@@ -1,6 +1,8 @@
 [pdbid]: http://www.rcsb.org/pdb/staticHelp.do?p=help/advancedsearch/pdbIDs.html
 [inchi]: https://en.wikipedia.org/wiki/International_Chemical_Identifier
 [mcss]: http://strcomp.protein.osaka-u.ac.jp/kcombu/doc/README_mcs.html
+[pdb]: https://en.wikipedia.org/wiki/Protein_Data_Bank
+
 **\<PDBID\>.txt** contains the following information about the [PDBID][pdbid]
 
 
@@ -8,7 +10,7 @@
 
 * **ph** -- The crystalazation pH. Used to prepare structures for docking.
 
-* **ligand** -- The PDB resname of the query ligand
+* **ligand** -- The [PDB][pdb] resname of the query ligand
 
 * **inchi** -- The [inchi][inchi] string of the query ligand
 
