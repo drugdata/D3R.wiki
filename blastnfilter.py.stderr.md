@@ -1,1 +1,1 @@
-**blastnfilter.py.stderr** will contain any standard error output received by [celpprunnery.py](celpprunner.py) from [blastnfilter.py](blastnfilter.py) script.
+**blastnfilter.py.stderr** will contain any data sent to standard error from [blastnfilter.py](blastnfilter.py) script when invoked by [celpprunner.py](celpprunner.py).
