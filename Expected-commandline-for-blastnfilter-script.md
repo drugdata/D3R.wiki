@@ -10,6 +10,9 @@ The **\<value\>** will be set to the full path to the **new_release_structure_se
 The **\<value\>** will be set to output directory of pdb blast database (/data/blast-output/current on nif1
 which contains pdb_db.phr, pdb_db.pin, pdb_db.psq, pdb_seqres.txt files)
 
+#### --compinchi \<value\>
+The **\<value\>** will be set to the **Compinchi-inch.ich** file that is downloaded into **stage.1.compinchi** by **celpprunner.py** **import** task
+
 #### --outdir \<value\>
 The **\<value\>** will be a full directory path where output from **blastnfilter** should be written
 
