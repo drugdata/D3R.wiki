@@ -1,0 +1,1 @@
+This document describes the structure of the challenge upload zip files. 
