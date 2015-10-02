@@ -1,6 +1,6 @@
 [pdbid]: http://www.rcsb.org/pdb/staticHelp.do?p=help/advancedsearch/pdbIDs.html
 [inchi]: https://en.wikipedia.org/wiki/International_Chemical_Identifier
-
+[mcss]: http://strcomp.protein.osaka-u.ac.jp/kcombu/doc/README_mcs.html
 **\<PDBID\>.txt** contains the following information about the [PDBID][pdbid]
 
 
@@ -12,9 +12,9 @@
 
 * **inchi** -- The [inchi][inchi] string of the query ligand
 
-* **largest** -- The [PDBID][pdbid] of the hit that contains the ligand with the largest maximum common substructure (MCSS) to the query ligand
+* **largest** -- The [PDBID][pdbid] of the hit that contains the ligand with the largest maximum common substructure ([MCSS][mcss]) to the query ligand
 
-* **smallest** -- The [PDBID][pdbid] of the hit that contains the ligand with the smallest MCSS to the query ligand
+* **smallest** -- The [PDBID][pdbid] of the hit that contains the ligand with the smallest [MCSS][mcss] to the query ligand
 
 * **holo** -- The [PDBID][pdbid] of the highest resolution holo, or ligand bound, blast hit.
 
