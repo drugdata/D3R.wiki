@@ -57,4 +57,44 @@ Query ID: 3wy4|Sequence count: 1|Dock count: 0
 Status: Discarded
 Reason: No dockable ligands bound
 Chain_1: Length = 538
+
+Query ID: 4za4|Sequence count: 1|Dock count: 1
+Chain_1: Length = 508
+Ligand: 4LU
+
+  Hit ID: 4zab|Sequence count: 1|Chain count: 1|Dock count: 3
+  Status: Elected for docking
+  Reason: The BLAST hit is bound to the ligand with the largest maximum common substructure
+  Chain_A_1:  Length = 508|%identity = 1.0 (with Chain_1)|%coverage = 1.0 (with Chain_1)
+  Ligand: 4LU|MCSS size: 39 (with 4LU)
+  Ligand: FZZ|MCSS size: 39 (with 4LU)
+  Ligand: 4LW
+  Method: x-ray diffraction|Resolution: 1.16
+
+  Hit ID: 4zaa|Sequence count: 1|Chain count: 1|Dock count: 3
+  Status: Elected for docking
+  Reason: The BLAST hit is bound to the ligand with the largest maximum common substructure
+  Reason: The BLAST hit is bound to the ligand with the smallest maximum common substructure
+  Chain_A_1:  Length = 508|%identity = 1.0 (with Chain_1)|%coverage = 1.0 (with Chain_1)
+  Ligand: 4LU|MCSS size: 39 (with 4LU)
+  Ligand: FZZ|MCSS size: 39 (with 4LU)
+  Ligand: 4M4|MCSS size: 7 (with 4LU)
+  Method: x-ray diffraction|Resolution: 1.24
+
+  Hit ID: 4za9|Sequence count: 1|Chain count: 1|Dock count: 1
+  Status: Elected for docking
+  Reason: The BLAST hit is the highest resolution holo structure
+  Reason: The BLAST hit is bound to the ligand with the largest maximum common substructure
+  Chain_A_1:  Length = 508|%identity = 1.0 (with Chain_1)|%coverage = 1.0 (with Chain_1)
+  Ligand: 4MJ|MCSS size: 39 (with 4LU)
+  Method: x-ray diffraction|Resolution: 1.01
+
+  Hit ID: 4za8|Sequence count: 1|Chain count: 1|Dock count: 3
+  Status: Elected for docking
+  Reason: The BLAST hit is bound to the ligand with the largest maximum common substructure
+  Chain_A_1:  Length = 508|%identity = 1.0 (with Chain_1)|%coverage = 1.0 (with Chain_1)
+  Ligand: 4LU|MCSS size: 39 (with 4LU)
+  Ligand: FZZ|MCSS size: 39 (with 4LU)
+  Ligand: F5C
+  Method: x-ray diffraction|Resolution: 1.06
 ```
