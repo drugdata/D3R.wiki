@@ -9,7 +9,9 @@ Before deploy verify code is working by invoking:
 ````
 All tests should pass
 
-# Committing code and tagging
+# Committing code and tagging for RELEASE
+
+**NOTE: THESE INSTRUCTIONS ARE FOR DOING A RELEASE ONLY AND NOT FOR REGULAR COMMITS**
 
 Before doing a release, the code must be assigned a new version, committed to github, and tagged in the github repo.  
 
