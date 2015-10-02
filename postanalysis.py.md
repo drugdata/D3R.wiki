@@ -1,5 +1,5 @@
 
-**postanalysis.py** analyzes the results from [blastnfilter.py](blastnfilter.py) to generate an [dockable.xlsx](excel summary file). 
+**postanalysis.py** analyzes the results from [blastnfilter.py](blastnfilter.py) to generate an [excel summary file](dockable.xlsx). 
 
 **Usage**
 ```BASH
