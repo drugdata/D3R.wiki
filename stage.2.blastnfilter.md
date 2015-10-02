@@ -1,9 +1,24 @@
+[blast]: http://blast.ncbi.nlm.nih.gov/Blast.cgi
+[d3r]: https://github.com/nbcrrolls/D3R
 Stage 2 Blastnfilter
 ====================
 
+In this stage candidate molecules are filtered via [blast][blast] by the program **blastnfilter.py** contained within the [D3R][d3r source tree].  When run the following output files are written:
+
+### summary.txt
+
+### blastnfilter.log
+
+
+### <pdbid>.txt files
+
+
+# OLD output
 In this stage candidate molecules are filtered via blast.  
 
 The output is put in **stage.2.blastnfilter** directory.  The output consists of one or more **(NAME).csv** files where **(NAME)** is the name of the molecule.  
+
+# OLD output
 
 ### Example (NAME).csv in case below 4use.csv
 
