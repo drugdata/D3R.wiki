@@ -1,3 +1,4 @@
+[flake]: https://flake8.readthedocs.org/en/2.4.1
 # Building D3R
 
 D3R uses a **Makefile** to handle the tasks of building D3R.
@@ -92,7 +93,7 @@ make test-all
 
 # Verifying D3R matches coding conventions
 
-A **make** target **lint** is setup to verify the code adheres to standard python conventions.  
+There is a **make** target named **lint**  setup to verify the code adheres to standard python conventions.  This target requires [flake8][flake] python package to be installed.
 
 To check code is compliant run the following:
 
