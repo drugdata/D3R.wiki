@@ -1,4 +1,4 @@
-This is the commandline that will be passed to the **blastnfilter** script by **celpprunner.py**.  The following will be set with the following values:
+This is the commandline that will be passed to the **blastnfilter** script by [celpprunner.py](celpprunner.py).  The following will be set with the following values:
 
 #### --nonpolymertsv \<value\>
 The **\<value\>** will be set to the full path to the **new_release_structure_nonpolymer.tsv** file
