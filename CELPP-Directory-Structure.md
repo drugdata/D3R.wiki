@@ -28,11 +28,11 @@ The directory structure is as follows:
 Basically each **stage.#.\<task\>** folder is the output of a processing step.  The \<task\> defines is the label for the task and the # is the step in the overall flow of processing.  The current flow of processing is as follows:
 
 ```Bash
-                      ---------------------
-                     |  stage.1.dataimport |
-                      ---------------------
-                                ||
-                                \/
+           ---------------------   -------------------
+          |  stage.1.dataimport | | stage.1.compinchi |
+           ---------------------   -------------------
+                      ||                ||
+                      \/                \/
                      -----------------------
                     |  stage.2.blastnfilter |
                      -----------------------
@@ -52,6 +52,9 @@ Basically each **stage.#.\<task\>** folder is the output of a processing step.  
 
 #### stage.1.dataimport/
 * The cron script /usr/local/bin/weekly-new-seq-pdb-updater.sh runs 6am on saturday and creates this folder and dumps in the new sequences from wwpdb.org site.
+
+#### stage.1.compinchi/
+* Run by celpprunner.py import --stage as a cron every Friday night at 830pm.  In this directory is the download of Components-inchi.ich file from http://ligand-expo.rcsb.org/dictionaries/Components-inchi.ich
 
 #### [stage.2.blastnfilter/](stage.2.blastnfilter)
 * Output in here is result of Rob's python script to blast new sequences against pdb for high matches.
