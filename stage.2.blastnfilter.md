@@ -15,6 +15,9 @@ The output is put in **stage.2.blastnfilter** directory.
                          blastnfilter.py.stdout
                          summary.txt
                          blastnfilter.log
+                         dockable.xslx
+                         postanalysis.py.stderr
+                         postanalysis.py.stdout
                          4qp3.txt
                          5czy.txt
                          .
