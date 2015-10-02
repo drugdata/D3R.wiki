@@ -1,4 +1,6 @@
 [pdbid]: http://www.rcsb.org/pdb/staticHelp.do?p=help/advancedsearch/pdbIDs.html
+[inchi]: https://en.wikipedia.org/wiki/International_Chemical_Identifier
+
 **\<PDBID\>.txt** contains the following information about the [PDBID][pdbid]
 
 
@@ -8,15 +10,15 @@
 
 * **ligand** -- The PDB resname of the query ligand
 
-* **inchi** -- The inchi string of the query ligand
+* **inchi** -- The [inchi][inchi] string of the query ligand
 
-* **largest** -- The PDBID of the hit that contains the ligand with the largest maximum common substructure (MCSS) to the query ligand
+* **largest** -- The [PDBID][pdbid] of the hit that contains the ligand with the largest maximum common substructure (MCSS) to the query ligand
 
-* **smallest** -- The PDBID of the hit that contains the ligand with the smallest MCSS to the query ligand
+* **smallest** -- The [PDBID][pdbid] of the hit that contains the ligand with the smallest MCSS to the query ligand
 
-* **holo** -- The PDBID of the highest resolution holo, or ligand bound, blast hit.
+* **holo** -- The [PDBID][pdbid] of the highest resolution holo, or ligand bound, blast hit.
 
-* **apo** -- The PDBID of the highest resolution apo, or unbound, blast hit.
+* **apo** -- The [PDBID][pdbid] of the highest resolution apo, or unbound, blast hit.
 
 
 **Example 4za4.txt:**
