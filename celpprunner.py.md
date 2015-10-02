@@ -1,4 +1,4 @@
-celpprunner.py is a commandline tool to run last 3 stages of CELPP processing pipeline.
+**celpprunner.py** is a commandline tool to run last 3 stages of CELPP processing pipeline.
 
 Documentation from calling **celpprunner.py -h**:
 
