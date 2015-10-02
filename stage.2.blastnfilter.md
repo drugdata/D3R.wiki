@@ -18,7 +18,7 @@ The output is put in **stage.2.blastnfilter** directory.
                          .
                          .
     
-
+(summary.txt)
 
 ### blastnfilter.log
 
