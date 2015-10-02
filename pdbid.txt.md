@@ -6,7 +6,7 @@
 
 **Format:**
 
-* **ph** -- The crystalazation pH (from the pH tsv files we're now pulling down). Used to prepare structures for docking.
+* **ph** -- The crystalazation pH. Used to prepare structures for docking.
 
 * **ligand** -- The PDB resname of the query ligand
 
