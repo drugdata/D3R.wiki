@@ -26,4 +26,4 @@ usage: blastnfilter --nonpolymertsv --sequencetsv --pdbblastdb --compinchi --cry
 
 [blastnfilter.log](blastnfilter.log)
 
-### NAME.txt files
+Zero or more [pdbid.txt](pdbid.txt)
