@@ -91,7 +91,7 @@ To run unit tests on multiple versions of python.  This requires **tox** be inst
 make test-all
 ```
 
-# Verifying D3R matches coding conventions
+# Coding conventions
 
 There is a **make** target named **lint**  setup to verify the code adheres to standard python conventions.  This target requires [flake8][flake] python package to be installed.
 
