@@ -22,9 +22,9 @@ The output is put in **stage.2.blastnfilter** directory.
 
 #### Breakdown of files in stage.2.blastnfilter
     
-[start](start.txt)
+[start](start)
 
-[complete](complete.txt)
+[complete](complete)
 
 [blastnfilter.py.stderr](blastnfilter.py.stderr)
 
