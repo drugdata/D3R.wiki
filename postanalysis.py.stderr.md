@@ -1,1 +1,1 @@
-**postanalysis.py.stderr** will contain any standard error received by [postanalysis.py](postanalysis.py) from [postanalysis.py](postanalysis.py) script.
+**postanalysis.py.stderr** will contain any data sent to standard error from [postanalysis.py](postanalysis.py) script when invoked by [celpprunner.py](celpprunner.py).
