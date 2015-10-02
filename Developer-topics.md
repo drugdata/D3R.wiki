@@ -90,6 +90,30 @@ To run unit tests on multiple versions of python.  This requires **tox** be inst
 make test-all
 ```
 
+# Verifying D3R matches coding conventions
+
+A **make** target **lint** is setup to verify the code adheres to standard python conventions.  
+
+To check code is compliant run the following:
+
+```Bash
+make lint
+```
+
+The above command will output all the problems found.
+
+**Example:**
+```Bash
+make lint
+flake8 d3r tests
+d3r/blastnfilter.py:9:1: E302 expected 2 blank lines, found 1
+d3r/blast/parse_alignment.py:3:1: F401 'Hit' imported but unused
+d3r/blast/parse_alignment.py:5:1: E302 expected 2 blank lines, found 1
+d3r/blast/parse_alignment.py:7:80: E501 line too long (111 > 79 characters)
+d3r/blast/parse_alignment.py:8:80: E501 line too long (114 > 79 characters)
+d3r/blast/parse_alignment.py:9:80: E501 line too long (100 > 79 characters)
+```
+
 # Deploying D3R
 
 To make a wheel file that can be installed on another machine with **pip install** run:
