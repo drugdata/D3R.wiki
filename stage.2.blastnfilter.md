@@ -1,7 +1,5 @@
 [blast]: http://blast.ncbi.nlm.nih.gov/Blast.cgi
 [d3r]: https://github.com/nbcrrolls/D3R
-Stage 2 Blastnfilter
-====================
 
 In this stage candidate molecules are filtered via [blast][blast] by the program **blastnfilter.py** found in the [D3R source tree][d3r].  
 
