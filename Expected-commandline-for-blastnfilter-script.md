@@ -21,7 +21,8 @@ The **\<value\>** will be a full directory path where output from **blastnfilter
 
 ### Example
 ```Bash
-<script> --nonpolymertsv /data/celpp/2015/dataset.week.1/stage.1.dataimport/new_release_structure_nonpolymer.tsv \ 
+blastnfilter.py \
+--nonpolymertsv /data/celpp/2015/dataset.week.1/stage.1.dataimport/new_release_structure_nonpolymer.tsv \ 
 --sequencetsv /data/celpp/2015/dataset.week.1/stage.1.dataimport/new_release_structure_sequence.tsv \
 --pdbblastdb /data/blast-output/current
 --compinchi /data/celp/2015/dataset.week.1/stage.1.compinchi/Compinchi-inch.ich \
