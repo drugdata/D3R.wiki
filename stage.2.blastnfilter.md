@@ -24,7 +24,7 @@ The output is put in **stage.2.blastnfilter** directory.
     
 [start](start)
 
-[complete](complete)
+[complete](complete) **OR** [error](error)
 
 [blastnfilter.py.stderr](blastnfilter.py.stderr)
 
