@@ -1,5 +1,5 @@
 [pdbid]: http://www.rcsb.org/pdb/staticHelp.do?p=help/advancedsearch/pdbIDs.html
-**\<PDBID\>.inchi** contains the following information about the [PDBID][pdbid]
+**\<PDBID\>.txt** contains the following information about the [PDBID][pdbid]
 
 **Example:**
 
