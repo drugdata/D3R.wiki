@@ -31,8 +31,10 @@
 
 * **celpprunner.py**
 
-   **celpprunner.py** is run with **--stage blast** flag to run the **blastnfilter**
-   operation.  The output of this operation will be written to 
+   **celpprunner.py** is run with **--stage import,blast** flag to run the **import & blastnfilter**
+   operations.  The output of this operation will be written to 
+   **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.1.compinchi**
+   AND
    **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.2.blastnfilter**
 
 #### NOT IMPLEMENTED -- Every 4 hours following script is run:
