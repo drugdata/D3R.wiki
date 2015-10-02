@@ -2,14 +2,16 @@ celpprunner.py is a commandline tool to run last 3 stages of CELPP processing pi
 
 Documentation from calling **celpprunner.py -h**:
 
-    usage: celpprunner.py [-h] [--blastdir BLASTDIR] [--email EMAIL] --stage
-                          {blast,dock,score} --blastnfilter BLASTNFILTER
-                          [--log {DEBUG,INFO,WARNING,ERROR,CRITICAL}]
-                          [--smtp SMTP] [--smtpport SMTPPORT]
-                          celppdir
+```Bash
+usage: celpprunner.py [-h] [--blastdir BLASTDIR] [--email EMAIL] --stage STAGE
+                      [--blastnfilter BLASTNFILTER] [--pdbprep PDBPREP]
+                      [--compinchi COMPINCHI]
+                      [--log {DEBUG,INFO,WARNING,ERROR,CRITICAL}]
+                      [--smtp SMTP] [--smtpport SMTPPORT] [--version]
+                      celppdir
 
-              Runs last 3 stages (blast, dock, & score) of CELPP
-              processing pipeline (http://www.drugdesigndata.org)
+              Runs the 5 stages (import, blast, pdbprep, dock, & score) of
+              CELPP processing pipeline (http://www.drugdesigndata.org)
 
               CELPP processing pipeline relies on a set of directories
               with specific structure. The pipeline runs a set of stages
@@ -21,8 +23,14 @@ Documentation from calling **celpprunner.py -h**:
 
               stage.<stage number>.<task name>
 
-              Only 1 stage is run per invocation of this program and the
-              stage to be run is defined via the required --stage flag.
+              The stage(s) run are defined via the required --stage flag.
+
+              To run multiple stages serially just pass a comma delimited
+              list to the --stage flag. Example: --stage blast,pdbprep
+
+              NOTE:  When running multiple stages serially the program will
+                     exit as soon as a task in a stage fails and subsequent
+                     stages will NOT be run.
 
               This program drops a pid lockfile
               (celpprunner.<stage>.lockpid) in celppdir to prevent duplicate
@@ -61,6 +69,13 @@ Documentation from calling **celpprunner.py -h**:
               Breakdown of behavior of program is defined by
               value passed with --stage flag:
 
+              If --stage 'import'
+
+              The first stage which downloads Components-inchi.ich into
+              stage.1.compinchi.  The stage.1.dataimport is currently run
+              by an external script, but really should be done by this tool
+              at some point.
+
               If --stage 'blast'
 
               Verifies stage.1.dataimport exists and has 'complete'
@@ -70,35 +85,49 @@ Documentation from calling **celpprunner.py -h**:
               are met then the 'blast' stage is run and output stored
               in stage.2.blastnfilter
 
+              If --stage 'pdbprep'
+
+              Verifies stage.2.blastnfilter exists and has 'complete'
+              file.  If complete, this stage runs which invokes program
+              set in --pdbprep flag to prepare pdb and inchi files storing
+              output in stage.3.pdbprep
+
               If --stage 'dock'
 
-              Verifies stage2.blastnfilter exists and has a 'complete'
+              Verifies stage3.pdbprep exists and has a 'complete'
               file within it.  If complete, this program will run fred
-              docking and store output in stage.3.fred.  As new
-              algorithms are incorporated additional stage.3.<algo> will
+              docking and store output in stage.4.fred.  As new
+              algorithms are incorporated additional stage.4.<algo> will
               be created and run.
 
               If --stage 'score'
 
-              Finds all stage.3.<algo> directories with 'complete' files
+              Finds all stage.4.<algo> directories with 'complete' files
               in them and invokes appropriate scoring algorithm storing
-              results in stage.4.<algo>.scoring.
+              results in stage.5.<algo>.scoring.
               
 
-    positional arguments:
-        celppdir              Base celpp directory
+positional arguments:
+  celppdir              Base celpp directory
 
-    optional arguments:
-        -h, --help            show this help message and exit
-        --blastdir BLASTDIR   Parent directory of blastdb. There should exist a
-                              "current" symlink or directory that contains the db.
-        --email EMAIL         Comma delimited list of email addresses
-        --stage {blast,dock,score}
-                              Stage to run blast = blastnfilter (2), dock = fred &
-                              other docking algorithms (3), score = scoring (4)
-        --blastnfilter BLASTNFILTER
-                              Path to BlastnFilter script
-        --log {DEBUG,INFO,WARNING,ERROR,CRITICAL}
-                              Set the logging level
-        --smtp SMTP           Sets smtpserver to use
-        --smtpport SMTPPORT   Sets smtp server port
+optional arguments:
+  -h, --help            show this help message and exit
+  --blastdir BLASTDIR   Parent directory of blastdb. There should exist a
+                        "current" symlink or directory that contains the db.
+                        NOTE: Required parameter for blast stage
+  --email EMAIL         Comma delimited list of email addresses
+  --stage STAGE         Comma delimited list of stages to run. Valid STAGES =
+                        {import, blast, pdbprep}
+  --blastnfilter BLASTNFILTER
+                        Path to BlastnFilter script
+  --pdbprep PDBPREP     Path to pdbprep script
+  --compinchi COMPINCHI
+                        URL to download Components-inchi.ich file fortask
+                        stage.1.compinchi
+  --log {DEBUG,INFO,WARNING,ERROR,CRITICAL}
+                        Set the logging level
+  --smtp SMTP           Sets smtpserver to use
+  --smtpport SMTPPORT   Sets smtp server port
+  --version             show program's version number and exit
+
+```
