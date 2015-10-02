@@ -5,11 +5,17 @@
 **Format:**
 
 ph: The crystalazation pH (from the pH tsv files we're now pulling down). Used to prepare structures for docking.
+
 ligand: The PDB resname of the query ligand
+
 inchi: The inchi string of the query ligand
+
 largest: The PDBID of the hit that contains the ligand with the largest maximum common substructure (MCSS) to the query ligand
+
 smallest: The PDBID of the hit that contains the ligand with the smallest MCSS to the query ligand
+
 holo: The PDBID of the highest resolution holo, or ligand bound, blast hit.
+
 apo: The PDBID of the highest resolution apo, or unbound, blast hit.
 
 
