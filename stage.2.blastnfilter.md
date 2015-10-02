@@ -3,7 +3,18 @@
 Stage 2 Blastnfilter
 ====================
 
-In this stage candidate molecules are filtered via [blast][blast] by the program **blastnfilter.py** contained within the [D3R source tree][d3r].  When run the following output files are written:
+In this stage candidate molecules are filtered via [blast][blast] by the program **blastnfilter.py** contained within the [D3R source tree][d3r].  The output is put in **stage.2.blastnfilter** directory. 
+
+# Example list of files from **blastnfilter.py**
+
+    stage.2.blastnfilter/
+                         summary.txt
+                         blastnfilter.log
+                         X123.txt
+                         YDXH.txt
+                         .
+                         .
+    
 
 ### summary.txt
 
