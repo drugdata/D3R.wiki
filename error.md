@@ -1,0 +1,1 @@
+**error** file is created by [celpprunner.py](celpprunner.py) if a fatal error is encountered by the program.  This file currently will be 0 in size, but in the future may contain a debugging message.  
