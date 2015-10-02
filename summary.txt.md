@@ -1,5 +1,3 @@
-# summary.txt
-
 As the name implies this file contains summary of **blastnfilter.py** run.  
 
 **Example**
