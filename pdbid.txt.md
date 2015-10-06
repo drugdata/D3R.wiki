@@ -35,3 +35,58 @@ smallest, 3ax3, 4LP
 holo, 2ax1, XDN
 apo, 2ll3, GSS
 ```
+
+**Alternate Example 5c1w.txt (this is what blastnfilter.py is kicking out now, not sure what format is right)**
+
+```Bash
+Query ID: 5c1w|Sequence count: 1|Dock count: 1
+Chain_1: Length = 362
+Ligand: 4XS
+
+  Hit ID: 5c1w|Sequence count: 1|Chain count: 2|Dock count: 1
+  Status: Elected for docking
+  Reason: The BLAST hit is bound to the ligand with the largest maximum common substructure
+  Chain_B_1:  Length = 362|%identity = 1.0 (with Chain_1)|%coverage = 1.0 (with Chain_1)
+  Chain_A_1:  Length = 362|%identity = 1.0 (with Chain_1)|%coverage = 1.0 (with Chain_1)
+  Ligand: 4XS|MCSS size: 12 (with 4XS)
+  Method: x-ray diffraction|Resolution: 1.7
+
+  Hit ID: 4msh|Sequence count: 1|Chain count: 2|Dock count: 1
+  Status: Elected for docking
+  Reason: The BLAST hit is bound to the ligand with the smallest maximum common substructure
+  Chain_B_1:  Length = 345|%identity = 0.99 (with Chain_1)|%coverage = 0.95 (with Chain_1)
+  Chain_A_1:  Length = 345|%identity = 0.99 (with Chain_1)|%coverage = 0.95 (with Chain_1)
+  Ligand: 2D0|MCSS size: 4 (with 4XS)
+  Method: x-ray diffraction|Resolution: 2.3
+
+  Hit ID: 4lm3|Sequence count: 1|Chain count: 2|Dock count: 1
+  Status: Elected for docking
+  Reason: The BLAST hit is bound to the ligand with the smallest maximum common substructure
+  Chain_B_1:  Length = 345|%identity = 0.99 (with Chain_1)|%coverage = 0.95 (with Chain_1)
+  Chain_A_1:  Length = 345|%identity = 0.99 (with Chain_1)|%coverage = 0.95 (with Chain_1)
+  Ligand: 9ZE|MCSS size: 4 (with 4XS)
+  Method: x-ray diffraction|Resolution: 1.49
+
+  Hit ID: 4lm2|Sequence count: 1|Chain count: 2|Dock count: 1
+  Status: Elected for docking
+  Reason: The BLAST hit is bound to the ligand with the smallest maximum common substructure
+  Chain_B_1:  Length = 345|%identity = 0.99 (with Chain_1)|%coverage = 0.95 (with Chain_1)
+  Chain_A_1:  Length = 345|%identity = 0.99 (with Chain_1)|%coverage = 0.95 (with Chain_1)
+  Ligand: 8ZE|MCSS size: 4 (with 4XS)
+  Method: x-ray diffraction|Resolution: 1.55
+
+  Hit ID: 4llp|Sequence count: 1|Chain count: 2|Dock count: 1
+  Status: Elected for docking
+  Reason: The BLAST hit is bound to the ligand with the smallest maximum common substructure
+  Chain_B_1:  Length = 345|%identity = 0.99 (with Chain_1)|%coverage = 0.95 (with Chain_1)
+  Chain_A_1:  Length = 345|%identity = 0.99 (with Chain_1)|%coverage = 0.95 (with Chain_1)
+  Ligand: 4ZE|MCSS size: 4 (with 4XS)
+  Method: x-ray diffraction|Resolution: 1.75
+
+  Hit ID: 2ous|Sequence count: 1|Chain count: 2|Dock count: 0
+  Status: Elected for docking
+  Reason: The BLAST hit is the highest resolution apo structure
+  Chain_B_1:  Length = 331|%identity = 1.0 (with Chain_1)|%coverage = 0.91 (with Chain_1)
+  Chain_A_1:  Length = 331|%identity = 1.0 (with Chain_1)|%coverage = 0.91 (with Chain_1)
+  Method: x-ray diffraction|Resolution: 1.45
+```
