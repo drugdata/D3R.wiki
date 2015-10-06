@@ -8,9 +8,19 @@ This page describes the deployment process for D3R onto nif1.
 Before deploy verify code is working by invoking:
 
 ```Bash
+make coverage
+```
+The above command runs the unit tests and calculates code coverage of the unit tests.  
+
+```Bash
  make test-all
 ````
 All tests should pass
+
+```Bash
+make lint
+```
+Lint should not complain
 
 # Committing code and tagging for RELEASE
 
