@@ -39,7 +39,7 @@ Basically each **stage.#.\<task\>** folder is the output of a processing step.  
                        ||                ||
                        \/                \/
                 ---------------    ------------------
-               |  stage.3.fred |  | stage.3.surflex* |
+               |  stage.3.fred |  | stage.3.glide* |
                 ---------------    ------------------
                        ||                  ||
                        \/                  \/
