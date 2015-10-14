@@ -52,10 +52,10 @@ Basically each **stage.#.\<task\>** folder is the output of a processing step.  
   algorithms.
 ```
 #### stage.1.dataimport/
-* The cron script /usr/local/bin/weekly-new-seq-pdb-updater.sh runs 6am on saturday and creates this folder and dumps in the new sequences from wwpdb.org site.
+* The cron script /usr/local/bin/weekly-new-seq-pdb-updater.sh runs 6am on saturday and creates this folder and dumps in the new sequences from wwpdb.org site.  Starting with **v0.7.0** celpprunner.py **import** stage will be handling this task.
 
 #### stage.1.compinchi/
-* Run by celpprunner.py import --stage as a cron every Friday night at 830pm.  In this directory is the download of Components-inchi.ich file from http://ligand-expo.rcsb.org/dictionaries/Components-inchi.ich
+* Run by celpprunner.py import --stage as a cron every Friday night at 830pm.  In this directory is the download of Components-inchi.ich file from http://ligand-expo.rcsb.org/dictionaries/Components-inchi.ich.  Starting with **v0.7.0** celpprunner.py will be handling this task and sending output to **stage.1.dataimport**
 
 #### [stage.2.blastnfilter/](stage.2.blastnfilter)
 * Output in here is result of Rob's python script to blast new sequences against pdb for high matches.
