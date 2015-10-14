@@ -5,8 +5,8 @@
 
 **Usage**
 ```BASH
-usage: blastnfilter --nonpolymertsv --sequencetsv --pdbblastdb --compinchi --crystalph
---outdir
+usage: blastnfilter --nonpolymertsv --sequencetsv --crystalpH --pdbblastdb
+--pdbdb --compinchi --outdir
 ```
 
 **Example list of output files from blastnfilter.py**
