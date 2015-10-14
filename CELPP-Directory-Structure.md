@@ -46,11 +46,11 @@ Basically each **stage.#.\<task\>** folder is the output of a processing step.  
             ----------------------    --------------------------
            | stage.4.fred.scoring |  | stage.4.surflex.scoring**|
             ----------------------    --------------------------
-```
+
 * stage.1.compinchi removed in  0.7.0+ since it was merged into stage.1.dataimport
 ** May not be implemented, but shows structure can support multiple
   algorithms.
-
+```
 #### stage.1.dataimport/
 * The cron script /usr/local/bin/weekly-new-seq-pdb-updater.sh runs 6am on saturday and creates this folder and dumps in the new sequences from wwpdb.org site.
 
