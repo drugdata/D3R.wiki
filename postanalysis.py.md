@@ -3,13 +3,15 @@
 
 **Usage**
 ```BASH
-usage: postanalysis.py [-h] dir
+usage: postanalysis.py [-h] --compinchi COMPINCHI dir
 
 positional arguments:
-  dir
+  dir                   stage.2.blastnfilter directory
 
 optional arguments:
-  -h, --help  show this help message and exit
+  -h, --help            show this help message and exit
+  --compinchi COMPINCHI
+                        Path to Components-inchi.ich file
 ```
 
 **Example list of output files from postanalysis.py**
