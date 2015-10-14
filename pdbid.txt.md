@@ -36,7 +36,7 @@ holo, 2ax1, XDN
 apo, 2ll3, GSS
 ```
 
-**Alternate Example 5c1w.txt (this is what blastnfilter.py is kicking out now, not sure what format is right)**
+**OLD Example 5c1w.txt (this is what blastnfilter.py is kicking out now, not sure what format is right)**
 
 ```Bash
 Query ID: 5c1w|Sequence count: 1|Dock count: 1
