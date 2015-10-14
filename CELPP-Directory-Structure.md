@@ -28,9 +28,9 @@ The directory structure is as follows:
 Basically each **stage.#.\<task\>** folder is the output of a processing step.  The \<task\> defines is the label for the task and the # is the step in the overall flow of processing.  The current flow of processing is as follows:
 
 ```Bash
-           ---------------------   -------------------
-          |  stage.1.dataimport | | stage.1.compinchi |
-           ---------------------   -------------------
+           ---------------------   --------------------
+          |  stage.1.dataimport | | stage.1.compinchi* |
+           ---------------------   --------------------
                       ||                ||
                       \/                \/
                      -----------------------
@@ -38,16 +38,17 @@ Basically each **stage.#.\<task\>** folder is the output of a processing step.  
                      -----------------------
                        ||                ||
                        \/                \/
-                ---------------    ------------------
-               |  stage.3.fred |  | stage.3.glide* |
-                ---------------    ------------------
+                ---------------    -----------------
+               |  stage.3.fred |  | stage.3.glide** |
+                ---------------    -----------------
                        ||                  ||
                        \/                  \/
             ----------------------    --------------------------
-           | stage.4.fred.scoring |  | stage.4.surflex.scoring* |
+           | stage.4.fred.scoring |  | stage.4.surflex.scoring**|
             ----------------------    --------------------------
 ```
-* May not be implemented, but shows structure can support multiple
+* stage.1.compinchi removed in  0.7.0+ since it was merged into stage.1.dataimport
+** May not be implemented, but shows structure can support multiple
   algorithms.
 
 #### stage.1.dataimport/
