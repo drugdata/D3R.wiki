@@ -10,8 +10,8 @@ Basically each **stage.#.\<task\>** folder is the output of a processing step.  
 
 All the stages below are created by various scripts that are invoked by [celpprunner.py](celpprunner.py)
 
-#### stage.1.dataimport/
-* Run by [celpprunner.py](celpprunner.py) script with **--stage import** flag as a cron every Friday night at 801pm.  In this stage [celpprunner.py](celpprunner.py) downloads several files to the **stage.1.dataimport** directory. 
+#### [stage.1.dataimport/](stage.1.dataimport)
+* Run by [celpprunner.py](celpprunner.py) script with **--stage import** flag as a cron every Friday night at 801pm.  In this stage [celpprunner.py](celpprunner.py) downloads several files to the [stage.1.dataimport](stage.1.dataimport) directory. 
 
 #### [stage.2.blastnfilter/](stage.2.blastnfilter)
 * Output of [blastnfilter.py](blastnfilter.py) python script which finds candidate molecules eligible for docking.
@@ -23,8 +23,8 @@ All the stages below are created by various scripts that are invoked by [celppru
 * Runs glide docking via [glide.py](glide.py) script
 
 #### [stage.5.glide.scoring/](stage.5.glide.scoring)
-* Output of running [scoring.py](scoring.py) script on glide output **stage.3.glide** 
+* Output of running [scoring.py](scoring.py) script on glide output [stage.4.glide](stage.4.glide) 
 
-In all the steps above when the process starts a **"start"** file should 
+In all the steps above when the process starts a [start](start) file should 
 be placed in the directory with pid of process and upon completion
-a **"complete"** file should be placed.  
+a [complete](complete) file should be placed.  
