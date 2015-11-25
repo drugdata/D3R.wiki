@@ -25,11 +25,11 @@ Basically each **stage.#.\<task\>** folder is the output of a processing step.  
 ![CELPP Directory Structure](images/stages.png)
 
 #### stage.1.dataimport/
-* Run by celpprunner import --stage as a cron every Friday night at 801pm.  In this directory several files are downloaded: Components-inchi.ich, new_release_structure_nonpolymer.tsv, new_release_structure_sequence.tsv and new_release_crystallization_pH.tsv
+* Run by [celpprunner.py](celpprunner.py) script with **--stage import** flag as a cron every Friday night at 801pm.  This in this stage several files are downloaded.
 
 
 #### [stage.2.blastnfilter/](stage.2.blastnfilter)
-* Output in here is output of blastnfilter.py python script which finds candidate molecules eligible for docking
+* Output of [blastnfilter.py](blastnfilter.py) python script which finds candidate molecules eligible for docking.  Also run as a cron every Friday night at 801pm by [celpprunner.py](celpprunner.py) script with **--stage blast**
 
 #### [stage.3.proteinligprep/](stage.3.proteinligprep)
 * Prepares candidate protein and ligands for docking via [proteinligprep.py](proteinligprep.py) script
