@@ -18,4 +18,6 @@ Welcome to the D3R wiki!
 
 [proteinligprep.py](proteinligprep.py)
 
+[glide.py](glide.py)
+
 [scoring.py](scoring.py)
