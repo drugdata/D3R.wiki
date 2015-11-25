@@ -28,23 +28,28 @@ The directory structure is as follows:
 Basically each **stage.#.\<task\>** folder is the output of a processing step.  The \<task\> defines is the label for the task and the # is the step in the overall flow of processing.  The current flow of processing is as follows:
 
 ```Bash
-           ---------------------   --------------------
-          |  stage.1.dataimport | | stage.1.compinchi* |
-           ---------------------   --------------------
-                      ||                ||
-                      \/                \/
+                     ---------------------   
+                    |  stage.1.dataimport | 
+                     ---------------------  
+                               ||
+                               \/
                      -----------------------
                     |  stage.2.blastnfilter |
                      -----------------------
+                               ||
+                               \/
+                     ------------------------
+                    | stage.3.proteinligprep |
+                     ------------------------
                        ||                ||
                        \/                \/
                 ---------------    -----------------
-               |  stage.3.fred |  | stage.3.glide** |
+               |  stage.4.fred |  | stage.4.glide** |
                 ---------------    -----------------
                        ||                  ||
                        \/                  \/
             ----------------------    --------------------------
-           | stage.4.fred.scoring |  | stage.4.surflex.scoring**|
+           | stage.5.fred.scoring |  | stage.5.glide.scoring**|
             ----------------------    --------------------------
 
 * stage.1.compinchi removed in  0.7.0+ since it was merged into stage.1.dataimport
@@ -60,10 +65,13 @@ Basically each **stage.#.\<task\>** folder is the output of a processing step.  
 #### [stage.2.blastnfilter/](stage.2.blastnfilter)
 * Output in here is result of Rob's python script to blast new sequences against pdb for high matches.
 
-#### stage.3.fred/
-* Output of running fred on results from **stage.2.blastnfilter**
+#### [stage.3.proteinligprep/](stage.3.proteinligprep)
+* Prepares candidate protein and ligands for docking
 
-#### stage.4.fred.scoring/
+#### [stage.4.glide/](stage.4.glide)
+* Runs glide docking
+
+#### [stage.5.glide.scoring/](stage.5.glide.scoring)
 * Output of runnning scoring scripts on fred output **stage.3.fred** 
 
 In all the steps above when the process starts a **"start"** file should 
