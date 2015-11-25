@@ -1,12 +1,6 @@
-This directory contains the weekly CELPP runs which involve the additions of sequence(s) to the WWPDB (http://www.wwpdb.org/download/downloads) namely the **new_release_structure_sequence.tsv** and **new_release_structure_nonpolymer.tsv** files along with processing and scoring.
+This directory contains the weekly CELPP runs.
 
-
-Example Directory
-=================
-
-The directory dataset.week.example/ should contain
-an example of a full completed week of processing
-
+The directory **dataset.week.example/** should contain an example of a full completed week of processing
 
 Directory Structure
 ===================
