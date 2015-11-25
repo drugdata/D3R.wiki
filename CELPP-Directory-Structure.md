@@ -43,27 +43,22 @@ Basically each **stage.#.\<task\>** folder is the output of a processing step.  
                      ------------------------
                        ||                ||
                        \/                \/
-                ---------------    -----------------
-               |  stage.4.fred |  | stage.4.glide** |
-                ---------------    -----------------
+                ---------------    ---------------
+               |  stage.4.fred |  | stage.4.glide |
+                ---------------    ---------------
                        ||                  ||
                        \/                  \/
-            ----------------------    --------------------------
-           | stage.5.fred.scoring |  | stage.5.glide.scoring**|
-            ----------------------    --------------------------
+            ----------------------    -----------------------
+           | stage.5.fred.scoring |  | stage.5.glide.scoring |
+            ----------------------    -----------------------
 
-* stage.1.compinchi removed in  0.7.0+ since it was merged into stage.1.dataimport
-** May not be implemented, but shows structure can support multiple
-  algorithms.
 ```
 #### stage.1.dataimport/
-* The cron script /usr/local/bin/weekly-new-seq-pdb-updater.sh runs 6am on saturday and creates this folder and dumps in the new sequences from wwpdb.org site.  Starting with **v0.7.0** celpprunner.py **import** stage will be handling this task.
+* Run by celpprunner import --stage as a cron every Friday night at 801pm.  In this directory several files are downloaded: Components-inchi.ich, new_release_structure_nonpolymer.tsv, new_release_structure_sequence.tsv and new_release_crystallization_pH.tsv
 
-#### stage.1.compinchi/
-* Run by celpprunner.py import --stage as a cron every Friday night at 830pm.  In this directory is the download of Components-inchi.ich file from http://ligand-expo.rcsb.org/dictionaries/Components-inchi.ich.  Starting with **v0.7.0** celpprunner.py will be handling this task and sending output to **stage.1.dataimport**
 
 #### [stage.2.blastnfilter/](stage.2.blastnfilter)
-* Output in here is result of Rob's python script to blast new sequences against pdb for high matches.
+* Output in here is output of blastnfilter.py python script which finds candidate molecules eligible for docking
 
 #### [stage.3.proteinligprep/](stage.3.proteinligprep)
 * Prepares candidate protein and ligands for docking
