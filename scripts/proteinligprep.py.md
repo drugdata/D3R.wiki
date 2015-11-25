@@ -2,6 +2,6 @@ This script prepares data...
 
 ### Usage
 ```Bash
-proteinligprep.py --candidatedir <path to stage.2.blastnfilter>  --outdir <path to stage.3.proteinligprep>
-
+proteinligprep.py --candidatedir <path to stage.2.blastnfilter> \
+--outdir <path to stage.3.proteinligprep>
 ```
