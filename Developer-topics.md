@@ -2,6 +2,8 @@
 
 [Current cronjobs on nif1](Current-cronjobs-on-nif1)
 
+[D3R scripts](D3R-scripts)
+
 # Building D3R
 
 D3R uses a **Makefile** to handle the tasks of building D3R.
