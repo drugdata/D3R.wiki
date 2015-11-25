@@ -27,32 +27,8 @@ The directory structure is as follows:
 
 Basically each **stage.#.\<task\>** folder is the output of a processing step.  The \<task\> defines is the label for the task and the # is the step in the overall flow of processing.  The current flow of processing is as follows:
 
-```Bash
-                     ---------------------   
-                    |  stage.1.dataimport | 
-                     ---------------------  
-                               ||
-                               \/
-                     -----------------------
-                    |  stage.2.blastnfilter |
-                     -----------------------
-                               ||
-                               \/
-                     ------------------------
-                    | stage.3.proteinligprep |
-                     ------------------------
-                       ||                ||
-                       \/                \/
-                ---------------    ---------------
-               |  stage.4.fred |  | stage.4.glide |
-                ---------------    ---------------
-                       ||                  ||
-                       \/                  \/
-            ----------------------    -----------------------
-           | stage.5.fred.scoring |  | stage.5.glide.scoring |
-            ----------------------    -----------------------
+![CELPP Directory Structure](wiki/images/stages.png)
 
-```
 #### stage.1.dataimport/
 * Run by celpprunner import --stage as a cron every Friday night at 801pm.  In this directory several files are downloaded: Components-inchi.ich, new_release_structure_nonpolymer.tsv, new_release_structure_sequence.tsv and new_release_crystallization_pH.tsv
 
