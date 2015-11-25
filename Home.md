@@ -4,7 +4,7 @@ This wiki describes Continuous Evaluation for Ligand Pose Prediction (CELPP)  CE
 
 CELPP Week:
 
-![CELPP Week](images/celppweek.png)
+![CELPP Week](celppweek.png)
 
 
 [Directory Structure](Directory-Structure)
