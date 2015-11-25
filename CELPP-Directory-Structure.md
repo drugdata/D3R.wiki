@@ -2,8 +2,7 @@ This directory contains the weekly CELPP runs.
 
 The directory **dataset.week.example/** should contain an example of a full completed week of processing
 
-Directory Structure
-===================
+### Directory Structure
 
 The directory structure is as follows:
 
