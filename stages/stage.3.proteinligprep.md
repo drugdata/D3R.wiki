@@ -1,4 +1,4 @@
-This directory contains output from proteinligprep.py script which takes candidates from stage.2.blastnfilter and generates aligned and prepped proteins and ligands.
+This directory contains output from [proteinligprep.py](proteinligprep.py) script which takes candidates from [stage.2.blastnfilter](stage.2.blastnfilter) and generates aligned and prepped proteins and ligands.
 
 ```Bash
 stage.3.proteinligprep/
