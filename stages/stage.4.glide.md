@@ -1,4 +1,4 @@
-This directory will contain output from glide.py script which will dock data from stage.3.proteinligprep
+This directory will contain output from [glide.py](glide.py) script which will dock data from [stage.3.proteinligprep](stage.3.proteinligprep)
 
 ```Bash
 stage.4.glide/
