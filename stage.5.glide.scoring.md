@@ -9,4 +9,9 @@ stage.5.glide.scoring/
                                        rmsd.txt
                                        rocs.txt
                                        rsr.txt
+                              largest/
+                                       largest_out.pdb
+                                       rmsd.txt
+                                       rocs.txt
+                                       rsr.txt
 ```
