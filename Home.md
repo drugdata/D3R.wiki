@@ -3,6 +3,4 @@ Continuous Evaluation for Ligand Pose Prediction (CELPP)  CELPP is a weekly auto
 [Directory Structure](Directory-Structure)
 
 [Developer Topics](Developer-topics)
-
-[Challenge upload zip file structure](challenge-upload-zip-file-structure)
 ![CELPP Week](wiki/images/celppweek.png)
