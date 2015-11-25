@@ -1,6 +1,6 @@
 This directory contains the weekly CELPP runs.
 
-The directory **dataset.week.example/** should contain an example of a full completed week of processing
+[CELPP Directories follow this structure](CELPP-Directory-Structure-Overview)
 
 ### Directory within each week
 
