@@ -1,4 +1,4 @@
-This directory contains the weekly CELPP runs.
+CELPP is run weekly and the results are stored as flat files on the filesystem.  This page describes CELPP from the perspective of the files and directories created by the application.
 
 [CELPP Directories follow this structure](CELPP-Directory-Structure-Overview)
 
