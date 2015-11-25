@@ -3,9 +3,12 @@
 Documentation from calling **celpprunner.py -h**:
 
 ```Bash
-usage: celpprunner.py [-h] [--blastdir BLASTDIR] [--email EMAIL] --stage STAGE
-                      [--blastnfilter BLASTNFILTER] [--pdbprep PDBPREP]
-                      [--compinchi COMPINCHI]
+usage: celpprunner.py [-h] [--blastdir BLASTDIR] [--email EMAIL]
+                      [--createweekdir] --stage STAGE
+                      [--blastnfilter BLASTNFILTER]
+                      [--postanalysis POSTANALYSIS] [--pdbprep PDBPREP]
+                      [--pdbdb PDBDB] [--compinchi COMPINCHI]
+                      [--pdbfileurl PDBFILEURL]
                       [--log {DEBUG,INFO,WARNING,ERROR,CRITICAL}]
                       [--smtp SMTP] [--smtpport SMTPPORT] [--version]
                       celppdir
@@ -66,15 +69,36 @@ usage: celpprunner.py [-h] [--blastdir BLASTDIR] [--email EMAIL] --stage STAGE
               that year the dataset.week.# with highest #.  The output
               directories created will be put within this directory.
 
+              If specified --createweekdir flag will instruct this
+              program to create a new directory for the current
+              celpp week/year before invoking running any stage
+              processing.
+
+              NOTE: CELPP weeks start on Friday and end on Thursday
+                    and week # follows ISO8601 rules so week numbers
+                    at the end and start of the year are a bit
+                    wonky.
+
               Breakdown of behavior of program is defined by
               value passed with --stage flag:
 
               If --stage 'import'
 
-              The first stage which downloads Components-inchi.ich into
-              stage.1.compinchi.  The stage.1.dataimport is currently run
-              by an external script, but really should be done by this tool
-              at some point.
+              In this stage 4 files are downloaded from urls specified
+              by --compinchi and --pdbfileurl flags on the commandline
+              into stage.1.dataimport directory.
+
+              The tsv files are (--pdbfileurl flag sets url to
+              download these files from):
+
+              new_release_structure_nonpolymer.tsv
+              new_release_structure_sequence.tsv
+              new_release_crystallization_pH.tsv
+
+              The ich file is (--compinchi flat sets url to
+              download this file from):
+
+              Components-inchi.ich
 
               If --stage 'blast'
 
@@ -83,7 +107,8 @@ usage: celpprunner.py [-h] [--blastdir BLASTDIR] [--email EMAIL] --stage STAGE
               'current' symlink/directory must exist and within that a
               'complete' file must also reside. If both conditions
               are met then the 'blast' stage is run and output stored
-              in stage.2.blastnfilter
+              in stage.2.blastnfilter.  Requires --pdbdb to be set
+              to a directory with valid PDB database files.
 
               If --stage 'pdbprep'
 
@@ -116,14 +141,23 @@ optional arguments:
                         "current" symlink or directory that contains the db.
                         NOTE: Required parameter for blast stage
   --email EMAIL         Comma delimited list of email addresses
+  --createweekdir       Create new celpp week directory before running stages
   --stage STAGE         Comma delimited list of stages to run. Valid STAGES =
                         {import, blast, pdbprep}
   --blastnfilter BLASTNFILTER
                         Path to BlastnFilter script
+  --postanalysis POSTANALYSIS
+                        Path to PostAnalysis script
   --pdbprep PDBPREP     Path to pdbprep script
+  --pdbdb PDBDB         Path to PDB database files
   --compinchi COMPINCHI
                         URL to download Components-inchi.ich file fortask
                         stage.1.compinchi
+  --pdbfileurl PDBFILEURL
+                        URL to download new_release_structure_nonpolymer.tsv,n
+                        ew_release_structure_sequence.tsv, and
+                        new_release_crystallization_pH.tsv files for task
+                        stage.1.dataimport
   --log {DEBUG,INFO,WARNING,ERROR,CRITICAL}
                         Set the logging level
   --smtp SMTP           Sets smtpserver to use
