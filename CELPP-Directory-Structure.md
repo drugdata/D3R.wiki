@@ -8,15 +8,16 @@ Basically each **stage.#.\<task\>** folder is the output of a processing step.  
 
 ![CELPP Directory Structure](images/stages.png)
 
-#### stage.1.dataimport/
-* Run by [celpprunner.py](celpprunner.py) script with **--stage import** flag as a cron every Friday night at 801pm.  This in this stage several files are downloaded.
+All the stages below are created by various scripts that are invoked by [celpprunner.py](celpprunner.py)
 
+#### stage.1.dataimport/
+* Run by [celpprunner.py](celpprunner.py) script with **--stage import** flag as a cron every Friday night at 801pm.  In this stage [celpprunner.py](celpprunner.py) downloads several files to the **stage.1.dataimport** directory. 
 
 #### [stage.2.blastnfilter/](stage.2.blastnfilter)
-* Output of [blastnfilter.py](blastnfilter.py) python script which finds candidate molecules eligible for docking.  Also run as a cron every Friday night at 801pm by [celpprunner.py](celpprunner.py) script with **--stage blast**
+* Output of [blastnfilter.py](blastnfilter.py) python script which finds candidate molecules eligible for docking.
 
 #### [stage.3.proteinligprep/](stage.3.proteinligprep)
-* Prepares candidate protein and ligands for docking via [proteinligprep.py](proteinligprep.py) script
+* Prepares candidate protein and ligands for docking via [proteinligprep.py](proteinligprep.py) script.
 
 #### [stage.4.glide/](stage.4.glide)
 * Runs glide docking via [glide.py](glide.py) script
