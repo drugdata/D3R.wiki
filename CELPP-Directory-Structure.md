@@ -18,6 +18,8 @@ The directory structure is as follows:
 #### stage.#.\<task\>/
 * The # will be a numeric value 1+ ie (1,2,3...) and task will be the operation performed.  Currently supported tasks are dataimport, blastnfilter, fred, and fred.scoring
 
+### Directory Structure for week
+
 Basically each **stage.#.\<task\>** folder is the output of a processing step.  The \<task\> defines is the label for the task and the # is the step in the overall flow of processing.  The current flow of processing is as follows:
 
 ![CELPP Directory Structure](images/stages.png)
