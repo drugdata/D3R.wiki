@@ -15,3 +15,7 @@ Welcome to the D3R wiki!
 [blastnfilter.py](blastnfilter.py)
 
 [postanalysis.py](postanalysis.py)
+
+[proteinligprep.py](proteinligprep.py)
+
+[scoring.py](scoring.py)
