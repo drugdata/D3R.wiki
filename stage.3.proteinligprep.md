@@ -1,0 +1,13 @@
+This directory contains output from proteinligprep.py script which takes candidates from stage.2.blastnfilter and generates aligned and prepped proteins and ligands.
+
+```Bash
+stage.3.proteinligprep/
+                      <pdbid>/
+                              largest.pdb
+                              smallest.pdb
+                              apo.pdb
+                              holo.pdb
+                              ligand.pdb
+                              center.txt
+
+```
