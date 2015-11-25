@@ -32,13 +32,13 @@ Basically each **stage.#.\<task\>** folder is the output of a processing step.  
 * Output in here is output of blastnfilter.py python script which finds candidate molecules eligible for docking
 
 #### [stage.3.proteinligprep/](stage.3.proteinligprep)
-* Prepares candidate protein and ligands for docking
+* Prepares candidate protein and ligands for docking via [proteinligprep.py](proteinligprep.py) script
 
 #### [stage.4.glide/](stage.4.glide)
-* Runs glide docking
+* Runs glide docking via [glide.py](glide.py) script
 
 #### [stage.5.glide.scoring/](stage.5.glide.scoring)
-* Output of runnning scoring scripts on fred output **stage.3.fred** 
+* Output of running [scoring.py](scoring.py) script on glide output **stage.3.glide** 
 
 In all the steps above when the process starts a **"start"** file should 
 be placed in the directory with pid of process and upon completion
