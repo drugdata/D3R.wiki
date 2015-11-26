@@ -1,4 +1,4 @@
-CELPP is run weekly and the results are stored as flat files on the filesystem. 
+This page provides a more detailed breakdown of how CELPP works.  
 
 ### Directory within each week
 
