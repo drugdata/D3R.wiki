@@ -1,4 +1,4 @@
-Before digging into the guts of CELPP two terms need to be defined **Stages** and **Tasks.**.  
+Before digging into the guts of CELPP two terms,  **Stages** and **Tasks,** need to be defined.  
 
 A **task** is a set of processing steps.  **Tasks** are identified by a label. 
 
