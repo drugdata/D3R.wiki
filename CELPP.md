@@ -1,6 +1,12 @@
-This page provides a more detailed breakdown of how CELPP works.  CELPP is run weekly and its output is stored as flat files.  
+CELPP is run weekly and its output is stored as flat files.  
 
-CELPP consists of several **stages** of processing and within each **stage** are a set of **tasks.** **Tasks** within the same **stage** can be run in parallel.  The **stages** are denoted numerically by the order they are run.  The **tasks** are given text labels.  
+Before digging into the guts of CELPP two terms need to be defined **Stages** and **Tasks.**.  
+
+A **task** is a set of processing steps.  **Tasks** are identified by a label. 
+
+A **stage** is a set of **tasks** that can be run in parallel.  **Stages** are identified numerically by the order they are invoked.  
+
+CELPP consists of a set of **Stages** that    
 
 From the file system perspective each **stage.#.\<task\>** folder is the output of a processing step.  The \<task\> defines is the label for the task and the # is the step or **stage** in the overall flow of processing.  The current flow of processing is as follows:
 
