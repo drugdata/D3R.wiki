@@ -1,5 +1,3 @@
-CELPP is run weekly and its output is stored as flat files.  
-
 Before digging into the guts of CELPP two terms need to be defined **Stages** and **Tasks.**.  
 
 A **task** is a set of processing steps.  **Tasks** are identified by a label. 
