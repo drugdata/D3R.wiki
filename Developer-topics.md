@@ -1,5 +1,7 @@
 [flake]: https://flake8.readthedocs.org/en/2.4.1
 
+[CELPP Directories follow this structure](CELPP-Directory-Structure-Overview)
+
 [Current cronjobs on nif1](Current-cronjobs-on-nif1)
 
 [D3R scripts](D3R-scripts)
