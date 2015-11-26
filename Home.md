@@ -8,4 +8,4 @@ The figure above shows the processing performed during the [CELPP](CELPP) week. 
 
 ![CELPP Week](wiki/images/celppchallenge.png)
 
-[Developer Topics](Developer-topics)
+The above figure breaks down the tasks performed by [CELPP](CELPP).  For more information see [Developer Topics](Developer-topics)
