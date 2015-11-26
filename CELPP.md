@@ -1,8 +1,8 @@
-This page provides a more detailed breakdown of how CELPP works.  
+This page provides a more detailed breakdown of how CELPP works.  CELPP is run weekly and its output is stored as flat files.  
 
-### Directory within each week
+CELPP consists of several **stages** of processing and within each **stage** are a set of **tasks.** **Tasks** within the same **stage** can be run in parallel.  The **stages** are denoted numerically by the order they are run.  The **tasks** are given text labels.  
 
-Basically each **stage.#.\<task\>** folder is the output of a processing step.  The \<task\> defines is the label for the task and the # is the step in the overall flow of processing.  The current flow of processing is as follows:
+From the file system perspective each **stage.#.\<task\>** folder is the output of a processing step.  The \<task\> defines is the label for the task and the # is the step or **stage** in the overall flow of processing.  The current flow of processing is as follows:
 
 ![CELPP Directory Structure](images/stages.png)
 
@@ -23,6 +23,6 @@ All the stages below are created by various scripts that are invoked by [celppru
 #### [stage.5.glide.scoring/](stage.5.glide.scoring)
 * Output of running [scoring.py](scoring.py) script on glide output [stage.4.glide](stage.4.glide) 
 
-In all the steps above when the process starts a [start](start) file should 
+In all the **stages** above when the process starts a [start](start) file should 
 be placed in the directory with pid of process and upon completion
 a [complete](complete) file should be placed.  
