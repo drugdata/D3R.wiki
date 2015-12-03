@@ -1,8 +1,8 @@
 Before digging into the guts of CELPP two terms,  **Stages** and **Tasks,** need to be defined.  
 
-A **task** is a set of processing steps.  **Tasks** are identified by a label (dataimport, blastnfilter...) 
+A **task** is a set of processing steps.  **Tasks** are identified by a label (dataimport, blastnfilter, glide...) 
 
-A **stage** is a set of **tasks** that can be run in parallel.  **Stages** are identified numerically (1,2,3...) by the order they are invoked.  
+A **stage** is a set of **tasks** that can be run in parallel.  **Stages** are identified numerically (1,2,3...) and the number denotes the order they are invoked.
 
 CELPP consists of a set of **Stages** that generate the weekly docking challenge data as well as assess the docked submissions.  Below is a breakdown of the **Stages** and **Tasks** performed by CELPP. 
 
