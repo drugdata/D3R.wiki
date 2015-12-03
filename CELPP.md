@@ -20,13 +20,13 @@ All the stages below are created by various scripts that are invoked by [celppru
 * Run by [celpprunner.py](celpprunner.py) script with **--stage import** flag as a cron every Friday night at 801pm.  In this stage [celpprunner.py](celpprunner.py) downloads several files to the [stage.1.dataimport](stage.1.dataimport) directory. 
 
 #### [stage.2.blastnfilter/](stage.2.blastnfilter)
-* Output of [blastnfilter.py](blastnfilter.py) python script which finds candidate molecules eligible for docking.
+* Run by [celpprunner.py](celppruner.py) script with **--stage blast** flag as a cron every Friday night at 801pm.  In this stage [celpprunner.py](celppruner.py) runs [blastnfilter.py](blastnfilter.py) and [postanalysis.py](postanalysis.py) python scripts which finds candidate molecules eligible for docking.
 
 #### [stage.3.proteinligprep/](stage.3.proteinligprep)
-* Prepares candidate protein and ligands for docking via [proteinligprep.py](proteinligprep.py) script.
+* Run by [celpprunner.py](celppruner.py) script with **--stage proteinligprep** flag as a cron every Friday night at 801pm.  In this stage [celpprunner.py](celppruner.py) runs [proteinligprep.py](proteinligprep.py) script which prepares candidate protein and ligands for docking.
 
 #### [stage.4.glide/](stage.4.glide)
-* Runs glide docking via [glide.py](glide.py) script
+* Run by [celpprunner.py](celppruner.py) script with **--stage glide** flag as a cron every Friday night at 801pm.  In this stage [celpprunner.py](celppruner.py) runs [glide.py](glide.py) script which runs glide docking program.
 
 #### [stage.5.glide.scoring/](stage.5.glide.scoring)
 * Output of running [scoring.py](scoring.py) script on glide output [stage.4.glide](stage.4.glide) 
