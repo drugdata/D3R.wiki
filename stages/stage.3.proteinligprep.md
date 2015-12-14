@@ -2,6 +2,7 @@ This directory contains output from [proteinligprep.py](proteinligprep.py) scrip
 
 ```Bash
 stage.3.proteinligprep/
+                      final.log
                       <pdbid>/
                               largest.pdb
                               smallest.pdb
