@@ -22,6 +22,7 @@
 
    **celpprunner.py** is run with **--stage import,blast,proteinligprep,glide** flag to run the **import, blastnfilter, proteinligprep, and glide docking stages**
    operations. This script creates a directory **/data/celpp/CURRENT YEAR/dataset.week.current week num**  
+
    The output of this operation will be written to these directories:
 
    **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.1.dataimport**   
