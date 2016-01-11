@@ -10,4 +10,4 @@ The directory **/data** contains CELPP weekly processing and analysis.
 * Unzipped version of **pdb/** folder.  Every week this folder gets replaced.
 
 #### [celpp/](CELPP)
-* Where the blastnfilter, docking, and scoring of newest data into pdb is done.
+* Where the blastnfilter, docking, and evaluation of newest data into pdb is done.
