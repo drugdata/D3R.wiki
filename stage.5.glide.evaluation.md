@@ -1,7 +1,7 @@
-Contains scoring output
+Contains evaluation output
 
 ```Bash
-stage.5.glide.scoring/
+stage.5.glide.evaluation/
                       <pdbid>/
                               <pdbid.ent file from pdb.extracted>.pdb
                               smallest/
