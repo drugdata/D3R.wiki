@@ -85,7 +85,7 @@ test_run_stage_blast_data_import_missing (tests.test_celpprunner.TestCelppRunner
 test_run_stage_blast_has_error (tests.test_celpprunner.TestCelppRunner) ... ok
 test_run_stage_dock (tests.test_celpprunner.TestCelppRunner) ... ok
 test_run_stage_no_weekly_datasetfound (tests.test_celpprunner.TestCelppRunner) ... ok
-test_run_stage_score (tests.test_celpprunner.TestCelppRunner) ... ok
+test_run_stage_evaluation (tests.test_celpprunner.TestCelppRunner) ... ok
 test_setup_logging (tests.test_celpprunner.TestCelppRunner) ... ok
 
 ----------------------------------------------------------------------
