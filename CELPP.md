@@ -28,8 +28,8 @@ All the stages below are created by various scripts that are invoked by [celppru
 #### [stage.4.glide/](stage.4.glide)
 * Run by [celpprunner.py](celppruner.py) script with **--stage glide** flag as a cron every Friday night at 801pm.  In this stage [celpprunner.py](celppruner.py) runs [glide.py](glide.py) script which runs glide docking program.
 
-#### [stage.5.glide.scoring/](stage.5.glide.scoring)
-* Output of running [scoring.py](scoring.py) script on glide output [stage.4.glide](stage.4.glide) 
+#### [stage.5.glide.evaluation/](stage.5.glide.evaluation)
+* Output of running [evaluation.py](evaluation.py) script on glide output [stage.4.glide](stage.4.glide) 
 
 In all the **stages** above when the process starts a [start](start) file should 
 be placed in the directory with pid of process and upon completion
