@@ -10,4 +10,4 @@ The CELPP directory structure is as follows:
 * The # is week of year (1-52) ie 1 for first week of year.
 
 #### stage.#.\<task\>/
-* The # will be a numeric value 1+ ie (1,2,3...) and task will be the operation performed.  Currently supported tasks are dataimport, blastnfilter, proteinligprep, glide, and glide.scoring
+* The # will be a numeric value 1+ ie (1,2,3...) and task will be the operation performed.  Currently supported tasks are dataimport, blastnfilter, proteinligprep, glide, and glide.evaluation
