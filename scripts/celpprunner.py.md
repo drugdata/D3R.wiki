@@ -4,17 +4,19 @@ Documentation from calling **celpprunner.py -h**:
 
 ```Bash
 usage: celpprunner.py [-h] [--blastdir BLASTDIR] [--email EMAIL]
-                      [--createweekdir] --stage STAGE
+                      [--createweekdir] [--customweekdir] --stage STAGE
                       [--blastnfilter BLASTNFILTER]
-                      [--postanalysis POSTANALYSIS] [--pdbprep PDBPREP]
-                      [--pdbdb PDBDB] [--compinchi COMPINCHI]
-                      [--pdbfileurl PDBFILEURL]
+                      [--postanalysis POSTANALYSIS]
+                      [--proteinligprep PROTEINLIGPREP] [--glide GLIDE]
+                      [--evaluation EVALUATION] [--pdbdb PDBDB]
+                      [--compinchi COMPINCHI] [--pdbfileurl PDBFILEURL]
                       [--log {DEBUG,INFO,WARNING,ERROR,CRITICAL}]
                       [--smtp SMTP] [--smtpport SMTPPORT] [--version]
                       celppdir
 
-              Runs the 5 stages (import, blast, pdbprep, dock, & score) of
-              CELPP processing pipeline (http://www.drugdesigndata.org)
+              Runs the 5 stages (import, blast, proteinligprep, glide,
+              & evaluation) of CELPP processing pipeline
+              (http://www.drugdesigndata.org)
 
               CELPP processing pipeline relies on a set of directories
               with specific structure. The pipeline runs a set of stages
@@ -29,11 +31,12 @@ usage: celpprunner.py [-h] [--blastdir BLASTDIR] [--email EMAIL]
               The stage(s) run are defined via the required --stage flag.
 
               To run multiple stages serially just pass a comma delimited
-              list to the --stage flag. Example: --stage blast,pdbprep
+              list to the --stage flag. Example: --stage import,blast
 
               NOTE:  When running multiple stages serially the program will
-                     exit as soon as a task in a stage fails and subsequent
-                     stages will NOT be run.
+                     not run subsequent stages if a task in a stage fails.
+                     Also note order matters, ie putting blast,import will
+                     cause celpprunner.py to run blast stage first.
 
               This program drops a pid lockfile
               (celpprunner.<stage>.lockpid) in celppdir to prevent duplicate
@@ -61,7 +64,7 @@ usage: celpprunner.py [-h] [--blastdir BLASTDIR] [--email EMAIL]
               Notification of stage start and end will be sent to
               addresses set via --email flag.
 
-              Regardless of the stage specified, this program will
+              Unless --customweekdir is set, this program will
               examine the 'celppdir' (last argument passed on
               commandline) to find the latest directory with this path:
               <year>/dataset.week.#
@@ -69,7 +72,10 @@ usage: celpprunner.py [-h] [--blastdir BLASTDIR] [--email EMAIL]
               that year the dataset.week.# with highest #.  The output
               directories created will be put within this directory.
 
-              If specified --createweekdir flag will instruct this
+              Setting --customweekdir will cause program to use 'celppdir'
+              path.
+
+              Setting the --createweekdir flag will instruct this
               program to create a new directory for the current
               celpp week/year before invoking running any stage
               processing.
@@ -110,26 +116,28 @@ usage: celpprunner.py [-h] [--blastdir BLASTDIR] [--email EMAIL]
               in stage.2.blastnfilter.  Requires --pdbdb to be set
               to a directory with valid PDB database files.
 
-              If --stage 'pdbprep'
+              If --stage 'proteinligprep'
 
               Verifies stage.2.blastnfilter exists and has 'complete'
               file.  If complete, this stage runs which invokes program
-              set in --pdbprep flag to prepare pdb and inchi files storing
-              output in stage.3.pdbprep
+              set in --proteinligprep flag to prepare pdb and inchi files
+              storing output in stage.3.proteinligprep.  --pdbdb flag
+              must also be set when calling this stage.
 
-              If --stage 'dock'
+              If --stage 'glide'
 
-              Verifies stage3.pdbprep exists and has a 'complete'
-              file within it.  If complete, this program will run fred
-              docking and store output in stage.4.fred.  As new
-              algorithms are incorporated additional stage.4.<algo> will
-              be created and run.
+              Verifies stage3.proteinligprep exists and has a 'complete'
+              file within it.  If complete, this stage runs which invokes
+              program set in --glide flag to perform docking via glide
+              storing output in stage.4.glide
 
-              If --stage 'score'
+              If --stage 'evaluation'
 
               Finds all stage.4.<algo> directories with 'complete' files
-              in them and invokes appropriate scoring algorithm storing
-              results in stage.5.<algo>.scoring.
+              in them which do not end in name 'webdata' and runs
+              script set via --evaluation parameter storing the result of
+              the script into stage.5.<algo>.evaluation. --pdbdb flag
+              must also be set when calling this stage.
               
 
 positional arguments:
@@ -142,13 +150,20 @@ optional arguments:
                         NOTE: Required parameter for blast stage
   --email EMAIL         Comma delimited list of email addresses
   --createweekdir       Create new celpp week directory before running stages
+  --customweekdir       Use directory set in celppdir instead of looking for
+                        latest weekdir. NOTE: --createweekdir will create a
+                        dataset.week.# dir under celppdir
   --stage STAGE         Comma delimited list of stages to run. Valid STAGES =
-                        {import, blast, pdbprep}
+                        {import, blast, proteinligprep, glide, evaluation}
   --blastnfilter BLASTNFILTER
                         Path to BlastnFilter script
   --postanalysis POSTANALYSIS
                         Path to PostAnalysis script
-  --pdbprep PDBPREP     Path to pdbprep script
+  --proteinligprep PROTEINLIGPREP
+                        Path to proteinligprep script
+  --glide GLIDE         Path to glide docking script
+  --evaluation EVALUATION
+                        Path to evaluation script
   --pdbdb PDBDB         Path to PDB database files
   --compinchi COMPINCHI
                         URL to download Components-inchi.ich file fortask
