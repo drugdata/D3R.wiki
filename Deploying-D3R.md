@@ -70,9 +70,11 @@ The tag should be visible from github now.  If not something is wrong.
 
 # Documenting release on github
 
-1. From https://github.com/drugdata/D3R click on **releases** link
-1. click on the **Draft a new release** button. 
-
+1. From https://github.com/drugdata/D3R click on **releases** link.
+1. Click on the **Draft a new release** button. 
+1. In the **Tag version** field select the version set above.
+1. Enter a release title and describe changes in release.
+1. Click publish release.
 
 # Installing
 
@@ -100,4 +102,8 @@ Check code updated by running **celpprunner.py** with **--version** flag.  The v
 ```Bash
 celpprunner.py --version
 ```
+
+# Let the team know
+
+Send an email about the release to the D3R team (should be able to paste the release notes set earlier)
 
