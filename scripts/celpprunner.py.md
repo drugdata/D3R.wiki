@@ -3,18 +3,18 @@
 Documentation from calling **celpprunner.py -h**:
 
 ```Bash
-usage: celpprunner.py [-h] [--blastdir BLASTDIR] [--email EMAIL]
-                      [--createweekdir] [--customweekdir] --stage STAGE
-                      [--blastnfilter BLASTNFILTER]
+usage: celpprunner.py [-h] [--email EMAIL] [--createweekdir] [--customweekdir]
+                      --stage STAGE [--blastnfilter BLASTNFILTER]
                       [--postanalysis POSTANALYSIS]
                       [--proteinligprep PROTEINLIGPREP] [--glide GLIDE]
                       [--evaluation EVALUATION] [--pdbdb PDBDB]
                       [--compinchi COMPINCHI] [--pdbfileurl PDBFILEURL]
+                      [--makeblastdb MAKEBLASTDB] [--pdbsequrl PDBSEQURL]
                       [--log {DEBUG,INFO,WARNING,ERROR,CRITICAL}]
                       [--smtp SMTP] [--smtpport SMTPPORT] [--version]
                       celppdir
 
-              Runs the 5 stages (import, blast, proteinligprep, glide,
+              Runs the 6 stages (makedb, import, blast, proteinligprep, glide,
               & evaluation) of CELPP processing pipeline
               (http://www.drugdesigndata.org)
 
@@ -88,6 +88,14 @@ usage: celpprunner.py [-h] [--blastdir BLASTDIR] [--email EMAIL]
               Breakdown of behavior of program is defined by
               value passed with --stage flag:
 
+              If --stage 'makedb'
+
+              In this stage the file pdb_seqres.txt.gz is downloaded from
+              an ftp site set by --pdbsequrl.
+              This file is then gunzipped and NCBI makeblastdb
+              (set by --makeblastdb) is run on it to create a blast
+              database.  The files are stored in stage.1.makeblastdb
+
               If --stage 'import'
 
               In this stage 4 files are downloaded from urls specified
@@ -109,12 +117,12 @@ usage: celpprunner.py [-h] [--blastdir BLASTDIR] [--email EMAIL]
               If --stage 'blast'
 
               Verifies stage.1.dataimport exists and has 'complete'
-              file.  Also the --blastdir path must exist and within a
-              'current' symlink/directory must exist and within that a
-              'complete' file must also reside. If both conditions
-              are met then the 'blast' stage is run and output stored
-              in stage.2.blastnfilter.  Requires --pdbdb to be set
-              to a directory with valid PDB database files.
+              file.  Also verifies stage.1.makeblastdb exists and has
+              'complete' file.  If both conditions are met then the
+              'blast' stage is run and output stored in
+              stage.2.blastnfilter.
+              Requires --pdbdb to be set to a directory with valid PDB
+              database files.
 
               If --stage 'proteinligprep'
 
@@ -145,16 +153,14 @@ positional arguments:
 
 optional arguments:
   -h, --help            show this help message and exit
-  --blastdir BLASTDIR   Parent directory of blastdb. There should exist a
-                        "current" symlink or directory that contains the db.
-                        NOTE: Required parameter for blast stage
   --email EMAIL         Comma delimited list of email addresses
   --createweekdir       Create new celpp week directory before running stages
   --customweekdir       Use directory set in celppdir instead of looking for
                         latest weekdir. NOTE: --createweekdir will create a
                         dataset.week.# dir under celppdir
   --stage STAGE         Comma delimited list of stages to run. Valid STAGES =
-                        {import, blast, proteinligprep, glide, evaluation}
+                        {makedb, import, blast, proteinligprep, glide,
+                        evaluation}
   --blastnfilter BLASTNFILTER
                         Path to BlastnFilter script
   --postanalysis POSTANALYSIS
@@ -173,10 +179,14 @@ optional arguments:
                         ew_release_structure_sequence.tsv, and
                         new_release_crystallization_pH.tsv files for task
                         stage.1.dataimport
+  --makeblastdb MAKEBLASTDB
+                        Path to NCBI Blast makeblastdb program ie
+                        /usr/bin/makeblastdb
+  --pdbsequrl PDBSEQURL
+                        ftp url to download rcsb sequences file
   --log {DEBUG,INFO,WARNING,ERROR,CRITICAL}
                         Set the logging level
   --smtp SMTP           Sets smtpserver to use
   --smtpport SMTPPORT   Sets smtp server port
   --version             show program's version number and exit
-
 ```
