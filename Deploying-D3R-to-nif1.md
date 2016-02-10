@@ -22,7 +22,7 @@ make lint
 ```
 Lint should not complain
 
-# Committing code and tagging for RELEASE
+# Committing code
 
 Before doing a release, the code must be assigned a new version, committed to github, and tagged in the github repo.  
 
@@ -50,6 +50,8 @@ git commit -m 'message...' d3r/__init__.py setup.py
 git push origin master
 ```
 
+# Tagging code
+
 Now tag source with version:
 
 ```Bash
@@ -65,3 +67,33 @@ git push origin v0.4.0
 ```
 
 The tag should be visible from github now.  If not something is wrong.
+
+# Documenting release on github
+
+# Installing
+
+From D3R source tree generate the wheel file
+
+```Bash
+make dist
+```
+
+Copy wheel file to remote server
+
+```Bash
+scp dist/d3r-<VERSION minus v ie 0.8.9>-py2.py3-none-any.whl remotehost:/var/home/<YOUR USERNAME>
+```
+
+Install wheel file
+```Bash
+ssh <YOUR USERNAME>@<REMOTE HOST>
+sudo -u root /bin/bash
+pip install d3r-<VERSION minus v ie 0.8.9>-py2.py3-none-any.whl
+```
+
+Check code updated by running **celpprunner.py** with **--version** flag.  The version should match the one set earlier.
+
+```Bash
+celpprunner.py --version
+```
+
