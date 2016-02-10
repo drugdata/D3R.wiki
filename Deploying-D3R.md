@@ -70,6 +70,10 @@ The tag should be visible from github now.  If not something is wrong.
 
 # Documenting release on github
 
+1. From https://github.com/drugdata/D3R click on **releases** link
+1. click on the **Draft a new release** button. 
+
+
 # Installing
 
 From D3R source tree generate the wheel file
