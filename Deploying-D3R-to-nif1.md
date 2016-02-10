@@ -65,17 +65,3 @@ git push origin v0.4.0
 ```
 
 The tag should be visible from github now.  If not something is wrong.
-
-
-# Updating bamboo plan
-
-1. Under D3R project click on the **D3R Prod Deploy** plan.  
-1. Click on the **Actions** link and select **Configure plan** 
-1. Click on **Source repositories** tab and click on **Git** link just above **Add repository** button
-1. Adjust **Branch** field to new tag committed and click **Save repository** button
-
-# Running bamboo plan
-
-1. Click **Run** button in the upper right corner of screen and select **Run plan**
-1. If all goes well the plan will succeed and the new version will be deployed to nif1. 
-1. To verify deploy log onto nif1 and run **celpprunner.py --version** The version number should match the tag minus the **v**
