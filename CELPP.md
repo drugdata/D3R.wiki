@@ -13,7 +13,7 @@ The current flow of processing is as follows:
 
 ![CELPP Directory Structure](images/stages.png)
 
-**NOTE:** pdbblastdb and pdbextracted don't follow the **Stage/Task** convention because they predate [celpprunner.](celpprunner.py)
+**NOTE:** pdbextracted doesn't follow the **Stage/Task** convention because it predates [celpprunner.](celpprunner.py)
 
 All the stages below are created by various scripts that are invoked by [celpprunner.py](celpprunner.py)
 
