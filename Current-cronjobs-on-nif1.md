@@ -8,6 +8,12 @@
   **/data/pdb** is then copied to **/data/pdb.new** and all files are gunzipped.  Once complete **/data/pdb.new**
   is renamed to **/data/pdb.extracted**
 
+* **celpprunner.py**
+
+  **celpprunner.py** is run with **--stage evaluation** flag to run the **evaluation** stage.  This creates    
+  a directory **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.4.<algo>.evaluation** for
+  every docking algorithm run (at the moment only glide).
+
 #### Every Friday at 801 pm Pacific Time the following script is run:
 
 * **celpprunner.py**
