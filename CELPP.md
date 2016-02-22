@@ -1,3 +1,4 @@
+[blast]: http://blast.ncbi.nlm.nih.gov/Blast.cgi
 Before digging into the guts of CELPP two terms,  **Stages** and **Tasks,** need to be defined.  
 
 A **Task** is a set of processing steps.  **Tasks** are identified by a label (dataimport, blastnfilter, glide...) 
@@ -15,6 +16,9 @@ The current flow of processing is as follows:
 **NOTE:** pdbblastdb and pdbextracted don't follow the **Stage/Task** convention because they predate [celpprunner.](celpprunner.py)
 
 All the stages below are created by various scripts that are invoked by [celpprunner.py](celpprunner.py)
+
+#### [stage.1.makeblastdb/](stage.1.makeblastdb)
+* Run by [celpprunner.py](celpprunner.py) script with **--stage makedb** flag as a cron every Friday night at 801pm.  In this stage [celpprunner.py](celpprunner.py) downloads a sequence file to [stage.1.makeblastdb](stage.1.makeblastdb) directory and then runs [makeblastdb][blast] to create a blast database.
 
 #### [stage.1.dataimport/](stage.1.dataimport)
 * Run by [celpprunner.py](celpprunner.py) script with **--stage import** flag as a cron every Friday night at 801pm.  In this stage [celpprunner.py](celpprunner.py) downloads several files to the [stage.1.dataimport](stage.1.dataimport) directory. 
