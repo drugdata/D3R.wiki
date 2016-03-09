@@ -8,6 +8,8 @@
   **/data/pdb** is then copied to **/data/pdb.new** and all files are gunzipped.  Once complete **/data/pdb.new**
   is renamed to **/data/pdb.extracted**
 
+#### Every Tuesday at 1101 pm Pacific Time the following script is run:
+
 * **celpprunner.py**
 
   **celpprunner.py** is run with **--stage evaluation** flag to run the **evaluation** stage.  This creates    
