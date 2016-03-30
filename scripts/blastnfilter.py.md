@@ -26,4 +26,4 @@ usage: blastnfilter --nonpolymertsv --sequencetsv --crystalpH --pdbblastdb
 
 [blastnfilter.log](blastnfilter.log)
 
-Zero or more [pdbid.txt](pdbid.txt) files, one for each "acceptable" hit.
+Zero or more [pdbid.txt](pdbid.txt) files, one for each candidate.
