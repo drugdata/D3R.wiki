@@ -31,7 +31,7 @@ The **Hit** that contains the **Ligand** with the largest maximum common substru
 
 ### Smallest
 
-The **Hit** that contains the **Ligand** with the smallest ([MCSS][mcss]) to the query **Ligand**
+The **Hit** that contains the **Ligand** with the smallest maximum common substructure ([MCSS][mcss]) to the query **Ligand**
 
 ### Target
 
