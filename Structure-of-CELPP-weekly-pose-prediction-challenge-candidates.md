@@ -12,7 +12,7 @@ These candidates have not been prepared, but are merely extracted from the filte
 
 ## Data file name and type
 
-The data will be made available in a [gzipped tar][example] file.  The file will be named with the following convention:
+The data will be made available in a [gzipped][gzip] [tar][tar] file.  The file will be named with the following convention:
 
 ### celpp_weekXX_YYYY.tar.gz
 
