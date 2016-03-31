@@ -12,4 +12,4 @@ Once completed the docked results must be sent back to CELPP via a structure (TO
 
 ### The Data
 
-##### [Proposed hallenge data file structure](Structure-of-CELPP-weekly-pose-prediction-challenge-candidates)
+##### [Proposed challenge data file structure](Structure-of-CELPP-weekly-pose-prediction-challenge-candidates)
