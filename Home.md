@@ -6,9 +6,9 @@ An overview can be found by visiting:
 
 <https://drugdesigndata.org/about/celpp>
 
-### [Join the Challenge](Participating-in-the-Challenge)
+## [Join the Challenge](Participating-in-the-Challenge)
 
  
 
-# 
+
 [CELPP technical documentation](CELPP)
