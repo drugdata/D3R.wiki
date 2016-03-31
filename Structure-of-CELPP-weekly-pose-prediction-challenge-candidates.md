@@ -70,7 +70,7 @@ Within the tar file will be the following structure:
 `-- 5fz3.tar
 ```
 
-## Structure of <target id>.txt file
+## Structure of \<target id\>.txt file
 
 ```
 query, <target id>
