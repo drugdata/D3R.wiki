@@ -7,31 +7,32 @@ This page contains a dictionary of commonly used terms
 
 ### Apo
 
-Highest resolution unbound **Hit**
+  Highest resolution unbound **Hit**
 
 ### Candidate
 
-A protein with similar structure to the **Target** with known 3D coordinates that can be used for pose prediction.
+  A protein with similar structure to the **Target** with known 3D coordinates that can be used for pose prediction.
 
 ### Hit
 
-Internal definition for a potential **Candidate** protein.
+  Internal definition for a potential **Candidate** protein.
 
 ### Holo
 
-Highest resolution **Ligand** bound **Hit**
+  Highest resolution **Ligand** bound **Hit**
 
 ### Ligand
 
-Small molecule that binds to the **Target** with known connectivity and atom types, but unknown conformation and docking pose.
+  Small molecule that binds to the **Target** with known connectivity and atom types, but unknown conformation and docking pose.
 
 ### Largest
 
-The **Hit** that contains the **Ligand** with the largest maximum common substructure ([MCSS][mcss]) to the query **Ligand**
+  The **Hit** that contains the **Ligand** with the largest maximum common substructure ([MCSS][mcss]) to the query **Ligand**
 
 ### Smallest
 
-The **Hit** that contains the **Ligand** with the smallest maximum common substructure ([MCSS][mcss]) to the query **Ligand**
+  The **Hit** that contains the **Ligand** with the smallest maximum common substructure ([MCSS][mcss]) to the query 
+**Ligand**
 
 ### Target
 
