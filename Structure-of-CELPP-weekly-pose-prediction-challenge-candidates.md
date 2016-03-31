@@ -23,7 +23,7 @@ celpp_week10_2016.tar.gz
 Within the tar file will be the following structure:
 
 ```
-<pbdid>/
+<target id>/
         <target id>.txt
         largest-<target id>_<candidate id>-<candidate ligand id>.pdb
         smallest-<target id>_<candidate id>-<candidate ligand id>.pdb
@@ -68,4 +68,30 @@ Within the tar file will be the following structure:
 |   |-- lig_7SI.smi
 |   `-- smallest-5fz3_5a1f-OGA.pdb
 `-- 5fz3.tar
+```
+
+## Structure of <target id>.txt file
+
+```
+query, <target id>
+ph, <ph value>
+ligand, <candidate ligand id>
+inchi, <inchi string of candidate ligand>
+largest, <candidate id>, <candidate ligand id>
+smallest, <candidate id>, <candidate ligand id>
+holo, <candidate id>, <candidate ligand id>
+apo, <candidate id>
+```
+
+#### Example
+
+```
+query, 5fz3
+ph, 7.5
+ligand, 7SI
+inchi, InChI=1S/C11H12O2/c12-8-3-4-9(13)11-7-2-1-6(5-7)10(8)11/h3-4,6-7,12-13H,1-2,5H2/t6-,7+
+largest, 5fz3, 7SI
+smallest, 5a1f, OGA
+holo, 5fyz, NYK
+apo, 5a3p
 ```
