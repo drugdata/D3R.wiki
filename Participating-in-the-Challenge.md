@@ -4,6 +4,8 @@ We are still setting things up, but if you are interested let us know by sending
 
 **drugdesigndata at gmail dot com**
 
+or visit <https://drugdesigndata.org/about/celpp> for contact information.
+
 ### Challenge Overview
 
 Each week CELPP will provide (via flat compressed file) a set of **Candidate** molecules and **Ligands** to be docked by participants.  
