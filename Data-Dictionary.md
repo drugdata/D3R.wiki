@@ -7,7 +7,7 @@ This page contains a dictionary of commonly used terms
 
 ### Apo
 
-Highest resolution unbound blast hit
+Highest resolution unbound **Hit**
 
 ### Candidate
 
@@ -18,6 +18,8 @@ A protein with similar structure to the **Target** with known 3D coordinates tha
 Internal definition for a potential **Candidate** protein.
 
 ### Holo
+
+Highest resolution **Ligand** bound **Hit**
 
 ### Ligand
 
