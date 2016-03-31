@@ -6,6 +6,6 @@ An overview can be found by visiting:
 
 <https://drugdesigndata.org/about/celpp>
 
-### [Structure of challenge data](Structure-of-CELPP-weekly-pose-prediction-challenge-candidates)
+### [Want to Participate in the CELPP Challenge click here for more information](Participating-in-the-Challenge)
 
 ####[CELPP technical documentation](CELPP)
