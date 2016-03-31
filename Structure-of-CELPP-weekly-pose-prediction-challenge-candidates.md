@@ -1,6 +1,8 @@
 [gzip]: https://en.wikipedia.org/wiki/Gzip
 [tar]: https://en.wikipedia.org/wiki/Tar_(computing)
-This page contains the proposed structure of the CELPP weekly pose prediction challenge candidates.  These candidates have not been prepared, but are merely extracted from the filtering stage (stage.2.blastnfilter) and stored in a compressed file for easy download. 
+This page contains the proposed structure of the CELPP weekly pose prediction challenge candidates.  
+
+These candidates have not been prepared, but are merely extracted from the filtering stage (stage.2.blastnfilter) and stored in a compressed file for easy download. 
 
 The data will be made available in a [gzipped][gzip] [tar][tar] file.  The file will be named with the following convention:
 
