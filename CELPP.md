@@ -4,7 +4,7 @@
 
 The figure above shows the processing performed during the [CELPP](CELPP) week.  Basically every Friday the challenge data is prepared and from Saturday until Tuesday users can submit results.  Those results are then evaluated Tuesday evening.
 
-![CELPP Week](wiki/images/celppchallenge.png)
+![CELPP Week](images/celppchallenge.png)
 
 
 Before digging into the guts of CELPP two terms,  **Stages** and **Tasks,** need to be defined.  
