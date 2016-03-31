@@ -12,6 +12,4 @@ Once completed the docked results must be sent back to CELPP via a structure (TO
 
 ### The Data
 
-Here is the proposed format of the challenge data file:
-
-##### [Challenge data file structure](Structure-of-CELPP-weekly-pose-prediction-challenge-candidates)
+##### [Proposed hallenge data file structure](Structure-of-CELPP-weekly-pose-prediction-challenge-candidates)
