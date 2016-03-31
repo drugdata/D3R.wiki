@@ -1,10 +1,13 @@
+[pdbid]: http://www.rcsb.org/pdb/staticHelp.do?p=help/advancedsearch/pdbIDs.html
+[inchi]: https://en.wikipedia.org/wiki/International_Chemical_Identifier
+[mcss]: http://strcomp.protein.osaka-u.ac.jp/kcombu/doc/README_mcs.html
+[pdb]: https://en.wikipedia.org/wiki/Protein_Data_Bank
+
 This page contains a dictionary of commonly used terms
 
-### Target
+### Apo
 
-The protein which has primary sequence released, but not the 3D coordinates.  
-
-  Possible alternate: This is the receptor that contains the ligand pose that will be released.
+Highest resolution unbound blast hit
 
 ### Candidate
 
@@ -14,20 +17,22 @@ A protein with similar structure to the **Target** with known 3D coordinates tha
 
 Internal definition for a potential **Candidate** protein.
 
+### Holo
+
 ### Ligand
 
 Small molecule that binds to the **Target** with known connectivity and atom types, but unknown conformation and docking pose.
 
 ### Largest
 
+The **Hit** that contains the **Ligand** with the largest maximum common substructure ([MCSS][mcss]) to the query **Ligand**
 
 ### Smallest
 
+The **Hit** that contains the **Ligand** with the smallest ([MCSS][mcss]) to the query **Ligand**
 
-### Apo
+### Target
 
-Defines a specific type of **Hit** where number of dockable **Ligands** is zero and all the non-dockable **Ligands** may only be buffers, ions, excipients, or stabilisers.  See filtering sets (TODO MAKE PAGE OF FILTERING SETS)
- 
-### Holo
+The protein which has primary sequence released, but not the 3D coordinates.  
 
-
+  Possible alternate: This is the receptor that contains the ligand pose that will be released.
