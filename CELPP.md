@@ -1,6 +1,6 @@
 [blast]: http://blast.ncbi.nlm.nih.gov/Blast.cgi
 
-![CELPP Week](wiki/images/celppweeksimple.png)
+![CELPP Week](images/celppweeksimple.png)
 
 The figure above shows the processing performed during the [CELPP](CELPP) week.  Basically every Friday the challenge data is prepared and from Saturday until Tuesday users can submit results.  Those results are then evaluated Tuesday evening.
 
