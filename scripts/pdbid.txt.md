@@ -3,7 +3,7 @@
 [mcss]: http://strcomp.protein.osaka-u.ac.jp/kcombu/doc/README_mcs.html
 [pdb]: https://en.wikipedia.org/wiki/Protein_Data_Bank
 
-**\<PDBID\>.txt** contains the following information about the [PDBID][pdbid]
+**\<target id\>.txt** contains the following information about the [PDBID][pdbid]
 
 
 **Format:**
