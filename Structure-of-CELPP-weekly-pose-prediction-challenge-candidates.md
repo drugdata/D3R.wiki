@@ -68,5 +68,4 @@ Within the tar file will be the following structure:
 |   |-- lig_7SI.smi
 |   `-- smallest-5fz3_5a1f-OGA.pdb
 `-- 5fz3.tar
-
 ```
