@@ -40,7 +40,7 @@ $
 
 ## Data file structure
 
-Within the [tar][tar] file will be the following structure.  Definitions of what a **target, candidate, ligand** are can be found [here](Data-Dictionary)
+Within the [tar][tar] file will be the following structure:
 
 ```
 <target id>/
@@ -53,6 +53,7 @@ Within the [tar][tar] file will be the following structure.  Definitions of what
         lig_<candidate ligand id>.inchi
         lig_<candidate ligand id>.mol
 ```
+Definitions of what a **target, candidate, ligand** are can be found [here](Data-Dictionary)
 
 #### Example 
 
