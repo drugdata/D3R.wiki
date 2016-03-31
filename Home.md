@@ -6,6 +6,7 @@ The figure above shows the processing performed during the [CELPP](CELPP) week. 
 
 ![CELPP Week](wiki/images/celppchallenge.png)
 
+[File structure of CELPP weekly pose predication challenge](Structure-of-CELPP-weekly-pose-prediction-challenge-candidates)
 For more information see [CELPP](CELPP).
 
 [Developer Topics](Developer-topics)
