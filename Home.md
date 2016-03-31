@@ -4,6 +4,6 @@ This wiki provides technical documentation on how [CELPP](CELPP) works, an overv
 
 ### [Structure of challenge data](Structure-of-CELPP-weekly-pose-prediction-challenge-candidates)
 
-[CELPP](CELPP)
+####[CELPP](CELPP)
 
 #### [Developer Topics](Developer-topics)
