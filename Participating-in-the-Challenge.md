@@ -6,3 +6,4 @@ Once completed the docked results must be sent back to CELPP via a structure (TO
 
 ## Structure of challenge data provided by CELPP
 
+[Challenge data file](Structure-of-CELPP-weekly-pose-prediction-challenge-candidates)
