@@ -22,7 +22,7 @@ celpp_week10_2016.tar.gz
 
 Within the tar file will be the following structure:
 
-```Bash
+```
 <pbdid>/
         <target id>.txt
         largest-<target id>_<candidate id>-<candidate ligand id>.pdb
@@ -36,7 +36,7 @@ Within the tar file will be the following structure:
 
 #### Example 
 
-```Bash
+```
 .
 |-- 5a0i
 |   |-- 5a0i.txt
