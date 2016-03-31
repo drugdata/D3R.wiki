@@ -40,7 +40,7 @@ $
 
 ## Data file structure
 
-Within the [tar][tar] file will be the following structure:
+Within the [tar][tar] file will be the following structure.  Definitions of what a **target, candidate, ligand** are can be found [here](Data-Dictionary)
 
 ```
 <target id>/
