@@ -8,9 +8,9 @@ These candidates have not been prepared, but are merely extracted from the filte
 
 The data will be made available in a [gzipped][gzip] [tar][tar] file.  The file will be named with the following convention:
 
-### celpp_week#_XXXX.tar.gz
+### celpp_week$$_XXXX.tar.gz
 
-The  __\##__  will denote the week of the year ie 10 and **XXXX** will denote the year ie: 2016.
+The  __$$__  will denote the week of the year ie 10 and **XXXX** will denote the year ie: 2016.
 
 #### Example
 
