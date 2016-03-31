@@ -8,4 +8,6 @@ An overview can be found by visiting:
 
 ### [Join the Challenge](Participating-in-the-Challenge)
 
-####[CELPP technical documentation](CELPP)
+
+
+[CELPP technical documentation](CELPP)
