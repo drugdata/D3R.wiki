@@ -8,12 +8,5 @@ A higher level overview can be found by visiting:
 
 ### [Joining the Challenge](Participating-in-the-Challenge)
 
-  
-  
-  
-  
-    
-    
-    
-
+<p />
 [CELPP technical documentation](CELPP)
