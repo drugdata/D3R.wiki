@@ -8,15 +8,28 @@ These candidates have not been prepared, but are merely extracted from the filte
 
 The data will be made available in a [gzipped][gzip] [tar][tar] file.  The file will be named with the following convention:
 
-### celpp_week$$_XXXX.tar.gz
+### celpp_weekXX_YYYY.tar.gz
 
-The  __$$__  will denote the week of the year ie 10 and **XXXX** will denote the year ie: 2016.
+The  **XX**  will denote the week of the year ie 10 and **YYYY** will denote the year ie: 2016.
+
 
 #### Example
 
 ```Bash
 celpp_week10_2016.tar.gz
 ```
+
+The above compressed file will uncompress to a directory with the same name:
+
+```Bash
+tar -zxf celpp_week10_2016.tar.gz
+ls -la
+drwxrwxr-x. 3 bob bob      73 Mar 31 15:48 .
+drwxr-xr-x. 8 bob bob    4096 Mar 31 15:48 ..
+drwxrwxr-x. 5 bob bob      55 Mar 31 15:10 celpp_week10_2016
+-rw-rw-r--. 1 bob bob 1055052 Mar 31 15:48 celpp_week10_2016.tar.gz
+```
+
 
 ## Data file structure
 
