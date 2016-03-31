@@ -10,6 +10,11 @@ The data will be made available in a [gzipped][gzip] [tar][tar] file.  The file 
 
 The **#** will denote the week of the year ie 10 and **XXXX** will denote the year ie: 2016.
 
+**Example:**
+```Bash
+celpp_week10_2016.tar.gz
+```
+
 Within the tar file will be the following structure:
 
 ```Bash
