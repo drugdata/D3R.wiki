@@ -10,7 +10,7 @@ The data will be made available in a [gzipped][gzip] [tar][tar] file.  The file 
 
 ### celpp_week#_XXXX.tar.gz
 
-The  \##  will denote the week of the year ie 10 and **XXXX** will denote the year ie: 2016.
+The  __\##__  will denote the week of the year ie 10 and **XXXX** will denote the year ie: 2016.
 
 #### Example
 
