@@ -21,7 +21,14 @@ celpp_week10_2016.tar.gz
 
 Within the tar file will be the following structure:
 
-
-    <pbdid>/**hi**
-         
-
+```Bash
+<pbdid>/
+        <target id>.txt
+        largest-<target id>_<candidate id>-<candidate ligand id>.pdb
+        smallest-<target id>_<candidate id>-<candidate ligand id>.pdb
+        holo-<target id>_<candidate id>-<candidate ligand id>.pdb
+        apo-<target id>_<candidate id>-<candidate ligand id>.pdb
+        lig_<candidate ligand id>.smi 
+        lig_<candidate ligand id>.inchi
+        lig_<candidate ligand id>.mol
+```
