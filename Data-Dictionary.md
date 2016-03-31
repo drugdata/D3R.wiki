@@ -7,7 +7,6 @@ This page contains a dictionary of commonly used terms
 
 ### Apo
 
->
 Highest resolution unbound **Hit**
 
 ### Candidate
