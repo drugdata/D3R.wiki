@@ -21,13 +21,13 @@ Highest resolution unbound **Hit**
 
   Highest resolution **Ligand** bound **Hit**
 
-### Ligand
-
-  Small molecule that binds to the **Target** with known connectivity and atom types, but unknown conformation and docking pose.
-
 ### Largest
 
   The **Hit** that contains the **Ligand** with the largest maximum common substructure ([MCSS][mcss]) to the query **Ligand**
+
+### Ligand
+
+  Small molecule that binds to the **Target** with known connectivity and atom types, but unknown conformation and docking pose.
 
 ### Smallest
 
