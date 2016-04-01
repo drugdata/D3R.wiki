@@ -37,5 +37,3 @@ Highest resolution unbound **Hit**
 ### Target
 
 The protein which has primary sequence released, but not the 3D coordinates.  
-
-  Possible alternate: This is the receptor that contains the ligand pose that will be released.
