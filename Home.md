@@ -4,12 +4,12 @@ This wiki provides technical documentation on how [CELPP](CELPP) works.
 
 # Given
 
-![celpp challenge given](images/celpp_challenge_given.png)
+![celpp challenge given](wiki/images/celpp_challenge_given.png)
 
 
 # Predict
 
-![celpp challenge predict](images/celpp_challenge_predict.png)
+![celpp challenge predict](wiki/images/celpp_challenge_predict.png)
 
 
 ### [Joining the Challenge](Participating-in-the-Challenge)
