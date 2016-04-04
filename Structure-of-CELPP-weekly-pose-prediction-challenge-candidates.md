@@ -9,7 +9,7 @@ This page contains the proposed file structure of the CELPP weekly pose predicti
 
 These candidates have not been prepared, but are merely extracted from the filtering stage [blastnfilter](stage.2.blastnfilter) and stored in a compressed [file][example] for easy download. 
 
-## Example file
+## Example file (WARNING NOT FINAL VERSION)
 
 <https://ucsd-cddi.box.com/celppexample>
 
