@@ -55,6 +55,9 @@ readme.txt
         lig_<target ligand id>.smi 
         lig_<target ligand id>.inchi
         lig_<target ligand id>.mol
+.
+.
+.
 ```
 Definitions of what a **target, candidate, ligand** are can be found [here](Data-Dictionary)
 
