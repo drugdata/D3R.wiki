@@ -14,6 +14,8 @@ Once completed the docked results must be sent back to CELPP via a structure (TO
 
 ### The Data
 
-CELPP selects candidates from **tsv** files downloaded from this site <http://www.wwpdb.org/download/downloads>
-
 ##### [Proposed challenge data file structure](Structure-of-CELPP-weekly-pose-prediction-challenge-candidates)
+
+
+**NOTE:** CELPP selects candidates from **tsv** files downloaded from this site <http://www.wwpdb.org/download/downloads>
+
