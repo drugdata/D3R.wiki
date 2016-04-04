@@ -43,6 +43,9 @@ Within the [tar][tar] file will be the following structure:
 
 ```
 readme.txt
+new_release_crystallization_pH.tsv
+new_release_structure_nonpolymer.tsv
+new_release_structure_sequence.tsv
 <target id>/
         <target id>.txt
         largest-<target id>_<candidate id>-<candidate ligand id>.pdb
@@ -137,6 +140,11 @@ dataset.
 Within this readme.txt is a description of the data in this tar file as well as 
 a summary of the Blastnfilter run which generated these Candidates. 
 
+Tsv files downloaded from:
+
+http://www.wwpdb.org/files/new_release_structure_sequence.tsv
+http://www.wwpdb.org/files/new_release_structure_nonpolymer.tsv
+http://www.wwpdb.org/files/new_release_crystallization_pH.tsv
 
 Structure of data:
 
@@ -170,6 +178,12 @@ Below is a definition of the files and directories within this tar file:
 
   -- Description of data and output from celpp blastnfilter stage of 
      processing.
+
+[new_release_crystallization_pH.tsv]
+[new_release_structure_nonpolymer.tsv]
+[new_release_structure_sequence.tsv]
+
+  -- Tsv files downloaded from: http://www.wwpdb.org/files
 
 [<target id>]/
         [<target id>.txt]
