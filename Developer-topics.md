@@ -133,5 +133,3 @@ make dist
 ```
 
 The wheel file will be created under **dist/** directory
-
-For deployment to **nif1** see [Deploying D3R to nif1](Deploying-D3R-to-nif1)
