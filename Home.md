@@ -12,6 +12,10 @@ This wiki provides technical documentation on how [CELPP](CELPP) works.
 ![celpp challenge predict](wiki/images/celpp_challenge_predict.png)
 
 
+# Evaluation
+
+![celpp challenge predict](wiki/images/celpp_challenge_evaluate.png)
+
 ### [Joining the Challenge](Participating-in-the-Challenge)
 
 Additional information can be found by visiting:
