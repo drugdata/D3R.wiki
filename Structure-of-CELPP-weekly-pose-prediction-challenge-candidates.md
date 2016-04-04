@@ -1,6 +1,5 @@
 [gzip]: https://en.wikipedia.org/wiki/Gzip
 [tar]: https://en.wikipedia.org/wiki/Tar_(computing)
-[example]: https://ucsd-cddi.box.com/celppexample
 
 
 # WARNING FORMAT NOT FINALIZED
@@ -11,7 +10,7 @@ These candidates have not been prepared, but are merely extracted from the filte
 
 ## Example file (WARNING NOT FINAL VERSION)
 
-<https://ucsd-cddi.box.com/celppexample>
+Coming soon...
 
 ## Data file name and type
 
