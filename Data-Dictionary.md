@@ -20,7 +20,7 @@ Highest resolution unbound **Hit**
 
 ### Hit
 
-  Internal definition for a potential **Candidate** protein.
+  A potential **Candidate** protein.
 
 ### Holo
 
@@ -28,20 +28,19 @@ Highest resolution unbound **Hit**
 
 ### Largest
 
-  The **Hit** that contains the **Ligand** with the largest maximum common substructure ([MCSS][mcss]) to the query **Ligand**
+  The **Hit** that contains the **Ligand** with the largest maximum common substructure ([MCSS][mcss]) to the **Target Ligand**
 
 ### Ligand
 
-  Small molecule that binds to the **Target** with known connectivity and atom types, but unknown conformation and docking pose.
+  Small molecule that binds to the **Target** or **Candidate.**
 
 ### Smallest
 
-  The **Hit** that contains the **Ligand** with the smallest maximum common substructure ([MCSS][mcss]) to the query 
-**Ligand**
+  The **Hit** that contains the **Ligand** with the smallest maximum common substructure ([MCSS][mcss]) to the **Target Ligand**
 
 ### Target
 
-The protein which has primary sequence released, but not the [3D coordinates][3d].  
+The protein which has primary sequence released, but not the [3D coordinates][3d].    
 
 ### Target Ligand
 
