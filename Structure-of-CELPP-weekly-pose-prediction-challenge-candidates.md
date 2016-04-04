@@ -100,8 +100,8 @@ Definitions of what a **target, candidate, ligand** are can be found [here](Data
 ```
 query, <target id>
 ph, <ph value>
-ligand, <candidate ligand id>
-inchi, <inchi string of candidate ligand>
+ligand, <target ligand id>
+inchi, <inchi string of target ligand>
 largest, <candidate id>, <candidate ligand id>
 smallest, <candidate id>, <candidate ligand id>
 holo, <candidate id>, <candidate ligand id>
