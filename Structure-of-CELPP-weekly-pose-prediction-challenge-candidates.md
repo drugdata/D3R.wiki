@@ -45,6 +45,7 @@ $
 Within the [tar][tar] file will be the following structure:
 
 ```
+readme.txt
 <target id>/
         <target id>.txt
         largest-<target id>_<candidate id>-<candidate ligand id>.pdb
