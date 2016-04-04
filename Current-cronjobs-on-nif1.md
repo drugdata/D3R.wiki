@@ -16,7 +16,7 @@
   a directory **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.4.<algo>.evaluation** for
   every docking algorithm run (at the moment only glide).
 
-#### Every Friday at 801 pm Pacific Time the following script is run:
+#### Every Saturday at 901 am Pacific Time the following script is run:
 
 * **celpprunner.py**
 
