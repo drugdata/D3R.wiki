@@ -10,7 +10,7 @@ Every Saturday morning the challenge data is prepared and from Sunday morning un
 
 The figure below has a further breakdown of processing occuring during the CELPP week.
 
-![CELPP Week](images/celppchallenge.png)
+![CELPP Week](images/celpp_challenge.png)
 
 ### CELPP data structure
 
