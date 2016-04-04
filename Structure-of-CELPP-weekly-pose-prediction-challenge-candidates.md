@@ -6,11 +6,11 @@
 
 This page contains the proposed file structure of the CELPP weekly pose prediction challenge candidates.  
 
-These candidates have not been prepared, but are merely extracted from the filtering stage [blastnfilter](stage.2.blastnfilter) and stored in a compressed **ADD LINK HERE** for easy download. 
+These candidates have not been prepared, but are merely extracted from the filtering stage [blastnfilter](stage.2.blastnfilter) and stored in a compressed <https://ucsd-cddi.box.com/celppexampleone> for easy download. 
 
 ## Example file
 
-**ADD LINK HERE**
+<https://ucsd-cddi.box.com/celppexampleone>
 
 ## Data file name and type
 
@@ -91,8 +91,7 @@ Definitions of what a **target, candidate, ligand** are can be found [here](Data
 |   |-- lig_THP.mol
 |   |-- lig_THP.smi
 |   `-- smallest-5j1z_4eqp-THP.pdb
-|-- readme.txt
-`-- summary.txt
+`-- readme.txt
 ```
 
 ## Structure of \<target id\>.txt file
