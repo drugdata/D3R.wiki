@@ -2,6 +2,9 @@
 [tar]: https://en.wikipedia.org/wiki/Tar_(computing)
 [example]: https://ucsd-cddi.box.com/celppexample
 
+
+# WARNING FORMAT NOT FINALIZED
+
 This page contains the proposed file structure of the CELPP weekly pose prediction challenge candidates.  
 
 These candidates have not been prepared, but are merely extracted from the filtering stage [blastnfilter](stage.2.blastnfilter) and stored in a compressed [file][example] for easy download. 
