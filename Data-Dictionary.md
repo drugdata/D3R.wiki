@@ -13,6 +13,10 @@ Highest resolution unbound **Hit**
 
   A protein with similar structure to the **Target** with known 3D coordinates that can be used for pose prediction.
 
+### Candidate Ligand
+
+  A **Ligand** linked with the **Candidate** protein with known 3D coordinates.
+
 ### Hit
 
   Internal definition for a potential **Candidate** protein.
@@ -37,3 +41,7 @@ Highest resolution unbound **Hit**
 ### Target
 
 The protein which has primary sequence released, but not the 3D coordinates.  
+
+### Target Ligand
+
+The **Ligand** linked with the **Target** protein which has primary sequence released, but not the 3D coordinates.
