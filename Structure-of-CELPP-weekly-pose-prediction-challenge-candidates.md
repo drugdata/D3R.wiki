@@ -51,9 +51,9 @@ Within the [tar][tar] file will be the following structure:
         smallest-<target id>_<candidate id>-<candidate ligand id>.pdb
         holo-<target id>_<candidate id>-<candidate ligand id>.pdb
         apo-<target id>_<candidate id>-<candidate ligand id>.pdb
-        lig_<candidate ligand id>.smi 
-        lig_<candidate ligand id>.inchi
-        lig_<candidate ligand id>.mol
+        lig_<target ligand id>.smi 
+        lig_<target ligand id>.inchi
+        lig_<target ligand id>.mol
 ```
 Definitions of what a **target, candidate, ligand** are can be found [here](Data-Dictionary)
 
