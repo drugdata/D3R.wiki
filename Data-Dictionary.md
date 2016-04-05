@@ -8,7 +8,7 @@ This page contains a dictionary of commonly used terms
 
 ### Apo
 
-Highest resolution unbound **Candidate**
+Highest resolution unbound **Candidate** protein.
 
 ### Candidate
 
@@ -24,19 +24,19 @@ Highest resolution unbound **Candidate**
 
 ### Holo
 
-  Highest resolution **Ligand** bound **Candidate.**
+  Highest resolution **Ligand** bound **Candidate** protein.
 
 ### Largest
 
-  The **Candidate** that contains the **Ligand** with the largest maximum common substructure ([MCSS][mcss]) to the **Target Ligand.**
+  The **Candidate** protein that contains the **Ligand** with the largest maximum common substructure ([MCSS][mcss]) to the **Target Ligand.**
 
 ### Ligand
 
-  Small molecule that binds to the **Target** or **Candidate.**
+  Small molecule that binds to the **Target** or **Candidate** protein.
 
 ### Smallest
 
-  The **Candidate** that contains the **Ligand** with the smallest maximum common substructure ([MCSS][mcss]) to the **Target Ligand.**
+  The **Candidate** protein that contains the **Ligand** with the smallest maximum common substructure ([MCSS][mcss]) to the **Target Ligand.**
 
 ### Target
 
