@@ -28,7 +28,7 @@ Highest resolution unbound **Candidate** protein.
 
 ### Largest
 
-  The **Candidate** protein that contains the ligand with the largest maximum common substructure ([MCSS][mcss]) to the **Target Ligand.**
+  The **Candidate** protein that contains the ligand with the largest maximum common substructure ([MCSS][mcss]) to the **Target** ligand.
 
 ### Ligand
 
@@ -36,12 +36,12 @@ Highest resolution unbound **Candidate** protein.
 
 ### Smallest
 
-  The **Candidate** protein that contains the ligand with the smallest maximum common substructure ([MCSS][mcss]) to the **Target Ligand.**
+  The **Candidate** protein that contains the ligand with the smallest maximum common substructure ([MCSS][mcss]) to the **Target** ligand.
 
 ### Target
 
 The protein which has primary sequence released, but not the [3D coordinates][3d].    
 
-### Target Ligand
+### Target ligand
 
 The igand linked with the **Target** protein which has [Inchi][inchi] format released.
