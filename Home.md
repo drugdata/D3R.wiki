@@ -8,17 +8,17 @@ Additional information can be found by visiting:
 <https://drugdesigndata.org/about/celpp>
 
 
-# Given
+# Given by D3R
 
 ![celpp challenge given](wiki/images/celpp_challenge_given.png)
 
 
-# Predict
+# Predicted by You
 
 ![celpp challenge predict](wiki/images/celpp_challenge_predict.png)
 
 
-# Evaluation
+# Evaluated by D3R
 
 ![celpp challenge predict](wiki/images/celpp_challenge_evaluate.png)
 
