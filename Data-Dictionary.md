@@ -12,15 +12,15 @@ Highest resolution unbound **Hit**
 
 ### Candidate
 
-  A protein with similar structure to the **Target** with known [3D coordinates][3d] that can be used for pose prediction.
+  A protein with [3D coordinates][3d] and similar sequence to the **Target** that can be used for pose prediction.
 
 ### Candidate Ligand
 
-  A **Ligand** linked with the **Candidate** protein with known [3D coordinates][3d].
+  A **Ligand** co-crystallized in the **Candidate** protein with known [3D coordinates][3d].
 
 ### Hit
 
-  A potential **Candidate** protein.
+  A term internal to **BlastNFilter** that refers to a potential **Candidate** protein.
 
 ### Holo
 
