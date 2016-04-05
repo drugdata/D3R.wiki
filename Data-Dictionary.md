@@ -14,7 +14,7 @@ Highest resolution unbound **Candidate** protein.
 
   A protein with [3D coordinates][3d] and similar sequence to the **Target** that can be used for pose prediction.
 
-### Candidate Ligand
+### Candidate ligand
 
   A ligand co-crystallized in the **Candidate** protein with known [3D coordinates][3d].
 
