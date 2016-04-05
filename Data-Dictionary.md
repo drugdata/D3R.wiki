@@ -24,11 +24,11 @@ Highest resolution unbound **Candidate** protein.
 
 ### Holo
 
-  Highest resolution **Ligand** bound **Candidate** protein.
+  Highest resolution ligand bound **Candidate** protein.
 
 ### Largest
 
-  The **Candidate** protein that contains the **Ligand** with the largest maximum common substructure ([MCSS][mcss]) to the **Target Ligand.**
+  The **Candidate** protein that contains the ligand with the largest maximum common substructure ([MCSS][mcss]) to the **Target Ligand.**
 
 ### Ligand
 
@@ -36,7 +36,7 @@ Highest resolution unbound **Candidate** protein.
 
 ### Smallest
 
-  The **Candidate** protein that contains the **Ligand** with the smallest maximum common substructure ([MCSS][mcss]) to the **Target Ligand.**
+  The **Candidate** protein that contains the ligand with the smallest maximum common substructure ([MCSS][mcss]) to the **Target Ligand.**
 
 ### Target
 
@@ -44,4 +44,4 @@ The protein which has primary sequence released, but not the [3D coordinates][3d
 
 ### Target Ligand
 
-The **Ligand** linked with the **Target** protein which has [Inchi][inchi] format released.
+The igand linked with the **Target** protein which has [Inchi][inchi] format released.
