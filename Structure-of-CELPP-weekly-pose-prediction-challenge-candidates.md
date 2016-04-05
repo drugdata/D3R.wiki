@@ -250,7 +250,7 @@ Below is a definition of the files and directories within this tar file:
 
 
 Blastnfilter summary
-=======================================================================
+====================
  
 INPUT SUMMARY
   entries:                             214
