@@ -1,3 +1,4 @@
+[pdb]: http://www.rcsb.org/pdb/static.do?p=file_formats/pdb/index.html
 ## The Challenge
 
 We are still setting things up, but if you are interested let us know by sending an email to: 
@@ -8,7 +9,7 @@ or visit <https://drugdesigndata.org/about/celpp> for contact information.
 
 ### Challenge Overview
 
-Each week CELPP will provide (via flat compressed file) a set of **Candidate** molecules and **Ligands** to be docked by participants.  
+Each week CELPP will provide (via flat compressed file) a set of **Candidate** [PDBs][pdb] and **Ligands** to be docked by participants.  
 
 Once completed the docked results must be sent back to CELPP via a structure (TO BE DEFINED) before the 3D structures are released by the PDB (Tuesday afternoon Pacific Day light time).  
 
