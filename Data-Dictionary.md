@@ -16,7 +16,7 @@ Highest resolution unbound **Candidate** protein.
 
 ### Candidate Ligand
 
-  A **Ligand** co-crystallized in the **Candidate** protein with known [3D coordinates][3d].
+  A ligand co-crystallized in the **Candidate** protein with known [3D coordinates][3d].
 
 ### Hit
 
