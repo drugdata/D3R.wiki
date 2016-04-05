@@ -8,7 +8,7 @@ This page contains a dictionary of commonly used terms
 
 ### Apo
 
-Highest resolution unbound **Hit**
+Highest resolution unbound **Candidate**
 
 ### Candidate
 
@@ -24,11 +24,11 @@ Highest resolution unbound **Hit**
 
 ### Holo
 
-  Highest resolution **Ligand** bound **Hit.**
+  Highest resolution **Ligand** bound **Candidate.**
 
 ### Largest
 
-  The **Hit** that contains the **Ligand** with the largest maximum common substructure ([MCSS][mcss]) to the **Target Ligand.**
+  The **Candidate** that contains the **Ligand** with the largest maximum common substructure ([MCSS][mcss]) to the **Target Ligand.**
 
 ### Ligand
 
@@ -36,7 +36,7 @@ Highest resolution unbound **Hit**
 
 ### Smallest
 
-  The **Hit** that contains the **Ligand** with the smallest maximum common substructure ([MCSS][mcss]) to the **Target Ligand.**
+  The **Candidate** that contains the **Ligand** with the smallest maximum common substructure ([MCSS][mcss]) to the **Target Ligand.**
 
 ### Target
 
