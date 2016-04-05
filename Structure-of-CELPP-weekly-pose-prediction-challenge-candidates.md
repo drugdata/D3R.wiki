@@ -48,6 +48,7 @@ new_release_structure_nonpolymer.tsv
 new_release_structure_sequence.tsv
 <target id>/
         <target id>.txt
+        <target id>.fasta
         largest-<target id>_<candidate id>-<candidate ligand id>.pdb
         smallest-<target id>_<candidate id>-<candidate ligand id>.pdb
         holo-<target id>_<candidate id>-<candidate ligand id>.pdb
