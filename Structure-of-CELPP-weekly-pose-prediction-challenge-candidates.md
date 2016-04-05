@@ -59,7 +59,7 @@ new_release_structure_sequence.tsv
 .
 .
 ```
-Definitions of what a **target, candidate, ligand** are can be found [here](Data-Dictionary)
+Definitions of **target, candidate, ligand, apo, holo, largest, & smallest** can be found [here](Data-Dictionary)
 
 #### Example 
 
