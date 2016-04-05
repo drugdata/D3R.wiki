@@ -24,11 +24,11 @@ Highest resolution unbound **Hit**
 
 ### Holo
 
-  Highest resolution **Ligand** bound **Hit**
+  Highest resolution **Ligand** bound **Hit.**
 
 ### Largest
 
-  The **Hit** that contains the **Ligand** with the largest maximum common substructure ([MCSS][mcss]) to the **Target Ligand**
+  The **Hit** that contains the **Ligand** with the largest maximum common substructure ([MCSS][mcss]) to the **Target Ligand.**
 
 ### Ligand
 
@@ -36,7 +36,7 @@ Highest resolution unbound **Hit**
 
 ### Smallest
 
-  The **Hit** that contains the **Ligand** with the smallest maximum common substructure ([MCSS][mcss]) to the **Target Ligand**
+  The **Hit** that contains the **Ligand** with the smallest maximum common substructure ([MCSS][mcss]) to the **Target Ligand.**
 
 ### Target
 
@@ -44,4 +44,4 @@ The protein which has primary sequence released, but not the [3D coordinates][3d
 
 ### Target Ligand
 
-The **Ligand** linked with the **Target** protein which has primary sequence released, but not the [3D coordinates][3d].
+The **Ligand** linked with the **Target** protein which has [Inchi][inchi] format released.
