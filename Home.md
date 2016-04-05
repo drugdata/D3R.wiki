@@ -2,6 +2,12 @@ Continuous Evaluation for Ligand Pose Prediction (CELPP)  [CELPP](CELPP) is a we
 
 This wiki provides technical documentation on how [CELPP](CELPP) works. 
 
+### [Joining the Challenge](Participating-in-the-Challenge)
+
+Additional information can be found by visiting:
+<https://drugdesigndata.org/about/celpp>
+
+
 # Given
 
 ![celpp challenge given](wiki/images/celpp_challenge_given.png)
@@ -16,10 +22,6 @@ This wiki provides technical documentation on how [CELPP](CELPP) works.
 
 ![celpp challenge predict](wiki/images/celpp_challenge_evaluate.png)
 
-### [Joining the Challenge](Participating-in-the-Challenge)
-
-Additional information can be found by visiting:
-<https://drugdesigndata.org/about/celpp>
 
 
 
