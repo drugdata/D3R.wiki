@@ -191,6 +191,10 @@ Below is a definition of the files and directories within this tar file:
 
            --  Summary of Blastnfilter results for target protein 
                with PDBID.
+        
+        [<target id>.fasta]   
+
+           --  Sequence of target protein with PDBID.
 
         [largest-<target id>_<candidate id>-<candidate ligand id>.pdb]
 
