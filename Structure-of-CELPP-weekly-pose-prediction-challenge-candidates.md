@@ -141,13 +141,15 @@ dataset.
 Within this readme.txt is a description of the data in this tar file as well as 
 a summary of the Blastnfilter run which generated these Candidates. 
 
-Tsv files downloaded from:
+Tsv files downloaded from
+=========================
 
 http://www.wwpdb.org/files/new_release_structure_sequence.tsv
 http://www.wwpdb.org/files/new_release_structure_nonpolymer.tsv
 http://www.wwpdb.org/files/new_release_crystallization_pH.tsv
 
-Structure of data:
+Structure of data overview
+==========================
 
 This tar file contains a set of directories set to the name of Targets.  
 Targets are proteins which have primary sequence released, 
@@ -166,7 +168,8 @@ or
 https://drugdesigndata.org/about/celpp
 
 
-Structure of data:
+Structure of data
+=================
 
 Below is a definition of the files and directories within this tar file:
 
@@ -192,7 +195,7 @@ Below is a definition of the files and directories within this tar file:
            --  Summary of Blastnfilter results for target protein 
                with PDBID.
         
-        [<target id>.fasta]   
+        [<target id>.fasta]
 
            --  Sequence of target protein with PDBID.
 
