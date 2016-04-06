@@ -1,4 +1,4 @@
-This directory contains output from genchallenge.py script which takes candidates from stage.3.blastnfilter and generates a sub directory representing the challenge data.
+This directory contains output from [genchallengedata.py](genchallengedata.py) script which takes candidates from [stage.3.blastnfilter](stage.3.blastnfilter) and generates a sub directory representing the challenge data.
 
 ```
 stage.4.challengedata/
