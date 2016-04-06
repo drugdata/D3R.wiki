@@ -1,7 +1,7 @@
-This directory will contain output from [glidedocking.py](glidedocking.py) script which will dock data from [stage.3.proteinligprep](stage.3.proteinligprep)
+This directory will contain output from [glidedocking.py](glidedocking.py) script which will dock data from [stage.4.proteinligprep](stage.4.proteinligprep)
 
 ```Bash
-stage.4.glide/
+stage.5.glide/
               <pdbid>/
                       largest/
                                <glide output>
