@@ -35,20 +35,20 @@ All the stages below are created by various scripts that are invoked by [celppru
 #### [stage.1.makeblastdb/](stage.1.makeblastdb)
 * Run by [celpprunner.py](celpprunner.py) script with **--stage makedb** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celpprunner.py) downloads a sequence file to [stage.1.makeblastdb](stage.1.makeblastdb) directory and then runs [makeblastdb][blast] to create a blast database.
 
-#### [stage.2.dataimport/](stage.1.dataimport)
+#### [stage.2.dataimport/](stage.2.dataimport)
 * Run by [celpprunner.py](celpprunner.py) script with **--stage import** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celpprunner.py) downloads **tsv** files from <http://www.wwpdb.org/files/new_release_structure_sequence.tsv> to the [stage.1.dataimport](stage.1.dataimport) directory. 
 
 #### [stage.3.blastnfilter/](stage.3.blastnfilter)
 * Run by [celpprunner.py](celppruner.py) script with **--stage blast** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celppruner.py) runs [blastnfilter.py](blastnfilter.py) and [postanalysis.py](postanalysis.py) python scripts which finds candidate molecules eligible for docking.
 
-#### [stage.4.proteinligprep/](stage.3.proteinligprep)
+#### [stage.4.proteinligprep/](stage.4.proteinligprep)
 * Run by [celpprunner.py](celppruner.py) script with **--stage proteinligprep** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celppruner.py) runs [proteinligprep.py](proteinligprep.py) script which prepares candidate protein and ligands for docking.
 
-#### [stage.5.glide/](stage.4.glide)
+#### [stage.5.glide/](stage.5.glide)
 * Run by [celpprunner.py](celppruner.py) script with **--stage glide** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celppruner.py) runs [glide.py](glide.py) script which runs glide docking program.
 
-#### [stage.6.glide.evaluation/](stage.5.glide.evaluation)
-* Output of running [evaluation.py](evaluation.py) script on glide output [stage.4.glide](stage.4.glide) 
+#### [stage.6.glide.evaluation/](stage.6.glide.evaluation)
+* Output of running [evaluation.py](evaluation.py) script on glide output [stage.5.glide](stage.5.glide) 
 
 In all the **stages** above when the process starts a [start](start) file should 
 be placed in the directory with pid of process and upon completion
