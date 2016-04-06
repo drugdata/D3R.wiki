@@ -38,7 +38,7 @@ All the stages below are created by various scripts that are invoked by [celppru
 #### [stage.2.dataimport/](stage.1.dataimport)
 * Run by [celpprunner.py](celpprunner.py) script with **--stage import** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celpprunner.py) downloads **tsv** files from <http://www.wwpdb.org/files/new_release_structure_sequence.tsv> to the [stage.1.dataimport](stage.1.dataimport) directory. 
 
-#### [stage.3.blastnfilter/](stage.2.blastnfilter)
+#### [stage.3.blastnfilter/](stage.3.blastnfilter)
 * Run by [celpprunner.py](celppruner.py) script with **--stage blast** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celppruner.py) runs [blastnfilter.py](blastnfilter.py) and [postanalysis.py](postanalysis.py) python scripts which finds candidate molecules eligible for docking.
 
 #### [stage.4.proteinligprep/](stage.3.proteinligprep)
