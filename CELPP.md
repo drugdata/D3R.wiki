@@ -41,6 +41,9 @@ All the stages below are created by various scripts that are invoked by [celppru
 #### [stage.3.blastnfilter/](stage.3.blastnfilter)
 * Run by [celpprunner.py](celppruner.py) script with **--stage blast** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celppruner.py) runs [blastnfilter.py](blastnfilter.py) and [postanalysis.py](postanalysis.py) python scripts which finds candidate molecules eligible for docking.
 
+#### [stage.4.challengedata/](stage.4.challengedata)
+* Run by [celpprunner.py](celppruner.py) script with **--stage challengedata** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celppruner.py) runs [genchallengedata.py](genchallengedata.py) script which prepares challenge data file.
+
 #### [stage.4.proteinligprep/](stage.4.proteinligprep)
 * Run by [celpprunner.py](celppruner.py) script with **--stage proteinligprep** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celppruner.py) runs [proteinligprep.py](proteinligprep.py) script which prepares candidate protein and ligands for docking.
 
