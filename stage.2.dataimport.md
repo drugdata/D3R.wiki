@@ -1,7 +1,7 @@
-In this stage [celpprunner.py](celpprunner.py) downloads several files
+In this stage [celpprunner.py](celpprunner.py) downloads several files.
 
 ```Bash
-stage.1.dataimport/
+stage.2.dataimport/
                    start
                    complete
                    new_release_structure_nonpolymer.tsv
