@@ -1,4 +1,4 @@
-**genchallengedata.py** takes output from stage.3.blastnfilter and creates directory of challenge data.
+**genchallengedata.py** takes output from [stage.3.blastnfilter](stage.3.blastnfilter) and creates directory of challenge data.
 
 This script should generate data that matches the structure defined [here](Structure-of-CELPP-weekly-pose-prediction-challenge-candidates) minus the following files which will be added by [stage.4.challengedata](stage.4.challengedata) stage code: 
 
