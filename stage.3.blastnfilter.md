@@ -4,11 +4,11 @@
 
 In this stage candidate molecules are filtered via [blast][blast] by the [blastnfilter.py](blastnfilter.py) script.  Upon successful completion [postanalysis.py](postanalysis.py) is then run.
 
-The output is put in **stage.2.blastnfilter** directory. 
+The output is put in **stage.3.blastnfilter** directory. 
 
-**Example output files in stage.2.blastnfilter after completed run**
+**Example output files in stage.3.blastnfilter after completed run**
 
-    stage.2.blastnfilter/
+    stage.3.blastnfilter/
                          start
                          complete
                          blastnfilter.py.stderr
@@ -23,7 +23,7 @@ The output is put in **stage.2.blastnfilter** directory.
                          .
                          .
 
-#### Breakdown of files in stage.2.blastnfilter
+#### Breakdown of files in stage.3.blastnfilter
     
 [start](start)
 
