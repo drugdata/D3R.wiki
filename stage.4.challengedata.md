@@ -4,6 +4,8 @@ This directory contains output from genchallenge.py script which takes candidate
 stage.4.challengedata/
                       start
                       complete
+                      genchallengedata.py.stderr
+                      genchallengedata.py.stdout
                       celpp_week<weeknumber>_<year>.tar.gz
                       celpp_week<weeknumber>_<year>/
                                                      final.log
