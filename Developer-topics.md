@@ -1,10 +1,10 @@
 [flake]: https://flake8.readthedocs.org/en/2.4.1
 
-[CELPP](CELPP)
+[CELPP Technical documentation](CELPP)
 
 [Current cronjobs on nif1](Current-cronjobs-on-nif1)
 
-[D3R scripts](D3R-scripts)
+[Commandline scripts in D3R](D3R-scripts)
 
 # Building D3R
 
