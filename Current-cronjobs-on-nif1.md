@@ -20,13 +20,14 @@
 
 * **celpprunner.py**
 
-   **celpprunner.py** is run with **--stage makedb,import,blast,proteinligprep,glide** flag to run the **makeblastdb, import, blastnfilter, proteinligprep, and glide docking stages**
+   **celpprunner.py** is run with **--stage makedb,import,blast,challengedata,proteinligprep,glide** flag to run the **makeblastdb, import, blastnfilter, challengedata,proteinligprep, and glide docking stages**
    operations. This script creates a directory **/data/celpp/CURRENT YEAR/dataset.week.current week num**  
 
    The output of this operation will be written to these directories:
 
    **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.1.makeblastdb**  
-   **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.1.dataimport**    
-   **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.2.blastnfilter**
-   **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.3.proteinligprep**
-   **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.4.glide**
+   **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.2.dataimport**    
+   **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.3.blastnfilter**
+   **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.4.challengedata**
+   **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.5.proteinligprep**
+   **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.6.glide**
