@@ -1,5 +1,7 @@
 [flake]: https://flake8.readthedocs.org/en/2.4.1
 
+This page contains developer information about [CELPP](CELPP}.
+
 [CELPP Technical documentation](CELPP)
 
 [Current cronjobs on nif1](Current-cronjobs-on-nif1)
