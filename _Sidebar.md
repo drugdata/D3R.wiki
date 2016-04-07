@@ -1,3 +1,5 @@
-[Main Page](Home) 
+### [Main Page](Home) 
 
-[Participate in the Challenge](Participating-in-the-Challenge)
+### [Participate in the Challenge](Participating-in-the-Challenge)
+
+[Developer topics](Developer-topics)
