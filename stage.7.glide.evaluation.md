@@ -1,7 +1,7 @@
 Contains evaluation output
 
 ```Bash
-stage.6.glide.evaluation/
+stage.7.glide.evaluation/
                       <pdbid>/
                               <pdbid.ent file from pdb.extracted>.pdb
                               smallest/
