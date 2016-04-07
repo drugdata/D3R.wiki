@@ -2,8 +2,6 @@
 
 [CELPP](CELPP)
 
-[CELPP Directories follow this structure](CELPP-Directory-Structure-Overview)
-
 [Current cronjobs on nif1](Current-cronjobs-on-nif1)
 
 [D3R scripts](D3R-scripts)
