@@ -1,6 +1,6 @@
 This directory contains output from [genchallengedata.py](genchallengedata.py) script which takes candidates from [stage.3.blastnfilter](stage.3.blastnfilter) and generates a sub directory representing the challenge data.
 
-In addition this stage will also generate the **celpp_week<weeknumber>_<year>.tar.gz** below with the **final.log** omitted from the tarball.
+In addition this **stage** will also generate the **celpp_week<weeknumber>_<year>.tar.gz** below with the **final.log** omitted from the tarball.
 
 ```
 stage.4.challengedata/
