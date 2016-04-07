@@ -1,3 +1,3 @@
-[What is CELPP](Home) 
+[Main Page](Home) 
 
 [Participate in the Challenge](Participating-in-the-Challenge)
