@@ -24,7 +24,7 @@ CELPP consists of a set of **Stages** that generate the weekly docking challenge
 
 From the file system perspective each **stage.#.\<task\>** folder is the output of a processing step.  The **\<task\>** defines the label/name for the task and the # is the step/**stage** in the overall flow of processing.  
 
-[CELPP Directories follow this structure](CELPP-Directory-Structure-Overview)
+The **Stages** and **Tasks** above are store within directories following this [structure](CELPP-Directory-Structure-Overview)
 
 
 The current flow of processing is as follows:
