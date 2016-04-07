@@ -1,7 +1,7 @@
-This directory contains output from [proteinligprep.py](proteinligprep.py) script which takes candidates from [stage.3.blastnfilter](stage.3.blastnfilter) and generates aligned and prepped proteins and ligands.
+This directory contains output from [proteinligprep.py](proteinligprep.py) script which takes candidates from [stage.4.challengedata](stage.4.challengedata) and generates aligned and prepped proteins and ligands.
 
 ```Bash
-stage.4.proteinligprep/
+stage.5.proteinligprep/
                       final.log
                       <pdbid>/
                               largest.pdb
