@@ -1,1 +1,2 @@
-### [Participate in the Challenge](Participating-in-the-Challenge)
+
+[Participate in the Challenge](Participating-in-the-Challenge)
