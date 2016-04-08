@@ -4,7 +4,11 @@ Continuous Evaluation for Ligand Pose Prediction (CELPP) is a weekly automated c
 
 ### The CELPP Week
 
-Every Saturday morning the challenge data is prepared and from Sunday morning until Tuesday users can submit results.  Those results are then evaluated Tuesday evening.  The figure below shows a cartoon of the CELPP week.  
+Every Saturday morning the challenge data is prepared and from Sunday morning until Tuesday users can submit results.  Those results are then evaluated Tuesday evening.  
+
+**Submissions will be allowed starting Sunday morning until Tuesday Afternoon, (exact times still need to be set)**
+
+The figure below shows a cartoon of the CELPP week:
 
 ![CELPP Week](images/celppweeksimple.png)
 
