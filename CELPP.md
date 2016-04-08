@@ -12,7 +12,7 @@ The figure below has a further breakdown of processing occuring during the CELPP
 
 ![CELPP Week](images/celpp_challenge.png)
 
-### CELPP data structure
+### Generation of weekly CELPP data package for pose predictions
 
 Before digging into the guts of CELPP two terms,  **Stages** and **Tasks,** need to be defined.  
 
