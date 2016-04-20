@@ -6,7 +6,7 @@ This page contains the proposed file structure of the CELPP weekly pose predicti
 
 ## Example file
 
-TODO: Need to add
+**TODO: Need to add**
 
 ## Data file name and type
 
@@ -41,7 +41,6 @@ Within the [tar][tar] file will be the following structure:
 
 ```
 <target id>/
-        
         largest-<target id>_<candidate id>-<candidate ligand id>_docked.pdb
         largest-<target id>_<candidate id>-<candidate ligand id>_docked.mol
         smallest-<target id>_<candidate id>-<candidate ligand id>_docked.pdb
