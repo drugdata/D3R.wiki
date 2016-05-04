@@ -2,7 +2,7 @@
 
 [celpprunner.py](celpprunner.py)
 
-[evaluation.py](evaluation.py)
+[evaluate.py](evaluate.py)
 
 [genchallengedata.py](genchallengedata.py)
 
