@@ -41,14 +41,14 @@ Within the [tar][tar] file will be the following structure:
 
 ```
 <target id>/
-        largest-<target id>_<candidate id>-<candidate ligand id>_docked.pdb
-        largest-<target id>_<candidate id>-<candidate ligand id>_docked.mol
-        smallest-<target id>_<candidate id>-<candidate ligand id>_docked.pdb
-        smallest-<target id>_<candidate id>-<candidate ligand id>_docked.mol
-        holo-<target id>_<candidate id>-<candidate ligand id>_docked.pdb
-        holo-<target id>_<candidate id>-<candidate ligand id>_docked.mol
-        apo-<target id>_<candidate id>-<candidate ligand id>_docked.pdb
-        apo-<target id>_<candidate id>-<candidate ligand id>_docked.mol
+        largest-<target id>_<candidate id>_docked.pdb
+        largest-<target id>_<candidate id>_docked.mol
+        smallest-<target id>_<candidate id>_docked.pdb
+        smallest-<target id>_<candidate id>_docked.mol
+        holo-<target id>_<candidate id>_docked.pdb
+        holo-<target id>_<candidate id>_docked.mol
+        apo-<target id>_<candidate id>_docked.pdb
+        apo-<target id>_<candidate id>_docked.mol
 .
 .
 .
@@ -62,17 +62,31 @@ Definitions of **target, candidate, ligand, apo, holo, largest, & smallest** can
 |-- 5hib
 |   |-- apo-5hib_2eb2_docked.pdb
 |   |-- apo-5hib_2eb2_docked.mol
-|   |-- holo-5hib_5hg8-634_docked.pdb
-|   |-- largest-5hib_5em6-5Q3_docked.pdb
-|   `-- smallest-5hib_4wrg-CSX_docked.pdb
+|   |-- holo-5hib_5hg8_docked.pdb
+|   |-- holo-5hib_5hg8_docked.mol
+|   |-- largest-5hib_5em6_docked.pdb
+|   |-- largest-5hib_5em6_docked.mol
+|   |-- smallest-5hib_5em6_docked.pdb
+|   |-- smallest-5hib_4wrg_docked.mol
+|   |-- custom1-5hib_XXXX_docked.pdb
+|   `-- custom1-5hib_XXXX_docked.mol
 |-- 5hic
 |   |-- apo-5hic_2eb2_docked.pdb
-|   |-- holo-5hic_5hg8-634_docked.pdb
-|   |-- largest-5hic_5can-4ZB_docked.pdb
-|   `-- smallest-5hic_4wrg-CSX_docked.pdb
+|   |-- apo-5hic_2eb2_docked.mol
+|   |-- holo-5hic_5hg8_docked.pdb
+|   |-- holo-5hic_5hg8_docked.mol
+|   |-- largest-5hic_5can_docked.pdb
+|   |-- largest-5hic_5can_docked.mol
+|   |-- smallest-5hic_4wrg_docked.pdb
+|   `-- smallest-5hic_4wrg_docked.mol
+
 |-- 5j1z
 |   |-- apo-5j1z_3t13_docked.pdb
-|   |-- holo-5j1z_4eqp-THP_docked.pdb
-|   |-- largest-5j1z_3dhq-THP_docked.pdb
-|   `-- smallest-5j1z_4eqp-THP_docked.pdb
+|   |-- apo-5j1z_3t13_docked.mol
+|   |-- holo-5j1z_4eqp_docked.pdb
+|   |-- holo-5j1z_4eqp_docked.mol
+|   |-- largest-5j1z_3dhq_docked.pdb
+|   |-- largest-5j1z_3dhq_docked.mol
+|   |-- smallest-5j1z_4eqp_docked.pdb
+|   `-- smallest-5j1z_4eqp_docked.mol
 ```
