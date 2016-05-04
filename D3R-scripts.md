@@ -6,7 +6,7 @@
 
 [genchallengedata.py](genchallengedata.py)
 
-[glide.py](glide.py)
+[glidedocking.py](glidedocking.py)
 
 [postanalysis.py](postanalysis.py)
 
