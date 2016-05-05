@@ -44,4 +44,4 @@ The protein which has primary sequence released, but not the [3D coordinates][3d
 
 ### Target ligand
 
-The igand linked with the **Target** protein which has [Inchi][inchi] format released.
+The ligand linked with the **Target** protein which has [Inchi][inchi] format released.
