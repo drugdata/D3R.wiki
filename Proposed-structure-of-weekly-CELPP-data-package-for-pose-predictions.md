@@ -53,6 +53,7 @@ new_release_structure_sequence.tsv
         smallest-<target id>_<candidate id>-<candidate ligand id>.pdb
         holo-<target id>_<candidate id>-<candidate ligand id>.pdb
         apo-<target id>_<candidate id>-<candidate ligand id>.pdb
+        largest-<target id>_<candidate id>-<candidate ligand id>-lig.pdb
         lig_<target ligand id>.smi 
         lig_<target ligand id>.inchi
         lig_<target ligand id>.mol
@@ -194,10 +195,6 @@ Below is a definition of the files and directories within this tar file:
 
            --  Summary of Blastnfilter results for target protein 
                with PDBID.
-        
-        [<target id>.fasta]
-
-           --  Sequence of target protein with PDBID.
 
         [largest-<target id>_<candidate id>-<candidate ligand id>.pdb]
 
@@ -234,6 +231,10 @@ Below is a definition of the files and directories within this tar file:
                 1) Passes the Blastnfilter criteria.
 
                 2) Has the highest resolution among all apo proteins.
+
+        [largest-<target id>_<candidate id>-<candidate ligand id>-lig.pdb]
+           
+          -- Contains the 3D coordinate of the atoms for the ligand in the "largest" protein. 
 
         [lig_<candidate ligand id>.smi] 
 
