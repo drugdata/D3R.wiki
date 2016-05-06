@@ -67,9 +67,7 @@ Definitions of **target, candidate, ligand, apo, holo, largest, & smallest** can
 |   |-- largest-5hib_5em6_docked.pdb
 |   |-- largest-5hib_5em6_docked.mol
 |   |-- smallest-5hib_5em6_docked.pdb
-|   |-- smallest-5hib_4wrg_docked.mol
-|   |-- custom1-5hib_XXXX_docked.pdb
-|   `-- custom1-5hib_XXXX_docked.mol
+|   `-- smallest-5hib_4wrg_docked.mol
 |-- 5hic
 |   |-- apo-5hic_2eb2_docked.pdb
 |   |-- apo-5hic_2eb2_docked.mol
