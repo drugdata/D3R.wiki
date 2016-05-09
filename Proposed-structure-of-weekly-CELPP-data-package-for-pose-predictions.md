@@ -234,7 +234,7 @@ Below is a definition of the files and directories within this tar file:
 
         [largest-<target id>_<candidate id>-<candidate ligand id>-lig.pdb]
            
-          -- Contains the 3D coordinate of the atoms for the ligand in the "largest" protein. 
+          -- Contains the 3D coordinate of the atoms for the ligand in the MaxMCSS candidate (largest) protein. 
 
         [lig_<candidate ligand id>.smi] 
 
