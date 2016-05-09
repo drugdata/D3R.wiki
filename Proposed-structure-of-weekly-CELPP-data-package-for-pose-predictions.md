@@ -68,35 +68,35 @@ Definitions of **target, candidate, ligand, apo, holo, largest, & smallest** can
 ```
 .
 |-- 5hib
-|   |-- 5hib.fasta
 |   |-- 5hib.txt
 |   |-- apo-5hib_2eb2.pdb
 |   |-- holo-5hib_5hg8-634.pdb
+|   |-- largest-5hib_5em6-5Q3-lig.pdb
 |   |-- largest-5hib_5em6-5Q3.pdb
-|   |-- smallest-5hib_4wrg-CSX.pdb
 |   |-- lig_63M.inchi
 |   |-- lig_63M.mol
-|   `-- lig_63M.smi
+|   |-- lig_63M.smi
+|   `-- smallest-5hib_4wrg-CSX.pdb
 |-- 5hic
-|   |-- 5hic.fasta
 |   |-- 5hic.txt
 |   |-- apo-5hic_2eb2.pdb
 |   |-- holo-5hic_5hg8-634.pdb
+|   |-- largest-5hic_5can-4ZB-lig.pdb
 |   |-- largest-5hic_5can-4ZB.pdb
-|   |-- smallest-5hic_4wrg-CSX.pdb
 |   |-- lig_63N.inchi
 |   |-- lig_63N.mol
-|   `-- lig_63N.smi
+|   |-- lig_63N.smi
+|   `-- smallest-5hic_4wrg-CSX.pdb
 |-- 5j1z
-|   |-- 5j1z.fasta
 |   |-- 5j1z.txt
 |   |-- apo-5j1z_3t13.pdb
 |   |-- holo-5j1z_4eqp-THP.pdb
+|   |-- largest-5j1z_3dhq-THP-lig.pdb
 |   |-- largest-5j1z_3dhq-THP.pdb
-|   |-- smallest-5j1z_4eqp-THP.pdb
 |   |-- lig_THP.inchi
 |   |-- lig_THP.mol
-|   `-- lig_THP.smi
+|   |-- lig_THP.smi
+|   `-- smallest-5j1z_4eqp-THP.pdb
 `-- readme.txt
 ```
 
