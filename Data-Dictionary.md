@@ -34,6 +34,10 @@ Highest resolution unbound **Candidate** protein.
 
   Small molecule that binds to the **Target** or **Candidate** protein.
 
+### MaxMCSS
+
+  See **Largest** for definition.
+
 ### Smallest
 
   The **Candidate** protein that contains the ligand with the smallest maximum common substructure ([MCSS][mcss]) to the **Target** ligand.
