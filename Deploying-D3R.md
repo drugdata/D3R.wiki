@@ -70,10 +70,12 @@ The tag should be visible from github now.  If not something is wrong.
 
 # Documenting release on github
 
+**Be sure to add release notes to HISTORY.rst file in source tree**
+
 1. From https://github.com/drugdata/D3R click on **releases** link.
 1. Click on the **Draft a new release** button. 
 1. In the **Tag version** field select the version set above.
-1. Enter a release title and describe changes in release.
+1. Enter a release title and describe changes in release copying notes put into **HISTORY.rst**.
 1. Click publish release.
 
 # Installing
