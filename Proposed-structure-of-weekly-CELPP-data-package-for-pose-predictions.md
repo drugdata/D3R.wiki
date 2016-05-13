@@ -9,10 +9,6 @@ These candidates have not been prepared, but are merely extracted from the filte
 
 <https://ucsd-cddi.box.com/celppexampleone>
 
-Full challenge package for week 19:
-
-<https://ucsd-cddi.box.com/s/bebbgsulmdqaauw6igfqk0xl15r8lipu>
-
 ## Proposed challenge data download link
 
 In the near future the plan is to put new  [tar][tar] file onto this website:
