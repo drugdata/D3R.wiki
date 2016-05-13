@@ -5,9 +5,12 @@ This page contains the proposed file structure of the CELPP weekly pose predicti
 
 These candidates have not been prepared, but are merely extracted from the filtering stage [blastnfilter](stage.2.blastnfilter) and stored in a compressed <https://ucsd-cddi.box.com/celppexampleone> for easy download. 
 
-## Example file
+## Example files
 
 <https://ucsd-cddi.box.com/celppexampleone>
+
+Full challenge package for week 19:
+<https://ucsd-cddi.box.com/s/bebbgsulmdqaauw6igfqk0xl15r8lipu>
 
 ## Data file name and type
 
