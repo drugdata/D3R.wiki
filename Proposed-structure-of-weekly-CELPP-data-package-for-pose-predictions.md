@@ -13,6 +13,12 @@ Full challenge package for week 19:
 
 <https://ucsd-cddi.box.com/s/bebbgsulmdqaauw6igfqk0xl15r8lipu>
 
+## Proposed challenge data download link
+
+In the near future the plan is to put new  [tar][tar] file onto this website:
+
+<https://ucsd-cddi.box.com/v/celppchallenge>
+
 ## Data file name and type
 
 The data will be made available in a [gzipped][gzip] [tar][tar] file.  The file will be named with the following convention:
