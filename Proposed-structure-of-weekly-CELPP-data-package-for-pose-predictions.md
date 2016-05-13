@@ -10,6 +10,7 @@ These candidates have not been prepared, but are merely extracted from the filte
 <https://ucsd-cddi.box.com/celppexampleone>
 
 Full challenge package for week 19:
+
 <https://ucsd-cddi.box.com/s/bebbgsulmdqaauw6igfqk0xl15r8lipu>
 
 ## Data file name and type
