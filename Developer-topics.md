@@ -1,6 +1,6 @@
 [flake]: https://flake8.readthedocs.org/en/2.4.1
 
-This page contains developer information about [CELPP](CELPP}.
+This page contains developer information about [CELPP](CELPP).
 
 [CELPP Technical documentation](CELPP)
 
