@@ -37,12 +37,13 @@ v0.3.0
 v0.4.0
 ```
 
-Now update the following two files with a new version.  Omit the **v** when setting the version
+Now update the **d3r/__init__.py and setup.py** with a new version.  Omit the **v** when setting the version. To make this easier a **make** target has been setup named **updateversion** 
 
-In **d3r/__init__.py** set the version in **__version__** field
+Below is an example invocation:
 
-In **setup.py** update the version in **version=''** field
-
+```Bash
+make updateversion
+```
 Commit the above changes and push to **master**:
 
 ```Bash
