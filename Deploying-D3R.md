@@ -37,12 +37,15 @@ v0.3.0
 v0.4.0
 ```
 
-Now update the **d3r/__init__.py and setup.py** with a new version.  Omit the **v** when setting the version. To make this easier a **make** target has been setup named **updateversion** 
-
-Below is an example invocation:
+Now update the **d3r/__init__.py and setup.py** with a new version.  Omit the **v** when setting the version. To make this easier a **make** target has been setup named **updateversion** This target will prompt for a new version as seen below:
 
 ```Bash
 make updateversion
+
+Current (1.2.0) enter new version: 1.3.0
+Updating setup.py & d3r/__init__.py with new version: 1.3.0
+  Updated setup.py:     version='1.3.0',
+  Updated d3r/__init__.py: __version__ = '1.3.0'
 ```
 Commit the above changes and push to **master**:
 
