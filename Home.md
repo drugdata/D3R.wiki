@@ -4,8 +4,6 @@ This wiki provides technical documentation on how [CELPP](CELPP) works.
 
 ### [Participate in the Challenge](Participating-in-the-Challenge)
 
-[Overview of CELPP algorithm](Overview-of-CELPP-algorithm)
-
 Additional information can be found by visiting:
 <https://drugdesigndata.org/about/celpp>
 
