@@ -5,10 +5,6 @@ This page contains the file structure of the CELPP weekly pose prediction challe
 
 These candidates have not been prepared, but are merely extracted from the filtering stage [blastnfilter](stage.2.blastnfilter) and stored in a compressed [tar][tar] [gzip][gzip] file for easy download. 
 
-## Example files
-
-<https://ucsd-cddi.box.com/celppexampleone>
-
 ## Challenge data download link
 
 The challenge data package [tar][tar] files are available from this website:
@@ -326,3 +322,7 @@ OUTPUT SUMMARY
   Target: 5hmk|Sequences: 1|Hits: 94|Candidates: 7|Elected:3|PDBids: 4hbm,3g03,3tu1
   Target: 5frw|Sequences: 1|Hits: 5|Candidates: 5|Elected:3|PDBids: 5fs0,5frv,5fru
 ```
+
+## Example file
+
+<https://ucsd-cddi.box.com/celppexampleone>
