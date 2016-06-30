@@ -6,7 +6,7 @@
 
   **celpprunner.py** is run with **--stage extsubmission** flag to run the **extsubmission** stage which retreives 
   external user submitted docking results.  This creates a directory 
-  **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.6.<XXX>.extsubmission** 
+  **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.6.\<XXX\>.extsubmission** 
   for every external submission found.  
   
 
