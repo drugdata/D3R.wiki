@@ -3,7 +3,7 @@
 
 This page contains the file structure of the CELPP weekly pose prediction challenge candidates.  
 
-These candidates have not been prepared, but are merely extracted from the filtering stage [blastnfilter](stage.2.blastnfilter) and stored in a compressed <https://ucsd-cddi.box.com/celppexampleone> for easy download. 
+These candidates have not been prepared, but are merely extracted from the filtering stage [blastnfilter](stage.2.blastnfilter) and stored in a compressed [tar][tar] [gzip][gzip] file for easy download. 
 
 ## Example files
 
