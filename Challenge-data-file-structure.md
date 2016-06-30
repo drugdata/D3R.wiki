@@ -7,9 +7,9 @@ These candidates have not been prepared, but are merely extracted from the filte
 
 ## Challenge data download link
 
-The challenge data package [tar][tar] files are available from this website:
+The challenge data package [gzipped][gzip] [tar][tar] files are available from this website:
 
-<https://ucsd-cddi.box.com/v/celppchallenge>
+##### <https://ucsd-cddi.box.com/v/celppchallenge>
 
 ## Data file name and type
 
