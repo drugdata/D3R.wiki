@@ -12,7 +12,7 @@ or visit <https://drugdesigndata.org/about/celpp> for contact information.
 
 Each week CELPP will provide (via flat compressed file) a set of **Candidate** [PDBs][pdbdef] and **Ligands** to be docked by participants.  
 
-Once completed the docked results must be sent back to CELPP via a structure (TO BE DEFINED) before the 3D structures are released by the [PDB][pdb] (Tuesday afternoon Pacific Day light time).  
+Once completed the docked results must be sent back to CELPP via a structure before the 3D structures are released by the [PDB][pdb] (Tuesday afternoon Pacific Day light time).  
 
 ### The Data
 
