@@ -1,8 +1,10 @@
 [pdbdef]: http://www.rcsb.org/pdb/static.do?p=file_formats/pdb/index.html
 [pdb]: http://www.rcsb.org/pdb/home/home.do
-## The Challenge
+## How to join the Challenge
 
-We have challenge data packages already being posted on a weekly basis and are about to start accepting weekly external docked results. If you are interested participating let us know by sending an email to: 
+We have challenge data packages already being posted on a weekly basis and are about to start accepting weekly external docked results. 
+
+If you are interested participating let us know by sending an email to: 
 
 **drugdesigndata at gmail dot com**
 
