@@ -9,9 +9,9 @@ These candidates have not been prepared, but are merely extracted from the filte
 
 <https://ucsd-cddi.box.com/celppexampleone>
 
-## Proposed challenge data download link
+## Challenge data download link
 
-In the near future the plan is to put new  [tar][tar] file onto this website:
+The challenge data package [tar][tar] files are available from this website:
 
 <https://ucsd-cddi.box.com/v/celppchallenge>
 
