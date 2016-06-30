@@ -11,6 +11,8 @@ The challenge data package [gzipped][gzip] [tar][tar] files are available from t
 
 ##### <https://ucsd-cddi.box.com/v/celppchallenge>
 
+**NOTE:** The contents of **latest.txt** denotes the current challenge data package.  The **latest.txt** is removed when the weekly challenge ends (Tuesday 3PM PDT) and appears again at the start of the new challenge (Saturday).
+
 ## Data file name and type
 
 The data will be made available in a [gzipped][gzip] [tar][tar] file.  The file will be named with the following convention:
