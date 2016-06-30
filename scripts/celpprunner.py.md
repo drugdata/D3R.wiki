@@ -5,17 +5,25 @@ Documentation from calling **celpprunner.py -h**:
 ```Bash
 usage: celpprunner.py [-h] [--email EMAIL] [--createweekdir] [--customweekdir]
                       --stage STAGE [--blastnfilter BLASTNFILTER]
+                      [--blastnfiltertimeout BLASTNFILTERTIMEOUT]
                       [--postanalysis POSTANALYSIS]
-                      [--proteinligprep PROTEINLIGPREP] [--glide GLIDE]
-                      [--evaluation EVALUATION] [--pdbdb PDBDB]
+                      [--proteinligprep PROTEINLIGPREP]
+                      [--genchallenge GENCHALLENGE]
+                      [--chimeraprep CHIMERAPREP] [--glide GLIDE]
+                      [--vina VINA] [--evaluation EVALUATION] [--pdbdb PDBDB]
                       [--compinchi COMPINCHI] [--pdbfileurl PDBFILEURL]
                       [--makeblastdb MAKEBLASTDB] [--pdbsequrl PDBSEQURL]
                       [--log {DEBUG,INFO,WARNING,ERROR,CRITICAL}]
-                      [--smtp SMTP] [--smtpport SMTPPORT] [--version]
+                      [--smtp SMTP] [--smtpport SMTPPORT] [--skipimportwait]
+                      [--importsleep IMPORTSLEEP] [--importretry IMPORTRETRY]
+                      [--ftpconfig FTPCONFIG] [--version]
                       celppdir
 
-              Runs the 6 stages (makedb, import, blast, proteinligprep, glide,
-              & evaluation) of CELPP processing pipeline
+              Version 1.3.0
+
+              Runs the 9 stages (makedb, import, blast, challengedata,
+              proteinligprep, chimeraprep, extsubmission, glide, vina, &
+              evaluation) of CELPP processing pipeline
               (http://www.drugdesigndata.org)
 
               CELPP processing pipeline relies on a set of directories
@@ -67,7 +75,9 @@ usage: celpprunner.py [-h] [--email EMAIL] [--createweekdir] [--customweekdir]
               Unless --customweekdir is set, this program will
               examine the 'celppdir' (last argument passed on
               commandline) to find the latest directory with this path:
+
               <year>/dataset.week.#
+
               The program will find the latest <year> and within
               that year the dataset.week.# with highest #.  The output
               directories created will be put within this directory.
@@ -77,8 +87,7 @@ usage: celpprunner.py [-h] [--email EMAIL] [--createweekdir] [--customweekdir]
 
               Setting the --createweekdir flag will instruct this
               program to create a new directory for the current
-              celpp week/year before invoking running any stage
-              processing.
+              celpp week/year before running any stage processing.
 
               NOTE: CELPP weeks start on Friday and end on Thursday
                     and week # follows ISO8601 rules so week numbers
@@ -100,7 +109,7 @@ usage: celpprunner.py [-h] [--email EMAIL] [--createweekdir] [--customweekdir]
 
               In this stage 4 files are downloaded from urls specified
               by --compinchi and --pdbfileurl flags on the commandline
-              into stage.1.dataimport directory.
+              into stage.2.dataimport directory.
 
               The tsv files are (--pdbfileurl flag sets url to
               download these files from):
@@ -109,43 +118,110 @@ usage: celpprunner.py [-h] [--email EMAIL] [--createweekdir] [--customweekdir]
               new_release_structure_sequence.tsv
               new_release_crystallization_pH.tsv
 
-              The ich file is (--compinchi flat sets url to
+              The Components ich file is (--compinchi flag sets base url to
               download this file from):
 
               Components-inchi.ich
 
+              This stage will just wait and retry if any of the tsv files
+              have NOT been updated since the start of the current
+              celpp week as determined by a HEAD request. To bypass
+              this delay add --skipimportwait flag.  --importsleep denotes
+              the time to wait before re-examining the update time of the
+              tsv files and --importretry sets number of times to retry
+              before giving up.
+
               If --stage 'blast'
 
-              Verifies stage.1.dataimport exists and has 'complete'
+              Verifies stage.2.dataimport exists and has 'complete'
               file.  Also verifies stage.1.makeblastdb exists and has
               'complete' file.  If both conditions are met then the
-              'blast' stage is run and output stored in
-              stage.2.blastnfilter.
+              'blast' stage is run which invokes script set by
+              --blastnfilter flag and output stored in
+              stage.3.blastnfilter.
               Requires --pdbdb to be set to a directory with valid PDB
               database files.
 
+              Note: --blastnfilter script is killed after time set with
+              --blastnfiltertimeout flag.
+
+              If --stage 'challengedata'
+
+              Verifies stage.3.blastnfilter exists and has 'complete'
+              file.  If complete, this stage runs which invokes program
+              set in --genchallenge flag to create a challenge dataset
+              file.  The --pdbdb flag must also be set when calling this
+              stage. If --ftpconfig is set with challengepath field then
+              this stage will also upload the challenge dataset tarfile
+              to the ftp server with path set by challengepath.  The
+              code will also upload a latest.txt file containing name
+              of the tarfile to the same destination overwriting any
+              latest.txt file that already exists.
+
+              Example file for --ftpconfig:
+
+              host some.ftp.com
+              user bob
+              pass mypass
+              path /celpp
+              challengepath /challenge
+              submissionpath /submissions
+
+              If --stage 'chimeraprep'
+
+              Verifies stage.4.challengedata exists and has 'complete'
+              file.  If complete, this stage runs which invokes program
+              set in --chimeraprep flag to prepare pdb and inchi files
+              storing output in stage.5.chimeraprep.  --pdbdb flag
+              must also be set when calling this stage.
+
               If --stage 'proteinligprep'
 
-              Verifies stage.2.blastnfilter exists and has 'complete'
+              Verifies stage.4.challengedata exists and has 'complete'
               file.  If complete, this stage runs which invokes program
               set in --proteinligprep flag to prepare pdb and inchi files
-              storing output in stage.3.proteinligprep.  --pdbdb flag
+              storing output in stage.5.proteinligprep.  --pdbdb flag
               must also be set when calling this stage.
+
+              If --stage 'extsubmission'
+
+              Connects to server specified by --ftpconfig and downloads
+              external docking submissions from submissionpath on remote
+              server.
+
+              Submissions should be named:
+
+              celpp_weekXX_YYYY_dockedresults_ZZZZ.tar.gz as documented here:
+
+              https://github.com/drugdata/d3r/wiki/Proposed-challenge-docked              -results-file-structure
+
+              For each submission a directory named stage.X.ZZZZ.extsubmission
+              will be created and uncompressed contents of package will be
+              stored in that directory.  If data does not conform properly
+              'error' file will be placed in directory denoting failure
 
               If --stage 'glide'
 
-              Verifies stage3.proteinligprep exists and has a 'complete'
+              Verifies stage.5.proteinligprep exists and has a 'complete'
               file within it.  If complete, this stage runs which invokes
               program set in --glide flag to perform docking via glide
-              storing output in stage.4.glide
+              storing output in stage.6.glide
+
+              If --stage 'vina'
+
+              Verifies stage.5.proteinligprep exists and has a 'complete'
+              file within it.  If complete, this stage runs which invokes
+              program set in --vina flag to perform docking via AutoDock Vina
+              storing output in stage.6.autodockvina
 
               If --stage 'evaluation'
 
-              Finds all stage.4.<algo> directories with 'complete' files
-              in them which do not end in name 'webdata' and runs
+              Finds all stage.6.<algo> directories with 'complete'
+              files in them which do not end in name 'webdata' and runs
               script set via --evaluation parameter storing the result of
-              the script into stage.5.<algo>.evaluation. --pdbdb flag
+              the script into stage.7.<algo>.evaluation. --pdbdb flag
               must also be set when calling this stage.
+
               
 
 positional arguments:
@@ -159,34 +235,69 @@ optional arguments:
                         latest weekdir. NOTE: --createweekdir will create a
                         dataset.week.# dir under celppdir
   --stage STAGE         Comma delimited list of stages to run. Valid STAGES =
-                        {makedb, import, blast, proteinligprep, glide,
+                        {makedb, import, blast, challengedata,chimeraprep,
+                        proteinligprep, extsubmission, glide, vina,
                         evaluation}
   --blastnfilter BLASTNFILTER
-                        Path to BlastnFilter script
+                        Path to BlastnFilter script (default blastnfilter.py)
+  --blastnfiltertimeout BLASTNFILTERTIMEOUT
+                        Time in seconds script is allowed to run beforebeing
+                        killed (default 36000)
   --postanalysis POSTANALYSIS
-                        Path to PostAnalysis script
+                        Path to PostAnalysis script (default postanalysis.py)
   --proteinligprep PROTEINLIGPREP
-                        Path to proteinligprep script
-  --glide GLIDE         Path to glide docking script
+                        Path to proteinligprep script (default
+                        proteinligprep.py)
+  --genchallenge GENCHALLENGE
+                        Path to genchallengedata script (default
+                        genchallengedata.py)
+  --chimeraprep CHIMERAPREP
+                        Path to chimera_proteinligprep script (default
+                        chimera_proteinligprep.py)
+  --glide GLIDE         Path to glide docking script (default glidedocking.py)
+  --vina VINA           Path to auto dock vina docking script (default
+                        vinadocking.py)
   --evaluation EVALUATION
-                        Path to evaluation script
-  --pdbdb PDBDB         Path to PDB database files
+                        Path to evaluation script (default evaluate.py)
+  --pdbdb PDBDB         Path to PDB database files (default /data/pdb)
   --compinchi COMPINCHI
                         URL to download Components-inchi.ich file fortask
-                        stage.1.compinchi
+                        stage dataimport (default http://ligand-
+                        expo.rcsb.org/)
   --pdbfileurl PDBFILEURL
-                        URL to download new_release_structure_nonpolymer.tsv,n
-                        ew_release_structure_sequence.tsv, and
+                        URL to download new_release_structure_nonpolymer.tsv,
+                        new_release_structure_sequence.tsv, and
                         new_release_crystallization_pH.tsv files for task
-                        stage.1.dataimport
+                        stage dataimport (default http://www.wwpdb.org/files)
   --makeblastdb MAKEBLASTDB
                         Path to NCBI Blast makeblastdb program ie
-                        /usr/bin/makeblastdb
+                        /usr/bin/makeblastdb (default makeblastdb)
   --pdbsequrl PDBSEQURL
-                        ftp url to download rcsb sequences file
+                        ftp url to download rcsb sequences file (default ftp:/
+                        /ftp.rcsb.org/pub/pdb/derived_data/pdb_seqres.txt.gz
   --log {DEBUG,INFO,WARNING,ERROR,CRITICAL}
-                        Set the logging level
-  --smtp SMTP           Sets smtpserver to use
-  --smtpport SMTPPORT   Sets smtp server port
+                        Set the logging level (default WARNING)
+  --smtp SMTP           Sets smtpserver to use (default localhost)
+  --smtpport SMTPPORT   Sets smtp server port (default 25)
+  --skipimportwait      Normally the import stage will wait if any of the tsv
+                        files have not been updated since thestart of the
+                        current celpp week. Setting this flag bypasses this
+                        delay and downloads thefiles
+  --importsleep IMPORTSLEEP
+                        Number of seconds to wait before re-checking tsv files
+                        to see if they have been updated in the import stage
+                        (default 600)
+  --importretry IMPORTRETRY
+                        Number of times import stage should check if tsv files
+                        have been updated (default 60, or 10 hours with
+                        default --importsleep set to 600 seconds)
+  --ftpconfig FTPCONFIG
+                        File containing configuration to connect to ftp
+                        server. If set, data from stages run during this
+                        invocation will be uploaded after the stage completes.
+                        Format is same as ncftp config files with two added
+                        fields (path, challengepath, submissionpath) SEE:
+                        description of challengedata stage above for example
+                        file
   --version             show program's version number and exit
 ```
