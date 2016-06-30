@@ -16,7 +16,7 @@ Once completed the docked results must be sent back to CELPP via a structure bef
 
 ### The Data
 
-##### [(Challenge data file structure]Challenge-data-file-structure)
+##### [(Challenge data file structure](Challenge-data-file-structure)
 ##### [Proposed challenge docked results file structure](Proposed-challenge-docked-results-file-structure)
 
 **NOTE:** CELPP selects candidates from **tsv** files downloaded from this site <http://www.wwpdb.org/download/downloads>
