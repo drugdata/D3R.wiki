@@ -16,11 +16,11 @@
   a directory **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.6.<algo>.evaluation** for
   every docking algorithm run (at the moment only glide).
 
-#### Every Saturday at 901 am Pacific Time the following script is run:
+#### Every Friday at 901 pm Pacific Time the following script is run:
 
 * **celpprunner.py**
 
-   **celpprunner.py** is run with **--stage makedb,import,blast,challengedata,proteinligprep,glide** flag to run the **makeblastdb, import, blastnfilter, challengedata,proteinligprep, and glide docking stages**
+   **celpprunner.py** is run with **--stage makedb,import,blast,challengedata,proteinligprep,glide** flag to run the **makeblastdb, import, blastnfilter, challengedata, proteinligprep, chimeraprep, glide, and vina docking stages**
    operations. This script creates a directory **/data/celpp/CURRENT YEAR/dataset.week.current week num**  
 
    The output of this operation will be written to these directories:
@@ -31,3 +31,5 @@
    **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.4.challengedata**
    **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.5.proteinligprep**
    **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.6.glide**
+   **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.6.autodockvina**
+
