@@ -1,5 +1,15 @@
 # Current cronjobs on nif1
 
+#### Every Tuesday at 301 pm Pacific Time the following script is run:
+
+* **celpprunner.py**
+
+  **celpprunner.py** is run with **--stage extsubmission** flag to run the **extsubmission** stage which retreives 
+  external user submitted docking results.  This creates a directory 
+  **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.6.<XXX>.extsubmission** 
+  for every external submission found.  
+  
+
 #### Every Tuesday at 801 pm Pacific Time the following script is run:
 
 * **/usr/local/bin/pdb-data-updater.sh**
