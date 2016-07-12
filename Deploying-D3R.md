@@ -80,6 +80,7 @@ The tag should be visible from github now.  If not something is wrong.
 1. Click on the **Draft a new release** button. 
 1. In the **Tag version** field select the version set above.
 1. Enter a release title and describe changes in release copying notes put into **HISTORY.rst**.
+1. Add wheel file and **.tar.gz** file from **dist/** directory to release.
 1. Click publish release.
 
 # Installing
