@@ -72,6 +72,22 @@ git push origin v0.4.0
 
 The tag should be visible from github now.  If not something is wrong.
 
+# Create distributable binaries
+
+From D3R source tree generate the wheel and tar.gz files
+
+```Bash
+make dist
+```
+Under **dist/** will be files such as these:
+
+```Bash
+$ tree
+dist
+|-- d3r-1.3.2-py2.py3-none-any.whl
+`-- d3r-1.3.2.tar.gz
+```
+
 # Documenting release on github
 
 **Be sure to add release notes to HISTORY.rst file in source tree**
@@ -80,12 +96,12 @@ The tag should be visible from github now.  If not something is wrong.
 1. Click on the **Draft a new release** button. 
 1. In the **Tag version** field select the version set above.
 1. Enter a release title and describe changes in release copying notes put into **HISTORY.rst**.
-1. Add wheel file and **.tar.gz** file from **dist/** directory to release.
+1. Add **d3r-...whl** and **d3r-...tar.gz** file from **dist/** directory to release.
 1. Click publish release.
 
 # Installing
 
-From D3R source tree generate the wheel file
+From D3R source tree generate the wheel and tar.gz files
 
 ```Bash
 make dist
