@@ -2,6 +2,7 @@ This page describes the deployment process for D3R onto nif1.
 
 **NOTE: THESE INSTRUCTIONS ARE FOR DOING A RELEASE ONLY AND NOT FOR REGULAR COMMITS**
 
+### NOTE: Releases should be done from **master** branch. 
 
 # Testing
 
