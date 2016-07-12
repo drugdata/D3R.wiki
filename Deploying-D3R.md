@@ -96,18 +96,12 @@ dist
 1. Click on the **Draft a new release** button. 
 1. In the **Tag version** field select the version set above.
 1. Enter a release title and describe changes in release copying notes put into **HISTORY.rst**.
-1. Add **d3r-...whl** and **d3r-...tar.gz** file from **dist/** directory to release.
+1. Attach distributable binaries created above to release via the **Attach binaries** link on the page.
 1. Click publish release.
 
 # Installing
 
-From D3R source tree generate the wheel and tar.gz files
-
-```Bash
-make dist
-```
-
-Copy wheel file to remote server
+Assuming distributable binaries have already been created from step above. Copy wheel file to remote server
 
 ```Bash
 scp dist/d3r-<VERSION minus v ie 0.8.9>-py2.py3-none-any.whl remotehost:/var/home/<YOUR USERNAME>
@@ -118,6 +112,11 @@ Install wheel file
 ssh <YOUR USERNAME>@<REMOTE HOST>
 sudo -u root /bin/bash
 pip install d3r-<VERSION minus v ie 0.8.9>-py2.py3-none-any.whl
+# or 
+# sudo pip install d3r-<VERSION minus v ie 0.8.9>-py2.py3-none-any.whl
+# if sudo access to pip install is only given
+
+# NOTE: To remove d3r one can call pip uninstall d3r
 ```
 
 Check code updated by running **celpprunner.py** with **--version** flag.  The version should match the one set earlier.
