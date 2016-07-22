@@ -5,18 +5,14 @@ We have challenge data packages already being posted on a weekly basis and are a
 
 If you are interested participating let us know by sending an email to: 
 
-**drugdesigndata at gmail dot com**
-
-or visit <https://drugdesigndata.org/about/celpp> for contact information.
+**drugdesigndata@gmail.com**
 
 ### Challenge Overview
 
-Each week CELPP will provide (via flat compressed file) a set of **Candidate** [PDBs][pdbdef] and **Ligands** to be docked by participants. 
-
-Available here: 
+Each week CELPP will provide (via flat compressed file) a set of **Candidate** [PDBs][pdbdef] and **Ligands** to be docked by participants, available here: 
 ## <https://ucsd-cddi.box.com/v/celppchallenge> 
 
-Once completed the docked results must be sent back to CELPP via a structure before the 3D structures are released by the [PDB][pdb] (Tuesday afternoon Pacific Day light time).  
+Once completed the docked results must be sent back to CELPP via a structure before the 3D structures are released by the [PDB][pdb] (Tuesday afternoon Pacific Day light time).
 
 ### The Data
 
