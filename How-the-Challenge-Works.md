@@ -21,7 +21,7 @@ Users should then perform docking and organize the results in the format specifi
 
 ## Users upload results
 
-Before Tuesday afternoon 3pm PDT, users need to upload the results file from previous step to the directory on [Box][box] denoted by D3R staff in **drugdesigndata@gmail.com** response email.  
+Before Tuesday afternoon 3pm PDT, users need to upload the results file from previous step to the directory on [Box][box] denoted by D3R staff response email.  
 
 ## Challenge finish
 
