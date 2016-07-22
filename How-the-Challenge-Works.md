@@ -5,11 +5,11 @@
 [drugdesign]: https://drugdesigndata.org/
 [drugdesignregister]: https://drugdesigndata.org/join
 
-### Challenge Start (generation of challenge data package) 
+### Challenge Start
 
 Each week by early Sunday PDT, CELPP will provide (via flat compressed file) a set of **Candidate** [PDBs][pdbdef] and **Ligands** to be docked by participants. This flat file will be uploaded to [Box][celppchallenge] which will be accessible via web or via ftp (with [Box][box] account and sharing setup by D3R)
     
-### Users download of challenge data package
+### Users download challenge
 
 When the [Challenge data package](Challenge-data-file-structure) becomes available on [Box][celppchallenge] **CELPP** will create a **latest.txt** file in [Box][celppchallenge] directory.  The contents of **latest.txt** denotes the name of [Challenge data package](Challenge-data-file-structure).  The existance of **latest.txt** can tell the user they can download the data which follows this [structure](Challenge-data-file-structure)
 
