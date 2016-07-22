@@ -26,7 +26,3 @@ Upon receiving the email D3R staff will send an email with instructions.
 **4)** Before Tuesday afternoon 3pm PDT, users need to upload the results file from step **3** to the directory on [Box][box] denoted by D3R staff in **drugdesigndata@gmail.com** response email.  
 
 **5)** D3R will automatically score the dockings and disseminate the results back to the Users via email and in the future via web.  
-
-
-**NOTE:** CELPP selects candidates from **tsv** files downloaded from this site <http://www.wwpdb.org/download/downloads>
-
