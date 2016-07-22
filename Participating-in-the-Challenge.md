@@ -2,16 +2,18 @@
 [pdb]: http://www.rcsb.org/pdb/home/home.do
 [celppchallenge]: https://ucsd-cddi.box.com/v/celppchallenge
 [box]: https://www.box.com/home
+[drugdesign]: https://drugdesigndata.org/
 
 We have challenge data packages already being posted on a weekly basis and are accepting weekly external docked results. 
 
-If you are interested in joining, please create a **free** **personal** [Box][box] account 
-
-**and** 
-
-send an email to with just your [Box][box] **username** and desire to join CELPP to: 
+If you are interested in joining CELPP, send an email to: 
 
 **drugdesigndata@gmail.com**
+
+Please provide the following information:
+
+* [D3R][drugdesign] **username** (one can create a **free** acount [here][drugdesign])
+* [Box][box] **username**  (one can create a **free** **personal** [Box][box] account [here][box])
 
 Upon receiving the email D3R staff will send an email with instructions.
 
