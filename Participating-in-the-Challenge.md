@@ -23,7 +23,7 @@ Upon receiving the email D3R staff will send an email with instructions.
 
 ### How the Challenge Works
 
-**1)** Each week either late in the day on Saturday or by early Sunday, CELPP will provide (via flat compressed file) a set of **Candidate** [PDBs][pdbdef] and **Ligands** to be docked by participants. This flat file will be uploaded to [Box][celppchallenge] which will be accessible via web or via ftp (with [Box][box] account and sharing setup by D3R)
+**1)** Each week by early Sunday PDT, CELPP will provide (via flat compressed file) a set of **Candidate** [PDBs][pdbdef] and **Ligands** to be docked by participants. This flat file will be uploaded to [Box][celppchallenge] which will be accessible via web or via ftp (with [Box][box] account and sharing setup by D3R)
     
 **2)** Users should look for **latest.txt** file in [Box][celppchallenge] directory and once it appears they should download the challenge data package named in that **latest.txt** file. The structure of the challenge data follows this [structure](Challenge-data-file-structure)
 
