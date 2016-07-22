@@ -21,7 +21,7 @@ Upon receiving the email D3R staff will send an email with instructions.
     
 **2)** Users should look for **latest.txt** file in [Box][celppchallenge] directory and once it appears they should download the challenge data package named in that **latest.txt** file. The structure of the challenge data follows this [structure](Challenge-data-file-structure)
 
-**3)** Users should then perform docking and structure the results in the format specified [here](Challenge-docked-results-file-structure).
+**3)** Users should then perform docking and organize the results in the format specified [here](Challenge-docked-results-file-structure).
 
 **4)** Before Tuesday afternoon 3pm PDT, users need to upload the results file from step **3** to the directory on [Box][box] denoted by D3R staff in **drugdesigndata@gmail.com** response email.  
 
