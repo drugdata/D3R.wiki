@@ -24,4 +24,6 @@ Additional information can be found by visiting:
 
 
 
+**NOTE:** CELPP selects candidates from **tsv** files downloaded from this site <http://www.wwpdb.org/download/downloads>
+
 
