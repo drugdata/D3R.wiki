@@ -9,7 +9,7 @@ If you are interested in joining, please create a **free** **personal** [Box][bo
 
 **and** 
 
-send an email to with your [Box][box] username and desire to join CELPP to: 
+send an email to with just your [Box][box] **username** and desire to join CELPP to: 
 
 **drugdesigndata@gmail.com**
 
