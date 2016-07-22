@@ -5,7 +5,13 @@
 
 We have challenge data packages already being posted on a weekly basis and are accepting weekly external docked results. 
 
-If you are interested in joining please create a **free** [Box][box] account and send an email to with your [Box][box] username and desire to join celpp to: **drugdesigndata@gmail.com**
+If you are interested in joining please create a **free** [Box][box] account 
+
+**and** 
+
+send an email to with your [Box][box] username and desire to join celpp to: 
+
+**drugdesigndata@gmail.com**
 
 ### How the Challenge Works
 
