@@ -5,7 +5,7 @@
 
 We have challenge data packages already being posted on a weekly basis and are accepting weekly external docked results. 
 
-If you are interested in joining, please create a **free** [Box][box] account 
+If you are interested in joining, please create a **free** **personal** [Box][box] account 
 
 **and** 
 
