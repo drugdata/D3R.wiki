@@ -11,7 +11,7 @@ Each week by early Sunday PDT, CELPP will provide (via flat compressed file) a s
     
 ### Users download challenge
 
-When the [Challenge data package](Challenge-data-file-structure) becomes available on [Box][celppchallenge] **CELPP** will create a **latest.txt** file in [Box][celppchallenge] directory.  The contents of **latest.txt** denotes the name of [Challenge data package](Challenge-data-file-structure).  The existance of **latest.txt** can tell the user they can download the data which follows this [structure](Challenge-data-file-structure)
+When the [Challenge data package](Challenge-data-file-structure) becomes available on [Box][celppchallenge], **CELPP** will create a **latest.txt** file in [Box][celppchallenge] directory.  The contents of **latest.txt** denotes the name of [Challenge data package](Challenge-data-file-structure).  The existance of **latest.txt** can tell the user they can download the data which follows this [structure](Challenge-data-file-structure)
 
 ### Users perform docking
 
