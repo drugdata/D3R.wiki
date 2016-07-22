@@ -16,8 +16,21 @@ Please provide the following information:
 * [D3R][drugdesign] **username** (one can create a **free** acount [here][drugdesignregister])
 * [Box][box] **username**  (one can create a **free** **personal** [Box][box] account [here][box])
 * Email address that evaluation of docking results should be sent to
-* Whether it is okay to post these results on the [D3R][drugdesign] website (there are options here)
+* Whether it is okay to post these results on the [D3R][drugdesign] website (public anonymous, or public)
 
+**Example email:**
+
+```Bash
+Dear D3RTeam,
+  My name is Molly Molecule and I am interested in joining CELPP.  
+My D3R username is mole34 and my box username mole2.  Please use mole@foo.com to
+send docking results to.  Feel free to make the docking results public, but please 
+make them anonymous.
+
+Sincerely,
+
+Molly
+```
 
 Upon receiving the email D3R staff will send an email with instructions.
 
