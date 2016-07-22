@@ -7,11 +7,11 @@
 
 ### Challenge Start
 
-Each week by early Sunday PDT, CELPP will provide (via flat compressed file) a set of **Candidate** [PDBs][pdbdef] and **Ligands** to be docked by participants. This flat file will be uploaded to [Box][celppchallenge] which will be accessible via web or via ftp (with [Box][box] account and sharing setup by D3R)
+Each week by early Sunday PDT, [CELPP](CELPP) will provide (via flat compressed file) a set of **Candidate** [PDBs][pdbdef] and **Ligands** to be docked by participants. This flat file will be uploaded to [Box][celppchallenge] which will be accessible via web or via ftp (with [Box][box] account and sharing setup by D3R)
     
 ### Users download challenge
 
-When the [Challenge data package](Challenge-data-file-structure) becomes available on [Box][celppchallenge], **CELPP** will create a **latest.txt** file in [Box][celppchallenge] directory.  The contents of **latest.txt** denotes the name of [Challenge data package](Challenge-data-file-structure).  The existance of **latest.txt** can tell the user they can download the data which follows this [structure](Challenge-data-file-structure)
+When the [Challenge data package](Challenge-data-file-structure) becomes available on [Box][celppchallenge], [CELPP](CELPP) will create a **latest.txt** file in [Box][celppchallenge] directory.  The contents of **latest.txt** denotes the name of [Challenge data package](Challenge-data-file-structure).  The existance of **latest.txt** can tell the user they can download the data which follows this [structure](Challenge-data-file-structure)
 
 ### Users perform docking
 
@@ -19,8 +19,8 @@ Users should then perform docking and organize the results in the format specifi
 
 ### Users upload results
 
-Before Tuesday afternoon 3pm PDT, users need to upload the results file from step **3** to the directory on [Box][box] denoted by D3R staff in **drugdesigndata@gmail.com** response email.  
+Before Tuesday afternoon 3pm PDT, users need to upload the results file from previous step to the directory on [Box][box] denoted by D3R staff in **drugdesigndata@gmail.com** response email.  
 
 ### Challenge finish
 
-**CELPP** will automatically score the dockings and disseminate the results back to the Users via email and in the future via web.  
+[CELPP](CELPP) will automatically score the dockings and disseminate the results back to the Users via email and in the future via web.  
