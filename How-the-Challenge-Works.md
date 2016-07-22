@@ -1,3 +1,9 @@
+[pdbdef]: http://www.rcsb.org/pdb/static.do?p=file_formats/pdb/index.html
+[pdb]: http://www.rcsb.org/pdb/home/home.do
+[celppchallenge]: https://ucsd-cddi.box.com/v/celppchallenge
+[box]: https://www.box.com/home
+[drugdesign]: https://drugdesigndata.org/
+[drugdesignregister]: https://drugdesigndata.org/join
 
 **1)** Each week by early Sunday PDT, CELPP will provide (via flat compressed file) a set of **Candidate** [PDBs][pdbdef] and **Ligands** to be docked by participants. This flat file will be uploaded to [Box][celppchallenge] which will be accessible via web or via ftp (with [Box][box] account and sharing setup by D3R)
     
