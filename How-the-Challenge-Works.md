@@ -5,9 +5,9 @@
 [drugdesign]: https://drugdesigndata.org/
 [drugdesignregister]: https://drugdesigndata.org/join
 
-![challenge data celpp week](wiki/images/challenge_data_celpp_week.png)
+![challenge data celpp week](images/challenge_data_celpp_week.png)
 
-![celpp challenge given](wiki/images/celpp_challenge_given.png)
+![celpp challenge given](images/celpp_challenge_given.png)
 
 
 ### Challenge start
