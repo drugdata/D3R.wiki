@@ -7,6 +7,8 @@
 
 ![challenge data celpp week](wiki/images/challenge_data_celpp_week.png)
 
+![celpp challenge given](wiki/images/celpp_challenge_given.png)
+
 
 ### Challenge start
 
