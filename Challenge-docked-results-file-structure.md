@@ -3,11 +3,6 @@
 
 This page contains the proposed file structure of the CELPP weekly pose prediction challenge results.  
 
-
-## Example file
-
-**TODO: Need to add**
-
 ## Data file name and type
 
 It is expected the results should be stored in a [gzipped][gzip] [tar][tar] file.  The file will be named with the following convention:
