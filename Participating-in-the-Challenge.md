@@ -21,7 +21,7 @@ send an email to with your [Box][box] username and desire to join celpp to:
 
 Once completed the docked results must be sent back to CELPP via a structure before the 3D structures are released by the [PDB][pdb] (Tuesday afternoon Pacific Day light time).
 
-### The Data
+### Data Format
 
 ##### [Challenge data file structure](Challenge-data-file-structure)
 ##### [Challenge docked results file structure](Challenge-docked-results-file-structure)
