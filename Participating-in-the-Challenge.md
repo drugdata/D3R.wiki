@@ -16,7 +16,7 @@ Please provide the following information:
 * [D3R][drugdesign] **username** (one can create a **free** account [here][drugdesignregister])
 * [Box][box] **username**  (one can create a **free** **personal** [Box][box] account [here][box])
 * Email address that evaluation of docking results should be sent to
-* Whether it is okay to post these results on the [D3R][drugdesign] website (public anonymous, or public)
+* Whether it is okay to post these results on the [D3R][drugdesign] website. Choose one of the following:
   * a) No, don't post my results at all
   * b) Post my results, but anonymously
   * c) Post my results non-anonymously.
