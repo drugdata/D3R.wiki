@@ -13,7 +13,7 @@ If you are interested in joining CELPP, send an email to:
 
 Please provide the following information:
 
-* [D3R][drugdesign] **username** (one can create a **free** acount [here][drugdesignregister])
+* [D3R][drugdesign] **username** (one can create a **free** account [here][drugdesignregister])
 * [Box][box] **username**  (one can create a **free** **personal** [Box][box] account [here][box])
 * Email address that evaluation of docking results should be sent to
 * Whether it is okay to post these results on the [D3R][drugdesign] website (public anonymous, or public)
