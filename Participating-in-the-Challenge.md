@@ -19,7 +19,7 @@ Please provide the following information:
 * Whether it is okay to post these results on the [D3R][drugdesign] website. Choose one of the following:
   * a) No, don't post my results at all
   * b) Post my results, but anonymously
-  * c) Post my results non-anonymously.
+  * c) Post my results non-anonymously
 
 **Example email:**
 
