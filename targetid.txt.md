@@ -14,13 +14,13 @@
 
 * **inchi** -- The [inchi][inchi] string of the query ligand
 
-* **largest** -- The [PDBID][pdbid] of the hit that contains the ligand with the largest maximum common substructure ([MCSS][mcss]) to the query ligand
+* **LMCSS** -- The [PDBID][pdbid] of the hit that contains the ligand with the largest maximum common substructure ([MCSS][mcss]) to the query ligand
 
-* **smallest** -- The [PDBID][pdbid] of the hit that contains the ligand with the smallest [MCSS][mcss] to the query ligand
+* **SMCSS** -- The [PDBID][pdbid] of the hit that contains the ligand with the smallest [MCSS][mcss] to the query ligand
 
-* **holo** -- The [PDBID][pdbid] of the highest resolution holo, or ligand bound, blast hit.
+* **hiResHolo** -- The [PDBID][pdbid] of the highest resolution holo, or ligand bound, blast hit.
 
-* **apo** -- The [PDBID][pdbid] of the highest resolution apo, or unbound, blast hit.
+* **hiResApo** -- The [PDBID][pdbid] of the highest resolution apo, or unbound, blast hit.
 
 
 **Example 4za4.txt:**
@@ -30,8 +30,8 @@ query, 4za4
 ph, 7.4
 ligand, 4LU
 inchi, InChI=1S/C22H29N4O9P/c1-10-7-12-16-15(11(10)2)22(3,4)5-6-25(16)17-19(23-21(31)24-20(17)30)26(12)8-13(27)18(29)14(28)9-35-36(32,33)34/h6-7,13-14,18,27-29H,5,8-9H2,1-4H3,(H3-,23,24,30,31,32,33,34)/p+1/t13-,14+,18-/m0/s1
-largest, 4zz3, 4PP
-smallest, 3ax3, 4LP
-holo, 2ax1, XDN
-apo, 2ll3, GSS
+LMCSS, 4zz3, 4PP
+SMCSS, 3ax3, 4LP
+hiResHolo, 2ax1, XDN
+hiResApo, 2ll3, GSS
 ```
