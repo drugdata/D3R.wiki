@@ -18,10 +18,10 @@ stage.4.challengedata/
                                                      <target id>/
                                                                  <target id>.txt
                                                                  <target id>.fasta
-                                                                 largest-<target id>_<candidate id>-<candidate ligand id>.pdb
-                                                                 smallest-<target id>_<candidate id>-<candidate ligand id>.pdb
-                                                                 holo-<target id>_<candidate id>-<candidate ligand id>.pdb
-                                                                 apo-<target id>_<candidate id>-<candidate ligand id>.pdb
+                                                                 LMCSS-<target id>_<candidate id>-<candidate ligand id>.pdb
+                                                                 SMCSS-<target id>_<candidate id>-<candidate ligand id>.pdb
+                                                                 hiResHolo-<target id>_<candidate id>-<candidate ligand id>.pdb
+                                                                 hiResApo-<target id>_<candidate id>-<candidate ligand id>.pdb
                                                                  lig_<target ligand id>.smi 
                                                                  lig_<target ligand id>.inchi
                                                                  lig_<target ligand id>.mol
