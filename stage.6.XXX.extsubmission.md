@@ -3,12 +3,12 @@ This directory will contain docked results from an external group identified by 
 ```Bash
 stage.6.XXX.extsubmission/
                           <target id>/
-                                      largest-<target id>_<candidate id>_docked.pdb
-                                      largest-<target id>_<candidate id>_docked.mol
-                                      smallest-<target id>_<candidate id>_docked.pdb
-                                      smallest-<target id>_<candidate id>_docked.mol
-                                      holo-<target id>_<candidate id>_docked.pdb
-                                      holo-<target id>_<candidate id>_docked.mol
-                                      apo-<target id>_<candidate id>_docked.pdb
-                                      apo-<target id>_<candidate id>_docked.mol
+                                      LMCSS-<target id>_<candidate id>_docked.pdb
+                                      LMCSS-<target id>_<candidate id>_docked.mol
+                                      SMCSS-<target id>_<candidate id>_docked.pdb
+                                      SMCSS-<target id>_<candidate id>_docked.mol
+                                      hiResHolo-<target id>_<candidate id>_docked.pdb
+                                      hiResHolo-<target id>_<candidate id>_docked.mol
+                                      hiResApo-<target id>_<candidate id>_docked.pdb
+                                      hiResApo-<target id>_<candidate id>_docked.mol
 ```
