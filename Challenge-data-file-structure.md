@@ -52,19 +52,19 @@ new_release_structure_nonpolymer.tsv
 new_release_structure_sequence.tsv
 <target id>/
         <target id>.txt
-        apo-<target id>_<candidate id>-<candidate ligand id>.pdb
-        holo-<target id>_<candidate id>-<candidate ligand id>.pdb
-        largest-<target id>_<candidate id>-<candidate ligand id>-lig.pdb
-        largest-<target id>_<candidate id>-<candidate ligand id>.pdb
+        hiResApo-<target id>_<candidate id>-<candidate ligand id>.pdb
+        hiResHolo-<target id>_<candidate id>-<candidate ligand id>.pdb
+        LMCSS-<target id>_<candidate id>-<candidate ligand id>-lig.pdb
+        LMCSS-<target id>_<candidate id>-<candidate ligand id>.pdb
+        SMCSS-<target id>_<candidate id>-<candidate ligand id>.pdb
         lig_<target ligand id>.smi 
         lig_<target ligand id>.inchi
         lig_<target ligand id>.mol
-        smallest-<target id>_<candidate id>-<candidate ligand id>.pdb
 .
 .
 .
 ```
-Definitions of **target, candidate, ligand, apo, holo, largest, & smallest** can be found [here](Data-Dictionary)
+Definitions of **target, candidate, ligand, hiResApo, hiResHolo, LMCSS, & SMCSS** can be found [here](Data-Dictionary)
 
 #### Example 
 
@@ -72,34 +72,34 @@ Definitions of **target, candidate, ligand, apo, holo, largest, & smallest** can
 .
 |-- 5hib
 |   |-- 5hib.txt
-|   |-- apo-5hib_2eb2.pdb
-|   |-- holo-5hib_5hg8-634.pdb
-|   |-- largest-5hib_5em6-5Q3-lig.pdb
-|   |-- largest-5hib_5em6-5Q3.pdb
+|   |-- hiResApo-5hib_2eb2.pdb
+|   |-- hiResHolo-5hib_5hg8-634.pdb
+|   |-- LMCSS-5hib_5em6-5Q3-lig.pdb
+|   |-- LMCSS-5hib_5em6-5Q3.pdb
+|   |-- SMCSS-5hib_4wrg-CSX.pdb
 |   |-- lig_63M.inchi
 |   |-- lig_63M.mol
-|   |-- lig_63M.smi
-|   `-- smallest-5hib_4wrg-CSX.pdb
+|   `-- lig_63M.smi
 |-- 5hic
 |   |-- 5hic.txt
-|   |-- apo-5hic_2eb2.pdb
-|   |-- holo-5hic_5hg8-634.pdb
-|   |-- largest-5hic_5can-4ZB-lig.pdb
-|   |-- largest-5hic_5can-4ZB.pdb
+|   |-- hiResApo-5hic_2eb2.pdb
+|   |-- hiResHolo-5hic_5hg8-634.pdb
+|   |-- LMCSS-5hic_5can-4ZB-lig.pdb
+|   |-- LMCSS-5hic_5can-4ZB.pdb
+|   |-- SMCSS-5hic_4wrg-CSX.pdb
 |   |-- lig_63N.inchi
 |   |-- lig_63N.mol
-|   |-- lig_63N.smi
-|   `-- smallest-5hic_4wrg-CSX.pdb
+|   `-- lig_63N.smi
 |-- 5j1z
 |   |-- 5j1z.txt
-|   |-- apo-5j1z_3t13.pdb
-|   |-- holo-5j1z_4eqp-THP.pdb
-|   |-- largest-5j1z_3dhq-THP-lig.pdb
-|   |-- largest-5j1z_3dhq-THP.pdb
+|   |-- hiResApo-5j1z_3t13.pdb
+|   |-- hiResHolo-5j1z_4eqp-THP.pdb
+|   |-- LMCSS-5j1z_3dhq-THP-lig.pdb
+|   |-- LMCSS-5j1z_3dhq-THP.pdb
+|   |-- SMCSS-5j1z_4eqp-THP.pdb
 |   |-- lig_THP.inchi
 |   |-- lig_THP.mol
-|   |-- lig_THP.smi
-|   `-- smallest-5j1z_4eqp-THP.pdb
+|   `-- lig_THP.smi
 `-- readme.txt
 ```
 
@@ -110,10 +110,10 @@ query, <target id>
 ph, <ph value>
 ligand, <target ligand id>
 inchi, <inchi string of target ligand>
-largest, <candidate id>, <candidate ligand id>
-smallest, <candidate id>, <candidate ligand id>
-holo, <candidate id>, <candidate ligand id>
-apo, <candidate id>
+LMCSS, <candidate id>, <candidate ligand id>
+SMCSS, <candidate id>, <candidate ligand id>
+hiResHolo, <candidate id>, <candidate ligand id>
+hiResApo, <candidate id>
 ```
 
 #### Example
@@ -123,10 +123,10 @@ query, 5fz3
 ph, 7.5
 ligand, 7SI
 inchi, InChI=1S/C11H12O2/c12-8-3-4-9(13)11-7-2-1-6(5-7)10(8)11/h3-4,6-7,12-13H,1-2,5H2/t6-,7+
-largest, 5fz3, 7SI
-smallest, 5a1f, OGA
-holo, 5fyz, NYK
-apo, 5a3p
+LMCSS, 5fz3, 7SI
+SMCSS, 5a1f, OGA
+hiResHolo, 5fyz, NYK
+hiResApo, 5a3p
 ```
 
 #### Example readme.txt
@@ -199,7 +199,7 @@ Below is a definition of the files and directories within this tar file:
            --  Summary of Blastnfilter results for target protein 
                with PDBID.
 
-        [largest-<target id>_<candidate id>-<candidate ligand id>.pdb]
+        [LMCSS-<target id>_<candidate id>-<candidate ligand id>.pdb]
 
            -- Candidate protein for docking which: 
                 1) Passes the Blastnfilter criteria 
@@ -210,7 +210,7 @@ Below is a definition of the files and directories within this tar file:
                    Note:  If multiple proteins founded, the protein 
                           with the highest resolution will be picked.
 
-        [smallest-<target id>_<candidate id>-<candidate ligand id>.pdb]
+        [SMCSS-<target id>_<candidate id>-<candidate ligand id>.pdb]
 
            -- Candidate protein for docking which:
                 1) Passes the Blastnfilter criteria.
@@ -221,21 +221,21 @@ Below is a definition of the files and directories within this tar file:
                    Note:  If multiple proteins founded, the protein 
                           with the highest resolution will be picked.
 
-        [holo-<target id>_<candidate id>-<candidate ligand id>.pdb]
+        [hiResHolo-<target id>_<candidate id>-<candidate ligand id>.pdb]
  
           -- Candidate protein for docking which:    
                 1) Passes the Blastnfilter criteria.
                 
                 2) Has the highest resolution among all holo proteins.
 
-        [apo-<target id>_<candidate id>-<candidate ligand id>.pdb]
+        [hiResApo-<target id>_<candidate id>-<candidate ligand id>.pdb]
 
           -- Candidate protein for docking which:
                 1) Passes the Blastnfilter criteria.
 
                 2) Has the highest resolution among all apo proteins.
 
-        [largest-<target id>_<candidate id>-<candidate ligand id>-lig.pdb]
+        [LMCSS-<target id>_<candidate id>-<candidate ligand id>-lig.pdb]
            
           -- Contains the 3D coordinate of the atoms for the ligand in the MaxMCSS candidate (largest) protein. 
 
