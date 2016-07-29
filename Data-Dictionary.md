@@ -6,7 +6,7 @@
 
 This page contains a dictionary of commonly used terms
 
-### Apo
+### hiResApo
 
 Highest resolution unbound **Candidate** protein.
 
@@ -22,11 +22,11 @@ Highest resolution unbound **Candidate** protein.
 
   A term internal to **BlastNFilter** that refers to a potential **Candidate** protein.
 
-### Holo
+### hiResHolo
 
-  Highest resolution ligand bound **Candidate** protein.
+  Highest resolution ligand-bound **Candidate** protein.
 
-### Largest
+### LMCSS
 
   The **Candidate** protein that contains the ligand with the largest maximum common substructure ([MCSS][mcss]) to the **Target** ligand.
 
@@ -36,9 +36,9 @@ Highest resolution unbound **Candidate** protein.
 
 ### MaxMCSS
 
-  See **Largest** for definition.
+  See **LMCSS** for definition.
 
-### Smallest
+### SMCSS
 
   The **Candidate** protein that contains the ligand with the smallest maximum common substructure ([MCSS][mcss]) to the **Target** ligand.
 
