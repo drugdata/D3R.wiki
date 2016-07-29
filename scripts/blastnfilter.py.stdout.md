@@ -1,1 +1,1 @@
-**blastnfilter.py.stdout** will contain any standard output received by [celpprunnery.py](celpprunner.py) from [blastnfilter.py](blastnfilter.py) script.
+**blastnfilter.py.stdout** will contain any standard output received by [celpprunner.py](celpprunner.py) from [blastnfilter.py](blastnfilter.py) script.
