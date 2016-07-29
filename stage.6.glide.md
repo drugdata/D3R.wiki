@@ -3,16 +3,16 @@ This directory will contain output from [glidedocking.py](glidedocking.py) scrip
 ```Bash
 stage.6.glide/
               <pdbid>/
-                      largest/
+                      LMCSS/
                                <glide output>
                                LMCSS_out.pdb
-                      smallest/
+                      SMCSS/
                                <glide output>
                                SMCSS_out.pdb
-                      holo/
+                      hiResHolo/
                            <glide output>
                            hiResHolo_out.pdb
-                      apo/
+                      hiResApo/
                            <glide output>
                            hiResApo_out.pdb
 ``` 
