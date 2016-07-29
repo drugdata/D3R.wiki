@@ -5,14 +5,14 @@ stage.6.glide/
               <pdbid>/
                       largest/
                                <glide output>
-                               largest_out.pdb
+                               LMCSS_out.pdb
                       smallest/
                                <glide output>
-                               smallest_out.pdb
+                               SMCSS_out.pdb
                       holo/
                            <glide output>
-                           holo_out.pdb
+                           hiResHolo_out.pdb
                       apo/
                            <glide output>
-                           apo_out.pdb
+                           hiResApo_out.pdb
 ``` 
