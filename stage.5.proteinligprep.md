@@ -4,10 +4,10 @@ This directory contains output from [proteinligprep.py](proteinligprep.py) scrip
 stage.5.proteinligprep/
                       final.log
                       <pdbid>/
-                              largest.pdb
-                              smallest.pdb
-                              apo.pdb
-                              holo.pdb
+                              LMCSS.pdb
+                              SMCSS.pdb
+                              hiResApo.pdb
+                              hiResHolo.pdb
                               ligand.pdb
                               center.txt
 
