@@ -36,50 +36,50 @@ Within the [tar][tar] file will be the following structure:
 
 ```
 <target id>/
-        largest-<target id>_<candidate id>_docked.pdb
-        largest-<target id>_<candidate id>_docked.mol
-        smallest-<target id>_<candidate id>_docked.pdb
-        smallest-<target id>_<candidate id>_docked.mol
-        holo-<target id>_<candidate id>_docked.pdb
-        holo-<target id>_<candidate id>_docked.mol
-        apo-<target id>_<candidate id>_docked.pdb
-        apo-<target id>_<candidate id>_docked.mol
+        LMCSS-<target id>_<candidate id>_docked.pdb
+        LMCSS-<target id>_<candidate id>_docked.mol
+        SMCSS-<target id>_<candidate id>_docked.pdb
+        SMCSS-<target id>_<candidate id>_docked.mol
+        hiResHolo-<target id>_<candidate id>_docked.pdb
+        hiResHolo-<target id>_<candidate id>_docked.mol
+        hiResApo-<target id>_<candidate id>_docked.pdb
+        hiResApo-<target id>_<candidate id>_docked.mol
 .
 .
 .
 ```
-Definitions of **target, candidate, ligand, apo, holo, largest, & smallest** can be found [here](Data-Dictionary)
+Definitions of **target, candidate, ligand, hiResApo, hiResHolo, LMCSS, & SMCSS** can be found [here](Data-Dictionary)
 
 #### Example 
 
 ```
 .
 |-- 5hib
-|   |-- apo-5hib_2eb2_docked.pdb
-|   |-- apo-5hib_2eb2_docked.mol
-|   |-- holo-5hib_5hg8_docked.pdb
-|   |-- holo-5hib_5hg8_docked.mol
-|   |-- largest-5hib_5em6_docked.pdb
-|   |-- largest-5hib_5em6_docked.mol
-|   |-- smallest-5hib_5em6_docked.pdb
-|   `-- smallest-5hib_4wrg_docked.mol
+|   |-- hiResApo-5hib_2eb2_docked.pdb
+|   |-- hiResApo-5hib_2eb2_docked.mol
+|   |-- hiResHolo-5hib_5hg8_docked.pdb
+|   |-- hiResolo-5hib_5hg8_docked.mol
+|   |-- LMCSS-5hib_5em6_docked.pdb
+|   |-- LMCSS-5hib_5em6_docked.mol
+|   |-- SMCSS-5hib_5em6_docked.pdb
+|   `-- SMCSS-5hib_4wrg_docked.mol
 |-- 5hic
-|   |-- apo-5hic_2eb2_docked.pdb
-|   |-- apo-5hic_2eb2_docked.mol
-|   |-- holo-5hic_5hg8_docked.pdb
-|   |-- holo-5hic_5hg8_docked.mol
-|   |-- largest-5hic_5can_docked.pdb
-|   |-- largest-5hic_5can_docked.mol
-|   |-- smallest-5hic_4wrg_docked.pdb
-|   `-- smallest-5hic_4wrg_docked.mol
+|   |-- hiResApo-5hic_2eb2_docked.pdb
+|   |-- hiResApo-5hic_2eb2_docked.mol
+|   |-- hiResHolo-5hic_5hg8_docked.pdb
+|   |-- hiResHolo-5hic_5hg8_docked.mol
+|   |-- LMCSS-5hic_5can_docked.pdb
+|   |-- LMCSS-5hic_5can_docked.mol
+|   |-- SMCSS-5hic_4wrg_docked.pdb
+|   `-- SMCSS-5hic_4wrg_docked.mol
 
 |-- 5j1z
-|   |-- apo-5j1z_3t13_docked.pdb
-|   |-- apo-5j1z_3t13_docked.mol
-|   |-- holo-5j1z_4eqp_docked.pdb
-|   |-- holo-5j1z_4eqp_docked.mol
-|   |-- largest-5j1z_3dhq_docked.pdb
-|   |-- largest-5j1z_3dhq_docked.mol
-|   |-- smallest-5j1z_4eqp_docked.pdb
-|   `-- smallest-5j1z_4eqp_docked.mol
+|   |-- hiResApo-5j1z_3t13_docked.pdb
+|   |-- hiResApo-5j1z_3t13_docked.mol
+|   |-- hiResHolo-5j1z_4eqp_docked.pdb
+|   |-- hiResHolo-5j1z_4eqp_docked.mol
+|   |-- LMCSS-5j1z_3dhq_docked.pdb
+|   |-- LMCSS-5j1z_3dhq_docked.mol
+|   |-- SMCSS-5j1z_4eqp_docked.pdb
+|   `-- SMCSS-5j1z_4eqp_docked.mol
 ```
