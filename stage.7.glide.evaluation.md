@@ -4,13 +4,13 @@ Contains evaluation output
 stage.7.glide.evaluation/
                       <pdbid>/
                               <pdbid.ent file from pdb.extracted>.pdb
-                              smallest/
-                                       smallest_out.pdb
+                              SMCSS/
+                                       SMCSS_out.pdb
                                        rmsd.txt
                                        rocs.txt
                                        rsr.txt
-                              largest/
-                                       largest_out.pdb
+                              LMCSS/
+                                       LMCSS_out.pdb
                                        rmsd.txt
                                        rocs.txt
                                        rsr.txt
