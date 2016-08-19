@@ -25,7 +25,7 @@ The only requirement is a default run script should be setup on the [Singularity
 
 This section provides instructions on how to create an example [Singularity][singularity] image with default run script.
 
-**Requires: Working installation of [Singularity][singularity], wget, and sudo access**
+**Requires:** Working installation of [Singularity][singularity], wget, and sudo access
 
 ### Create Singularity image
 
