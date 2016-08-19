@@ -29,7 +29,7 @@ This section provides instructions on how to create an example [Singularity][sin
 
 ### Create Singularity image
 
-Below are a set of commands that create a singularity using a [downloaded definition file][definitionfile] and [runscript][runscript].
+Below are a set of commands that create a singularity using a [downloaded definition file][definitionfile] and [runscript][runscript].  In theory one should be able to just run the commands below and end up with a [Singularity][singularity] image file named **example.img** that will run the [runscript][runscript] when executed (./example.img)
   
 ```Bash
 # create a temporary directory named foo
@@ -52,6 +52,7 @@ sudo singularity bootstrap example.img example.def
 ./example.img
 
 ```
+
 
 If all is good output from running **./example.img** should look like this:
 
