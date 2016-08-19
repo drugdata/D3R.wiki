@@ -1,8 +1,22 @@
 [singularity]: http://singularity.lbl.gov/
-### Goal
+[vina]: http://vina.scripps.edu/
+# Goal
 
 The aim is to enable a system that lets external groups create a docking workflow that can easily be used by others. 
 
-### Proposed solution
+# Proposed solution
 
-To use [Singularity][singularity] (http://singularity.lbl.gov/) to create portable docking workflows. Singularity is like
+To use [Singularity][singularity] (http://singularity.lbl.gov/) to create portable docking workflows. 
+
+[Singularity][singularity] lets the workflow developer create an environment to run their application with all needed dependencies.  
+
+Instructions on creating a [Singularity][singularity] image to run [AutoDock Vina][vina] can be found below.
+
+# Requirement
+
+For docking the [Singularity][singularity] image should be able to consume a ligand and protein files and output a complex file and an affinity file as shown in the example below:
+
+```Bash
+./mysingularity.img <ligand file> <protein file> <output complex file> <output affinity file>
+```
+
