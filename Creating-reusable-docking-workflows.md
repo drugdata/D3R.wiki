@@ -23,3 +23,10 @@ Example:
 
 This section provides instructions on how to create an example [Singularity][singularity] image with default run script.
 
+
+**Requires: [Singularity][singularity] must be installed and working**
+**Requires: Must have sudo access**
+
+
+
+
