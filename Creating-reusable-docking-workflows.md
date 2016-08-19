@@ -1,6 +1,8 @@
 [singularity]: http://singularity.lbl.gov/
 [vina]: http://vina.scripps.edu/
 [celpp]: https://drugdesigndata.org/about/celpp
+[definitionfile]: https://github.com/drugdata/D3R/wiki/singularityexample/example.def
+[runscript]: https://github.com/drugdata/D3R/wiki/singularityexample/runscript.sh
 
 
 This page defines a convention for using [Singularity][singularity] (http://singularity.lbl.gov/) to create portable docking workflows.
@@ -14,7 +16,7 @@ The only requirement is a default run script should be setup on the [Singularity
 
 **\<protein file\> \<ligand file\> \<output complex file\> \<affinity output file\>**
 
-Example:
+**Example:**
 ```Bash
 ./mysingularity.img 1fcz.pdb 12345.lig output.complex foo.affinity.out
 ```
@@ -23,11 +25,14 @@ Example:
 
 This section provides instructions on how to create an example [Singularity][singularity] image with default run script.
 
-**Requires: Working installation of [Singularity][singularity] and sudo access**
+**Requires: Working installation of [Singularity][singularity], wget, and sudo access**
 
 ### Create Singularity image
 
+Below are a set of commands that create a singularity using a [downloaded definition file][definitionfile] and [runscript][runscript].
+  
 ```Bash
+# create a temporary directory named foo
 mkdir foo
 cd foo
 
