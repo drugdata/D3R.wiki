@@ -28,12 +28,23 @@ This section provides instructions on how to create an example [Singularity][sin
 ### Create Singularity image
 
 ```Bash
-sudo create -s 1024 example.img
-```
+mkdir foo
+cd foo
 
-### Boostrap image with Centos 7
+# create singularity image
+sudo singularity create -s 1024 example.img
 
-```Bash
+# download def file
+wget https://github.com/drugdata/D3R/wiki/singularityexample/example.def
+
+# download run script
+wget https://github.com/drugdata/D3R/wiki/singularityexample/runscript.sh
+
+# bootstrap with centos 7
+sudo singularity bootstrap example.img example.def
+
+# try it out
+./example.img
 
 ```
 
