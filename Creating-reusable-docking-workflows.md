@@ -48,5 +48,14 @@ sudo singularity bootstrap example.img example.def
 
 ```
 
+If all is good output from running **./example.img** should look like this:
 
+```Bash
 
+Put docking logic here in /singularity file on image
+
+This script should expect this will be passed on command line:
+
+<protein file> <ligand file> <output complex file> <affinity output file>
+
+```
