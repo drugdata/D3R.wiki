@@ -10,10 +10,13 @@ This page defines a convention for using [Singularity][singularity] (http://sing
 
 # Requirement
 
-For docking the [Singularity][singularity] image should be able to consume a ligand and protein file and output a complex file as well as affinity file as shown in the example below:
+The only requirement is a default run script should be setup on the [Singularity][singularity] image (ie put script in **/singularity** file on image) that will run the docking and runs with the following command line:
 
+**\<protein file\> \<ligand file\> \<output complex file\> \<affinity output file\>**
+
+Example:
 ```Bash
-./mysingularity.img <protein file> <ligand file> <output complex file> <affinity output file>
+./mysingularity.img 1fcz.pdb 12345.lig output.complex foo.affinity.out
 ```
 
 # Example docking workflow 
