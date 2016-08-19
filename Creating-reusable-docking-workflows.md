@@ -23,10 +23,19 @@ Example:
 
 This section provides instructions on how to create an example [Singularity][singularity] image with default run script.
 
+**Requires: Working installation of [Singularity][singularity] and sudo access**
 
-**Requires: [Singularity][singularity] must be installed and working**
-**Requires: Must have sudo access**
+### Create Singularity image
 
+```Bash
+sudo create -s 1024 example.img
+```
+
+### Boostrap image with Centos 7
+
+```Bash
+
+```
 
 
 
