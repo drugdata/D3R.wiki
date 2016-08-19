@@ -1,0 +1,19 @@
+
+RELEASE=7
+
+echo "Setting RELEASE=$RELEASE"
+
+DistType "redhat"
+MirrorURL "http://mirror.centos.org/centos-${RELEASE}/${RELEASE}/os/\$basearch/"
+
+Setup
+Bootstrap
+
+InstallPkgs yum vim-minimal make python
+
+
+InstallFile runscript.sh /singularity
+RunCmd "chmod a+x /singularity"
+
+Cleanup
+
