@@ -14,7 +14,7 @@ Instructions on creating a [Singularity][singularity] image to run [AutoDock Vin
 
 # Requirement
 
-For docking the [Singularity][singularity] image should be able to consume a ligand and protein files and output a complex file and an affinity file as shown in the example below:
+For docking the [Singularity][singularity] image should be able to consume a ligand and protein file and output a complex file as well as affinity file as shown in the example below:
 
 ```Bash
 ./mysingularity.img <protein file> <ligand file> <output complex file> <affinity output file>
