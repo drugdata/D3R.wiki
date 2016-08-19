@@ -21,4 +21,5 @@ Example:
 
 # Example docking workflow 
 
-This section provides instructions on how to create an example [Singularity][singularity] image to run [AutoDock Vina][vina] from a [CELPP][celpp] prepared structure.
+This section provides instructions on how to create an example [Singularity][singularity] image with default run script.
+
