@@ -8,7 +8,7 @@ This page defines a convention for using [Singularity][singularity] (http://sing
 [Singularity][singularity] lets the workflow developer create an environment to run their application with all needed dependencies.  
 
 
-# Requirement
+## Requirement
 
 The only requirement is a default run script should be setup on the [Singularity][singularity] image (ie put script in **/singularity** file on image) that will run the docking and runs with the following command line:
 
@@ -19,7 +19,7 @@ Example:
 ./mysingularity.img 1fcz.pdb 12345.lig output.complex foo.affinity.out
 ```
 
-# Example docking workflow 
+## Example docking workflow 
 
 This section provides instructions on how to create an example [Singularity][singularity] image with default run script.
 
