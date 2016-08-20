@@ -10,7 +10,10 @@ This page defines a convention for using [Singularity][singularity] (http://sing
 
 [Singularity][singularity] lets the workflow developer create an environment to run their application with all needed dependencies.  
 
-A good video on [Singularity][singularity] can be found on their website or [here][video]
+A good video on [Singularity][singularity] can be found on their website or here:
+
+**https://www.youtube.com/watch?v=xuIQoth0r4E**
+
 
 ## Requirement
 
