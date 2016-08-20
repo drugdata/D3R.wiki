@@ -3,12 +3,14 @@
 [celpp]: https://drugdesigndata.org/about/celpp
 [definitionfile]: https://github.com/drugdata/D3R/wiki/singularityexample/example.def
 [runscript]: https://github.com/drugdata/D3R/wiki/singularityexample/runscript.sh
+[video]: https://www.youtube.com/watch?v=xuIQoth0r4E
 
 
 This page defines a convention for using [Singularity][singularity] (http://singularity.lbl.gov/) to create portable docking workflows.
 
 [Singularity][singularity] lets the workflow developer create an environment to run their application with all needed dependencies.  
 
+A good video on [Singularity][singularity] can be found on their website or [video][here]
 
 ## Requirement
 
