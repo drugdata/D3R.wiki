@@ -14,7 +14,7 @@
 
 * **inchi** -- The [inchi][inchi] string of the query ligand
 
-* **size** -- The number of atoms of the query/candidate ligand
+* **size** -- The number of atoms of the ligand
 
 * **rotatable_bond** -- The number of rotatable of the query ligand
 
