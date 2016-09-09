@@ -22,7 +22,7 @@
 
 * **mcss_size** -- The number of atoms of the [MCSS][mcss]
 
-* **chain** -- The chain ID which contains the ligand
+* **chain** -- The chain ID of the chain which contains the ligand
 
 * **resolution** -- The resolution of the crystal protein structure
 
