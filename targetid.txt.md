@@ -20,13 +20,13 @@
 
 * **LMCSS** -- The [PDBID][pdbid] of the hit that contains the ligand with the largest maximum common substructure ([MCSS][mcss]) to the query ligand
 
-* **mcss_size** -- The number of atoms of the [MCSS][mcss]
+ * **mcss_size** -- The number of atoms of the [MCSS][mcss]
 
-* **chain** -- The chain ID of the chain which contains the ligand
+ * **chain** -- The chain ID of the chain which contains the ligand
 
-* **resolution** -- The resolution of the crystal protein structure
+ * **resolution** -- The resolution of the crystal protein structure
 
-* **SMCSS** -- The [PDBID][pdbid] of the hit that contains the ligand with the smallest [MCSS][mcss] to the query ligand
+* **SMCSS** -- The [PDBID][pdbid] of the hit that contains the ligand with the smallest [MCSS][mcss] to the query ligand. 
 
 * **hiResHolo** -- The [PDBID][pdbid] of the highest resolution holo, or ligand bound, blast hit.
 
