@@ -27,6 +27,7 @@
  * **resolution** -- The resolution of the crystal protein structure
 
 * **SMCSS** -- The [PDBID][pdbid] of the hit that contains the ligand with the smallest [MCSS][mcss] to the query ligand. 
+ * Has same subfields as **LMCSS**
 
 * **hiResHolo** -- The [PDBID][pdbid] of the highest resolution holo, or ligand bound, blast hit.
 
