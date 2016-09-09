@@ -130,3 +130,11 @@ celpprunner.py --version
 
 Send an email about the release to the D3R team (should be able to paste the release notes set earlier)
 
+
+Template email:
+```Bash
+Hi all,
+  Celpprunner <VERSION ie 1.5.0> has been released onto <HOST> with the following changes made by <DEVELOPERS>:
+
+<COPY CHANGES NOTED IN RELEASE FROM HISTORY.rst FILE>
+```
