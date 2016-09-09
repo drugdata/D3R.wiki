@@ -34,7 +34,7 @@
 
 * **hiTanimoto** -- The [PDBID][pdbid] of the hit that contains the ligand with the highest structural similarity in tanimoto score to the query ligand.
 
-* * **tanimoto_similarity** -- The structural similarity in tanimoto score between the query ligand and the ligand in the hit protein 
+ * **tanimoto_similarity** -- The structural similarity in tanimoto score between the query ligand and the ligand in the hit protein 
 
 **Example 5e89.txt:**
 
