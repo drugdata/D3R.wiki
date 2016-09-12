@@ -58,7 +58,7 @@ Definitions of **target, candidate, ligand, hiResApo, hiResHolo, LMCSS, & SMCSS*
 |   |-- hiResApo-5hib_2eb2_docked.pdb
 |   |-- hiResApo-5hib_2eb2_docked.mol
 |   |-- hiResHolo-5hib_5hg8_docked.pdb
-|   |-- hiResolo-5hib_5hg8_docked.mol
+|   |-- hiResHolo-5hib_5hg8_docked.mol
 |   |-- LMCSS-5hib_5em6_docked.pdb
 |   |-- LMCSS-5hib_5em6_docked.mol
 |   |-- SMCSS-5hib_5em6_docked.pdb
