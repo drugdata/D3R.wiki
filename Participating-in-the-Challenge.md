@@ -14,7 +14,7 @@ If you are interested in joining CELPP, send an email to:
 Please provide the following information:
 
 * [D3R][drugdesign] **username** (one can create a **free** account [here][drugdesignregister])
-* [Box][box] **username**  (one can create a **free** **personal** [Box][box] account [here][box])
+* [Box][box] **username**  (one can create a **free** **personal** [Box][box] account [here][box], note that the username is selected after the account email is verified)
 * Email address that evaluation of docking results should be sent to
 
 **Example email:**
@@ -42,4 +42,3 @@ Upon receiving the email D3R staff will send an email with instructions.
 * The evaluations are provided only as RMSD relative to the poses in the newly released crystal structures. Other metrics, such as RSR, will be forthcoming.
 * This challenge falls under the D3R license found at: https://github.com/drugdata/D3R/blob/master/LICENSE
 * IN NO EVENT SHALL THE UNIVERSITY OF CALIFORNIA BE LIABLE TO ANY PARTY FOR DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, INCLUDING LOST PROFITS, ARISING OUT OF THE USE OF THIS challenge and or participation, EVEN IF THE UNIVERSITY OF CALIFORNIA HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
