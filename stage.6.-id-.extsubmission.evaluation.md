@@ -2,10 +2,10 @@ Runs [evaluate.py](evaluate.py) on external docked results.
 
 ### Key files in output
 
-* RMSD.txt
+* **RMSD.txt**
  * Evaluation of docking
 
-* <target id>/score/\*_complex.pdb
+* **<target id>/score/\*_complex.pdb**
  * * Docked complex pdb file
 
 
