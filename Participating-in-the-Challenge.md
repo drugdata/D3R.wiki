@@ -32,7 +32,7 @@ Molly
 
 Upon receiving the email D3R staff will send an email with instructions.
 
-# [Click here to see how the challenge works](How-the-Challenge-Works)
+## [Click here to see how the challenge works](How-the-Challenge-Works)
 
 # DISCLAIMER
 
