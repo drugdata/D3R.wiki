@@ -16,19 +16,19 @@ Each week by early Sunday PDT, [CELPP](CELPP) will provide (via flat compressed 
 
 When the [Challenge data package](Challenge-data-file-structure) becomes available on [Box][celppchallenge], [CELPP](CELPP) will create a **latest.txt** file in [Box][celppchallenge] directory.  The contents of **latest.txt** denotes the name of [Challenge data package](Challenge-data-file-structure).  The existance of **latest.txt** can tell the user they can download the data which follows this [structure](Challenge-data-file-structure).
 
-To perform the above step please look at [CELPPade](CELPPade) which is a set of tools and framework to make participating in the challenge easier.
+Please visit [CELPPade](CELPPade) for an easy way to do the above step.
 
 ## Users perform docking
 
 Users should then perform docking and organize the results in the format specified [here](Challenge-docked-results-file-structure).
 
-To perform the above step please look at [CELPPade](CELPPade) which is a set of tools and framework to make participating in the challenge easier.
+Please visit [CELPPade](CELPPade) for an easy way to do the above step.
 
 ## Users upload results
 
 Before Tuesday afternoon 3pm PDT, users need to upload the results file from previous step to the directory on [Box][box] denoted by D3R staff response email.  
 
-To perform the above step please look at [CELPPade](CELPPade) which is a set of tools and framework to make participating in the challenge easier.
+Please visit [CELPPade](CELPPade) for an easy way to do the above step.
 
 ## Challenge finish
 
