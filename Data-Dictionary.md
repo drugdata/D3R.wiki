@@ -38,6 +38,14 @@ Highest resolution unbound **Candidate** protein.
 
   See **LMCSS** for definition.
 
+### Stage
+ 
+  A set of tasks that can be run in parallel. Stages are identified numerically (1,2,3...) and the number denotes the order they are invoked.
+
+### Task
+
+  A set of processing steps. Tasks are identified by a label (dataimport, blastnfilter, glide...)
+
 ### SMCSS
 
   The **Candidate** protein that contains the ligand with the smallest maximum common substructure ([MCSS][mcss]) to the **Target** ligand.
