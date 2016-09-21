@@ -1,5 +1,7 @@
 CELPPade is a set of scripts and a python framework to make it easier to participate in the CELPP challenge. More specifically CELPPade provides a tool to download challenge data, a set of template python code that participants can use to implement docking, and finally a tool to upload the docked results to CELPP. 
 
+## WARNING THIS DOCUMENTATION IS NOT COMPLETE AND MORE THEN LIKELY CONTAINS ERRORS
+
 ### Quick start
 
 ```Bash
