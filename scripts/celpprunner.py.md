@@ -19,7 +19,7 @@ usage: celpprunner.py [-h] [--email EMAIL] [--createweekdir] [--customweekdir]
                       [--ftpconfig FTPCONFIG] [--version]
                       celppdir
 
-              Version 1.3.0
+              Version 1.5.0
 
               Runs the 9 stages (makedb, import, blast, challengedata,
               proteinligprep, chimeraprep, extsubmission, glide, vina, &
@@ -241,8 +241,8 @@ optional arguments:
   --blastnfilter BLASTNFILTER
                         Path to BlastnFilter script (default blastnfilter.py)
   --blastnfiltertimeout BLASTNFILTERTIMEOUT
-                        Time in seconds script is allowed to run beforebeing
-                        killed (default 36000)
+                        DOES NOT WORK WILL BE IGNORED. Time in seconds script
+                        is allowed to run beforebeing killed (default 36000)
   --postanalysis POSTANALYSIS
                         Path to PostAnalysis script (default postanalysis.py)
   --proteinligprep PROTEINLIGPREP
@@ -300,4 +300,5 @@ optional arguments:
                         description of challengedata stage above for example
                         file
   --version             show program's version number and exit
+
 ```
