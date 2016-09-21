@@ -57,9 +57,6 @@ All the stages below are created by various scripts that are invoked by [celppru
 #### [stage.7.\<id\>.extsubmission.evaluation/](stage.6.\<id\>.extsubmission.evaluation)
 * Contains output of running [evaluation.py](evaluation.py) on external docking results from [stage.6.\<id\>.extsubmission](stage.6.\<id\>.extsubmission)
 
-#### [stage.7.glide.evaluation/](stage.7.glide.evaluation)
-* Output of running [evaluation.py](evaluation.py) script on glide output [stage.6.glide](stage.6.glide) 
-
 In all the **stages** above when the process starts a [start](start) file should 
 be placed in the directory with pid of process and upon completion
 a [complete](complete) file should be placed.  
