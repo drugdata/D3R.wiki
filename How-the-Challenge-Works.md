@@ -10,7 +10,7 @@
 
 ## Challenge start
 
-Each week by early Sunday PDT, [CELPP](CELPP) will provide (via flat compressed file) a set of **Candidate** [PDBs][pdbdef] and **Ligands** to be docked by participants. This flat file will be uploaded to [Box][celppchallenge] which will be accessible via [web][box] or [WebDav][webdav] (with [Box][box] account and sharing setup by D3R)
+Each week by early Sunday PDT, [CELPP](CELPP) will provide (via flat compressed file) a set of **Candidate** [PDBs][pdbdef] and **Ligands** to be docked by participants. This flat file will be uploaded to [Box][celppchallenge] which will be accessible via [web][celppchallenge] or [WebDav][webdav] (with [Box][box] account and sharing setup by D3R)
     
 ## Users download challenge
 
