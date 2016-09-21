@@ -40,22 +40,22 @@ The current flow of processing is as follows:
 All the stages below are created by various scripts that are invoked by [celpprunner.py](celpprunner.py)
 
 #### [stage.1.makeblastdb/](stage.1.makeblastdb)
-* Run by [celpprunner.py](celpprunner.py) script with **--stage makedb** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celpprunner.py) downloads a sequence file to [stage.1.makeblastdb](stage.1.makeblastdb) directory and then runs [makeblastdb][blast] to create a blast database.
+* Run by [celpprunner.py](celpprunner.py) script with **--stage makedb** flag as a cron every Friday night at 901 PM PST.  In this stage [celpprunner.py](celpprunner.py) downloads a sequence file to [stage.1.makeblastdb](stage.1.makeblastdb) directory and then runs [makeblastdb][blast] to create a blast database.
 
 #### [stage.2.dataimport/](stage.2.dataimport)
-* Run by [celpprunner.py](celpprunner.py) script with **--stage import** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celpprunner.py) downloads **tsv** files from <http://www.wwpdb.org/files/new_release_structure_sequence.tsv> to the [stage.1.dataimport](stage.1.dataimport) directory. 
+* Run by [celpprunner.py](celpprunner.py) script with **--stage import** flag as a cron every Friday night at 901 pM PST.  In this stage [celpprunner.py](celpprunner.py) downloads **tsv** files from <http://www.wwpdb.org/files/new_release_structure_sequence.tsv> to the [stage.1.dataimport](stage.1.dataimport) directory. 
 
 #### [stage.3.blastnfilter/](stage.3.blastnfilter)
-* Run by [celpprunner.py](celppruner.py) script with **--stage blast** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celppruner.py) runs [blastnfilter.py](blastnfilter.py) and [postanalysis.py](postanalysis.py) python scripts which finds candidate molecules eligible for docking.
+* Run by [celpprunner.py](celppruner.py) script with **--stage blast** flag as a cron every Friday night at 901 PM PST.  In this stage [celpprunner.py](celppruner.py) runs [blastnfilter.py](blastnfilter.py) and [postanalysis.py](postanalysis.py) python scripts which finds candidate molecules eligible for docking.
 
 #### [stage.4.challengedata/](stage.4.challengedata)
-* Run by [celpprunner.py](celppruner.py) script with **--stage challengedata** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celppruner.py) runs [genchallengedata.py](genchallengedata.py) script which prepares challenge data file.
+* Run by [celpprunner.py](celppruner.py) script with **--stage challengedata** flag as a cron every Friday night at 901 PM PST.  In this stage [celpprunner.py](celppruner.py) runs [genchallengedata.py](genchallengedata.py) script which prepares challenge data file.
 
 #### [stage.5.proteinligprep/](stage.5.proteinligprep) **DEPRECATED**
-* Run by [celpprunner.py](celppruner.py) script with **--stage proteinligprep** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celppruner.py) runs [proteinligprep.py](proteinligprep.py) script which prepares candidate protein and ligands for docking.
+* Run by [celpprunner.py](celppruner.py) script with **--stage proteinligprep** flag as a cron every Friday night at 901 PM PST.  In this stage [celpprunner.py](celppruner.py) runs [proteinligprep.py](proteinligprep.py) script which prepares candidate protein and ligands for docking.
 
 #### [stage.6.glide/](stage.6.glide) **DEPRECATED**
-* Run by [celpprunner.py](celppruner.py) script with **--stage glide** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celppruner.py) runs [glide.py](glide.py) script which runs glide docking program.
+* Run by [celpprunner.py](celppruner.py) script with **--stage glide** flag as a cron every Friday night at 901 PM PST.  In this stage [celpprunner.py](celppruner.py) runs [glide.py](glide.py) script which runs glide docking program.
 
 #### [stage.6.\<id\>.extsubmission/](stage.6.\<id\>.extsubmission)
 * Downloads external docking results from remote server aka ftp server
