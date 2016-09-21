@@ -51,11 +51,20 @@ All the stages below are created by various scripts that are invoked by [celppru
 #### [stage.4.challengedata/](stage.4.challengedata)
 * Run by [celpprunner.py](celppruner.py) script with **--stage challengedata** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celppruner.py) runs [genchallengedata.py](genchallengedata.py) script which prepares challenge data file.
 
+#### [stage.5.proteinligprep/](stage.5.proteinligprep) **DEPRECATED**
+* Run by [celpprunner.py](celppruner.py) script with **--stage proteinligprep** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celppruner.py) runs [proteinligprep.py](proteinligprep.py) script which prepares candidate protein and ligands for docking.
+
+#### [stage.6.glide/](stage.6.glide) **DEPRECATED**
+* Run by [celpprunner.py](celppruner.py) script with **--stage glide** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celppruner.py) runs [glide.py](glide.py) script which runs glide docking program.
+
 #### [stage.6.\<id\>.extsubmission/](stage.6.\<id\>.extsubmission)
 * Downloads external docking results from remote server aka ftp server
 
 #### [stage.7.\<id\>.extsubmission.evaluation/](stage.6.\<id\>.extsubmission.evaluation)
 * Contains output of running [evaluation.py](evaluation.py) on external docking results from [stage.6.\<id\>.extsubmission](stage.6.\<id\>.extsubmission)
+
+#### [stage.7.glide.evaluation/](stage.7.glide.evaluation) **DEPRECATED**
+* Output of running [evaluation.py](evaluation.py) script on glide output [stage.6.glide](stage.6.glide) 
 
 In all the **stages** above when the process starts a [start](start) file should 
 be placed in the directory with pid of process and upon completion
