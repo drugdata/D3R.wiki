@@ -17,7 +17,7 @@ stage.4.challengedata/
                                                      new_release_structure_sequence.tsv
                                                      <target id>/
                                                                  <target id>.txt
-                                                                 <target id>.fasta
+                                                                 center.txt
                                                                  LMCSS-<target id>_<candidate id>-<candidate ligand id>.pdb
                                                                  SMCSS-<target id>_<candidate id>-<candidate ligand id>.pdb
                                                                  hiResHolo-<target id>_<candidate id>-<candidate ligand id>.pdb
