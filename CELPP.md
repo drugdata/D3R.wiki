@@ -51,12 +51,6 @@ All the stages below are created by various scripts that are invoked by [celppru
 #### [stage.4.challengedata/](stage.4.challengedata)
 * Run by [celpprunner.py](celppruner.py) script with **--stage challengedata** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celppruner.py) runs [genchallengedata.py](genchallengedata.py) script which prepares challenge data file.
 
-#### [stage.5.proteinligprep/](stage.5.proteinligprep)
-* Run by [celpprunner.py](celppruner.py) script with **--stage proteinligprep** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celppruner.py) runs [proteinligprep.py](proteinligprep.py) script which prepares candidate protein and ligands for docking.
-
-#### [stage.6.glide/](stage.6.glide)
-* Run by [celpprunner.py](celppruner.py) script with **--stage glide** flag as a cron every Saturday morning at 901 AM PST.  In this stage [celpprunner.py](celppruner.py) runs [glide.py](glide.py) script which runs glide docking program.
-
 #### [stage.7.glide.evaluation/](stage.7.glide.evaluation)
 * Output of running [evaluation.py](evaluation.py) script on glide output [stage.6.glide](stage.6.glide) 
 
