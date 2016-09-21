@@ -4,12 +4,13 @@
 [box]: https://www.box.com/home
 [drugdesign]: https://drugdesigndata.org/
 [drugdesignregister]: https://drugdesigndata.org/join
+[webdav]: https://community.box.com/t5/Managing-Your-Content/Does-Box-support-WebDAV/ta-p/310
 
 ![challenge data celpp week](images/challenge_data_celpp_week.png)
 
 ## Challenge start
 
-Each week by early Sunday PDT, [CELPP](CELPP) will provide (via flat compressed file) a set of **Candidate** [PDBs][pdbdef] and **Ligands** to be docked by participants. This flat file will be uploaded to [Box][celppchallenge] which will be accessible via web or via ftp (with [Box][box] account and sharing setup by D3R)
+Each week by early Sunday PDT, [CELPP](CELPP) will provide (via flat compressed file) a set of **Candidate** [PDBs][pdbdef] and **Ligands** to be docked by participants. This flat file will be uploaded to [Box][celppchallenge] which will be accessible via [web][box] or [WebDav][webdav] (with [Box][box] account and sharing setup by D3R)
     
 ## Users download challenge
 
