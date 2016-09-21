@@ -1,6 +1,15 @@
 Runs [evaluate.py](evaluate.py) on external docked results.
 
-Partial example of output:
+### Key files in output
+
+* RMSD.txt
+ * Evaluation of docking
+
+* <target id>/score/\*_complex.pdb
+ * * Docked complex pdb file
+
+
+**Partial example of output:**
 
 ```Bash
 .
