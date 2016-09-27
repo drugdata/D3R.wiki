@@ -8,6 +8,8 @@ This page contains developer information about [CELPP](CELPP)
 
 [Commandline scripts in D3R](D3R-scripts)
 
+[Cutting D3R Release](Deploying-D3R)
+
 # Building D3R
 
 D3R uses a **Makefile** to handle the tasks of building D3R.
@@ -133,3 +135,6 @@ make dist
 ```
 
 The wheel file will be created under **dist/** directory
+
+[Cutting D3R Release](Deploying-D3R)
+
