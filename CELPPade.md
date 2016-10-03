@@ -13,7 +13,6 @@ pip install d3r
 echo "host dav.box.com" > ~/celppftp.config
 echo "user <box.com USERNAME>" >> ~/celppftp.config
 echo "pass <box.com PASSWORD>" >> ~/celppftp.config
-echo "path /dav" >> ~/celppftp.config
 echo "contestantid 12345" >> ~/celppftp.config
 
 # downloads the challenge data
