@@ -9,7 +9,7 @@ It is expected the results should be stored in a [gzipped][gzip] [tar][tar] file
 
 ### celpp_weekXX_YYYY_dockedresults_ZZZZ.tar.gz
 
-The  **XX**  will denote the week of the year ie 14, **YYYY** will denote the year ie: 2016, and ZZZZ will denote a unique identifier given to each participant.
+The  **XX**  will denote the week of the year ie 14, **YYYY** will denote the year ie: 2016, and ZZZZZ will denote a unique identifier given to each participant.
 
 #### Example
 
