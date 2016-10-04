@@ -28,6 +28,8 @@ Please visit [CELPPade](CELPPade) for an easy way to do the above step.
 
 Before Tuesday afternoon 3pm PDT, users need to upload the results file from previous step to the directory on [Box][box] denoted by D3R staff response email.  
 
+[The uploaded results must have the correct name and structure as defined here](Challenge-docked-results-file-structure)
+
 Please visit [CELPPade](CELPPade) for an easy way to do the above step.
 
 ## Challenge finish
