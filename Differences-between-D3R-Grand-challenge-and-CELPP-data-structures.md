@@ -1,10 +1,10 @@
 This page attempts to roughly document how the data structures between D3R Grand Challenge and CELPP differ.
 
-### First an example
+# Example
 
 Below the target (ligand with no known structure) **5lqj** is to be docked into **4p7k**
 
-A **target** in CELPP:
+### Above in CELPP:
 
 ```Bash
 <target id>/
@@ -18,11 +18,11 @@ A **target** in CELPP:
      LMCSS-5lqj_2eb2_docked.mol
 ```
 
-A **target** in D3R Grand Challenge:
+### Above in D3R Grand Challenge:
 
 ```Bash
-<pdb id of molecule to dock into>-<target id>-1.pdb
-<pdb id of molecule to dock into>-<target id>-1.mol
+<ProteinID>-<LigandID>-<PoseRank>.pdb
+<ProteinID>-<LigandID>-<PoseRank>.mol
 ```
 
 ```Bash
@@ -30,3 +30,8 @@ A **target** in D3R Grand Challenge:
 4p7k-5lqj_hsp90-1.mol
 ```
 
+### How they compare
+
+* **\<LigandID\>** in D3R Grand Challenge maps to **\<target id\>**
+* There is no \<ProteinID\> in CELPP
+* There is no \<PoseRank\> in CELPP
