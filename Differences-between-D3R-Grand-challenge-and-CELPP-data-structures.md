@@ -8,8 +8,8 @@ Below the target (ligand with no known structure) **5lqj** is to be docked into 
 
 ```Bash
 <target id>/
-        LMCSS-<target id>_<candidate id>_docked.pdb
-        LMCSS-<target id>_<candidate id>_docked.mol
+        <Protein Label>-<target id>_<candidate id>_docked.pdb
+        <Protein Label>-<target id>_<candidate id>_docked.mol
 ```
 
 ```Bash
@@ -33,5 +33,5 @@ Below the target (ligand with no known structure) **5lqj** is to be docked into 
 ### How they compare
 
 * **\<LigandID\>** in D3R Grand Challenge maps to **\<target id\>**
-* There is no \<ProteinID\> in CELPP
+* Instead of **\<ProteinId\>** CELPP uses the **\<Protein Label\>** which corresponds to a pdb file provided in the [Challenge data file structure](Challenge-data-file-structure) 
 * There is no \<PoseRank\> in CELPP
