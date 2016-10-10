@@ -1,7 +1,5 @@
 This page attempts to roughly document how the data structures between D3R Grand Challenge and CELPP differ.
 
-# Example
-
 Below the target (ligand with no known structure) **5lqj** is to be docked into **4p7k**
 
 ### Above in CELPP:
