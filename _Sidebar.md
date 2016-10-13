@@ -5,5 +5,3 @@
 [Definitions](Data-dictionary)
 
 [Developer topics](Developer-topics)
-
-[Deploying D3R](Deploying-D3R)
