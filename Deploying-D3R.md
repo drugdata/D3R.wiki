@@ -135,14 +135,15 @@ Send an email about the release to the D3R team (should be able to paste the rel
 
 Subject:
 ```Bash
-Version <VERSION ie 1.5.0> of celpprunner released
+Version <VERSION ie 1.6.0> of celpprunner released
 ```
 
 Body:
 ```Bash
 Hi all,
-  Celpprunner <VERSION ie 1.5.0> has been released onto <HOST> with the following changes made by <DEVELOPERS>:
+  Celpprunner <VERSION ie 1.6.0> has been released onto <HOST> with the following changes made by <DEVELOPERS>:
 
+ <Put github url for release ie https://github.com/drugdata/D3R/releases/tag/v1.6.0>
 <COPY CHANGES NOTED IN RELEASE FROM HISTORY.rst FILE>
 ```
 
