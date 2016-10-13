@@ -2,6 +2,9 @@
 
 This page contains developer information about [CELPP](CELPP)
 
+[Cutting D3R Release aka Deploying D3R](Deploying-D3R)
+
+
 [CELPP Technical documentation](CELPP)
 
 [Current cronjobs on nif1](Current-cronjobs-on-nif1)
