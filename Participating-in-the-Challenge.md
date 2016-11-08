@@ -20,7 +20,7 @@ Please provide the following information:
 **Example email:**
 
 ```Bash
-*Subject: New CELPP Participant Registration*
+Subject: "New CELPP Participant Registration"
 
 Dear D3RTeam,
   My name is Molly Molecule and I am interested in joining CELPP.  
