@@ -34,4 +34,4 @@ Please visit [CELPPade](CELPPade) for an easy way to do the above step.
 
 ## Challenge finish
 
-[CELPP](CELPP) will automatically score the dockings and disseminate the results back to the Users via email and in the future via web.  
+[CELPP](CELPP) will automatically score the dockings and disseminate the results back to the users via email and in the future via web.  
