@@ -16,6 +16,7 @@ Please provide the following information:
 * [D3R][drugdesign] **username** (one can create a **free** account [here][drugdesignregister])
 * [Box][box] **username**  (one can create a **free** **personal** [Box][box] account [here][box], note that the username is selected after the account email is verified)
 * Email address that evaluation of docking results should be sent to
+* If more then one submission is desired let the team know by stating "I would like to submit X submissions per week"
 
 **Example email:**
 
