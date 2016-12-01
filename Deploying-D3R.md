@@ -1,5 +1,6 @@
 [testpypi]: https://testpypi.python.org/pypi
 [pypi]: https://pypi.python.org/pypi
+[travis]: https://travis-ci.org/drugdata/D3R
 This page describes the deployment process for D3R onto nif1.
 
 **NOTE: THESE INSTRUCTIONS ARE FOR DOING A RELEASE ONLY AND NOT FOR REGULAR COMMITS**
@@ -16,7 +17,7 @@ make coverage
 The above command runs the unit tests and calculates code coverage of the unit tests.  
 
 ```Bash
- make test-all
+ make test
 ````
 All tests should pass
 
@@ -72,6 +73,10 @@ Push the tag to github:
 ```Bash
 git push origin v0.4.0
 ```
+
+# Verify unit tests pass on [travis][travis]
+
+Click on this link [travis][travis] and verify unit tests are passing for the new version committed in the previous step. If not fix issues and start over at the top.
 
 The tag should be visible from github now.  If not something is wrong.
 
