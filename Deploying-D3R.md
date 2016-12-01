@@ -147,7 +147,8 @@ ssh <REMOTE HOST>
 sudo -u root /bin/bash
 pip install d3r
 ```
-# NOTE: To remove d3r one can call pip uninstall d3r
+
+**NOTE:** To remove d3r one can call pip uninstall d3r
 
 Check code updated by running **celpprunner.py** with **--version** flag.  The version should match the one set earlier.
 
