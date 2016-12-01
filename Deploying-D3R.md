@@ -1,4 +1,5 @@
 [testpypi]: https://testpypi.python.org/pypi
+[pypi]: https://pypi.python.org/pypi
 This page describes the deployment process for D3R onto nif1.
 
 **NOTE: THESE INSTRUCTIONS ARE FOR DOING A RELEASE ONLY AND NOT FOR REGULAR COMMITS**
@@ -101,7 +102,7 @@ dist
 1. Attach distributable binaries created above to release via the **Attach binaries** link on the page.
 1. Click publish release.
 
-# Deploy to pypi
+# Deploy to test pypi
 
 First deploy to [pypi test][testpypi] server by running this:
 
@@ -109,9 +110,33 @@ First deploy to [pypi test][testpypi] server by running this:
 make testrelease
 ```
 
+Once the above is done verify deploy was successful by browsing to https://testpypi.python.org/pypi/d3r and verifying new release was deployed.
 
+Also test the package by installing it locally by running this:
 
-# Installing
+```Bash
+sudo  pip install -i https://testpypi.python.org/pypi d3r
+celpprunner.py --version
+```
+
+**NOTE:** If there is a problem a new version will need to be tagged in source tree cause pypi does not allow updating of deployed versions.
+
+# Deploy to pypi
+
+If the above works perform the formal release by running:
+
+```Bash
+make release
+```
+
+Now test it by running this on a local machine:
+
+```Bash
+sudo pip install d3r
+celpprunner.py --version
+```
+
+# Installing on production
 ```Bash
 ssh <REMOTE HOST>
 sudo -u root /bin/bash
