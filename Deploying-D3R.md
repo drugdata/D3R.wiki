@@ -1,4 +1,4 @@
-testpypi: https://testpypi.python.org/pypi
+[testpypi]: https://testpypi.python.org/pypi
 This page describes the deployment process for D3R onto nif1.
 
 **NOTE: THESE INSTRUCTIONS ARE FOR DOING A RELEASE ONLY AND NOT FOR REGULAR COMMITS**
