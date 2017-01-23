@@ -35,6 +35,8 @@ Molly
 
 Upon receiving the email D3R staff will send an email with instructions.
 
+To ease participation, we have developed CELPPade package. Please visit [its wiki page](https://github.com/drugdata/D3R/wiki/CELPPade) for more information.
+
 ## [Click here to see how the challenge works](How-the-Challenge-Works)
 
 # DISCLAIMER
