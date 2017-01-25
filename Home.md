@@ -1,4 +1,4 @@
-Continuous Evaluation for Ligand Pose Prediction (CELPP)  [CELPP](CELPP) is a weekly automated cross-docking challenge enabled by the early PDB release of small molecule & protein sequences. 
+Continuous Evaluation of Ligand Pose Prediction (CELPP)  [CELPP](CELPP) is a weekly automated cross-docking challenge enabled by the early PDB release of small molecule & protein sequences. 
 
 This wiki provides technical documentation on how [CELPP](CELPP) works. 
 
