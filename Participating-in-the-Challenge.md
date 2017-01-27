@@ -15,7 +15,7 @@ Please provide the following information:
 
 * [D3R][drugdesign] **account email** (one can create a **free** account [here][drugdesignregister])
 * [Box][box] **account email**  (one can create a **free** **personal** [Box][box] account [here][box])
-* Email address that evaluation of docking results should be sent to
+* Email address that will receive your weekly evaluation results.
 * If more then one submission is desired let the team know by stating **I would like to submit X submissions per week**. This request may be included in the initial registration email or later by emailing D3R at the address above.
 
 **Example email:**
@@ -25,8 +25,7 @@ Subject: "New CELPP Participant Registration"
 
 Dear D3RTeam,
   My name is Molly Molecule and I am interested in joining CELPP.  
-My D3R email is mole34@avagadro.edu and my box username is mole2@gmail.com.  Please use mole@foo.com to
-send docking results to.  
+My D3R email is mole34@avagadro.edu and my box username is mole2@gmail.com.  Please send evaluation results to mole@foo.com.
 
 Sincerely,
 
