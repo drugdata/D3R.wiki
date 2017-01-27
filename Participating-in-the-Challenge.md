@@ -25,7 +25,7 @@ Subject: "New CELPP Participant Registration"
 
 Dear D3RTeam,
   My name is Molly Molecule and I am interested in joining CELPP.  
-My D3R username is mole34 and my box username mole2.  Please use mole@foo.com to
+My D3R email is mole34@avagadro.edu and my box username is mole2@gmail.com.  Please use mole@foo.com to
 send docking results to.  
 
 Sincerely,
