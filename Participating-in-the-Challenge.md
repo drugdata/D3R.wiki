@@ -8,7 +8,7 @@
 We have challenge data packages already being posted on a weekly basis and are accepting weekly external docked results. 
 
 
-     ![celpp week wheel flow chart](images/celppweekwheel.png)
+  ![celpp week wheel flow chart](images/celppweekwheel.png)
 
 If you are interested in joining CELPP, send an email to: 
 
