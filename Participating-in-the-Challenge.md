@@ -7,6 +7,9 @@
 
 We have challenge data packages already being posted on a weekly basis and are accepting weekly external docked results. 
 
+
+![celpp week wheel flow chart](wiki/images/celppweekwheel.png)
+
 If you are interested in joining CELPP, send an email to: 
 
 **drugdesigndata@gmail.com**
