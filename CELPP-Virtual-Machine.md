@@ -9,6 +9,7 @@
 [blast]: https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download
 [vina]: http://vina.scripps.edu/
 [mgltools]: http://mgltools.scripps.edu/downloads
+[openeye]: https://anaconda.org/openeye/repo?type=pypi&label=main
 
 This page describes steps to spin up a virtual machine capable of running CELPP with non-commercial software already installed. 
 
@@ -52,7 +53,7 @@ With the above command **vagrant ssh** the terminal should be connected to the v
 * [rdkit 2016.03.3][rdkit] setup in [miniconda][miniconda] located in /opt/miniconda2
 * Unlicensed [Openeye Python toolkit][openeye] under default python install
 * [NCBI blast][blast] put in /usr/bin
-* [AutoDock][autodock] in /opt/autodock_vina_1_1_2_linux_x86/bin
+* [AutoDock Vina][vina] in /opt/autodock_vina_1_1_2_linux_x86/bin
 * [MGLTools][mgltools] in /usr/local/mgltools **Be sure to set MGL_ROOT=/usr/local/mgltools**
 
 
