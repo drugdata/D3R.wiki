@@ -3,6 +3,12 @@
 [git]: https://git-scm.com/
 [ssh]: https://en.wikipedia.org/wiki/Secure_Shell
 [centos]: https://www.centos.org/
+[rdkit]: http://www.rdkit.org/
+[pymol]: https://sourceforge.net/projects/pymol/
+[miniconda]: https://conda.io/miniconda.html
+[blast]: https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download
+[vina]: http://vina.scripps.edu/
+[mgltools]: http://mgltools.scripps.edu/downloads
 
 This page describes steps to spin up a virtual machine capable of running CELPP with non-commercial software already installed. 
 
@@ -37,7 +43,17 @@ vagrant up
 vagrant ssh
 ```
 
+
+**What did I just do?**
+
 With the above command **vagrant ssh** the terminal should be connected to the virtual machine that was just created. This virtual machine has the following software installed on [Centos 7][centos]:
+
+* [pymol][pymol] put in /opt/pymol
+* [rdkit 2016.03.3][rdkit] setup in [miniconda][miniconda] located in /opt/miniconda2
+* Unlicensed [Openeye Python toolkit][openeye] under default python install
+* [NCBI blast][blast] put in /usr/bin
+* [AutoDock][autodock] in /opt/autodock_vina_1_1_2_linux_x86/bin
+* [MGLTools][mgltools] in /usr/local/mgltools **Be sure to set MGL_ROOT=/usr/local/mgltools**
 
 
 ### Step 4 shutting down virtual machine
