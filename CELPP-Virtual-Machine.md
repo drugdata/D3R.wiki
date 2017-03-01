@@ -10,6 +10,7 @@
 [vina]: http://vina.scripps.edu/
 [mgltools]: http://mgltools.scripps.edu/downloads
 [openeye]: https://anaconda.org/openeye/repo?type=pypi&label=main
+[puppetd3r]: https://github.com/drugdata/puppet-d3r
 
 This page describes steps to spin up a virtual machine capable of running CELPP with non-commercial software already installed. 
 
@@ -47,7 +48,7 @@ vagrant ssh
 
 **What did I just do?**
 
-With the above command **vagrant ssh** the terminal should be connected to the virtual machine that was just created. This virtual machine has the following software installed on [Centos 7][centos]:
+With the above command **vagrant ssh** the terminal should be connected to the virtual machine that was just created. This virtual machine has the following software installed on [Centos 7][centos] using the configuration in the [Puppet-D3R repo][puppetd3r]:
 
 * [pymol][pymol] put in /opt/pymol
 * [rdkit 2016.03.3][rdkit] setup in [miniconda][miniconda] located in /opt/miniconda2
