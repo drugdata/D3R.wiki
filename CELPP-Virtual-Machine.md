@@ -54,7 +54,7 @@ With the above command **vagrant ssh** the terminal should be connected to the v
 * Unlicensed [Openeye Python toolkit][openeye] under default python install
 * [NCBI blast][blast] put in /usr/bin
 * [AutoDock Vina][vina] in /opt/autodock_vina_1_1_2_linux_x86/bin
-* [MGLTools][mgltools] in /usr/local/mgltools **Be sure to set MGL_ROOT=/usr/local/mgltools**
+* [MGLTools][mgltools] in /usr/local/mgltools (Be sure to set MGL_ROOT=/usr/local/mgltools)
 
 
 ### Step 4 shutting down virtual machine
