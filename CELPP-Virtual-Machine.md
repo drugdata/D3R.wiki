@@ -2,6 +2,7 @@
 [virtualbox]: https://www.virtualbox.org/wiki/VirtualBox
 [git]: https://git-scm.com/
 [ssh]: https://en.wikipedia.org/wiki/Secure_Shell
+[centos]: https://www.centos.org/
 
 This page describes steps to spin up a virtual machine capable of running CELPP with non-commercial software already installed. 
 
@@ -11,6 +12,7 @@ This page describes steps to spin up a virtual machine capable of running CELPP 
 * [Vagrant][vagrant]
 * [Virtualbox][virtualbox]
 * [Git command line tools][git]
+* At least 4gb ram
 
 ### Step 1 Download D3R repo
 
@@ -34,6 +36,9 @@ vagrant up
 ```Bash
 vagrant ssh
 ```
+
+With the above command **vagrant ssh** the terminal should be connected to the virtual machine that was just created. This virtual machine has the following software installed on [Centos 7][centos]:
+
 
 ### Step 4 shutting down virtual machine
 
