@@ -45,7 +45,7 @@ To ease participation, we have developed CELPPade package. Please visit [its wik
 
 * We are still fixing glitches, so there is no guarantee a given week will have a challenge data package.
 * If the PDB provides their file late or our pre-processing runs slow, the arrival of the data package could be delayed.
-* We haven't yet automated emailing of the result evaluations, so we will be sending your results by manual email for now.
+* Result evaluations will be sent by email.
 * The evaluations are provided only as RMSD relative to the poses in the newly released crystal structures. Other metrics, such as RSR, will be forthcoming.
 * This challenge falls under the D3R license found at: https://github.com/drugdata/D3R/blob/master/LICENSE.txt
 * IN NO EVENT SHALL THE UNIVERSITY OF CALIFORNIA BE LIABLE TO ANY PARTY FOR DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, INCLUDING LOST PROFITS, ARISING OUT OF THE USE OF THIS challenge and or participation, EVEN IF THE UNIVERSITY OF CALIFORNIA HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
