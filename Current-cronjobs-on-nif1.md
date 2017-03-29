@@ -22,15 +22,13 @@
 
 * **celpprunner.py**
 
-  **celpprunner.py** is run with **--stage evaluation** flag to run the **evaluation** stage.  This creates    
-  a directory **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.6.<algo>.evaluation** for
-  every docking algorithm run (at the moment only glide).
+  **celpprunner.py** is run with **--stage evaluation,postevaluation** flag to run the **evaluation** stages and post evaluation stage.  This creates a directory **/data/celpp/CURRENT YEAR/dataset.week.current week num/stage.7.<algo>.evaluation** for every docking algorithm run (at the moment only glide).
 
 #### Every Friday at 901 pm Pacific Time the following script is run:
 
 * **celpprunner.py**
 
-   **celpprunner.py** is run with **--stage makedb,import,blast,challengedata,proteinligprep,glide** flag to run the **makeblastdb, import, blastnfilter, challengedata, proteinligprep, chimeraprep, glide, and vina docking stages**
+   **celpprunner.py** is run with **--stage makedb,import,blast,challengedata,proteinligprep,chimeraprep,glide,vina** flag to run the **makeblastdb, import, blastnfilter, challengedata, proteinligprep, chimeraprep, glide, and vina docking stages**
    operations. This script creates a directory **/data/celpp/CURRENT YEAR/dataset.week.current week num**  
 
    The output of this operation will be written to these directories:
