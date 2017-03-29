@@ -66,6 +66,12 @@ All the stages below are created by various scripts that are invoked by [celppru
 #### [stage.7.glide.evaluation/](stage.7.glide.evaluation) **DEPRECATED**
 * Output of running [evaluate.py](evaluate.py) script on glide output [stage.6.glide](stage.6.glide) 
 
+#### [stage.8.postevaluation/](stage.8.postevaluation)
+* Output of running [post_evaluation.py](post_evaluation.py) script on all **evaluation** stages
+
+
 In all the **stages** above when the process starts a [start](start) file should 
 be placed in the directory with pid of process and upon completion
 a [complete](complete) file should be placed.  
+
+
