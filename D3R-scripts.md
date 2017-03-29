@@ -12,4 +12,14 @@
 
 [proteinligprep.py](proteinligprep.py)
 
+[post_evaluation](post_evaluation.py)
+
+[getchallengedata](getchallengedata.py)
+
+[vinadocking](vinadocking.py)
+
+[chimera_proteinligprep](chimera_proteinligprep.py)
+
+[packdockingresults](packdockingresults.py)
+
 
