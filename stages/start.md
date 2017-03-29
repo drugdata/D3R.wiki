@@ -1,1 +1,1 @@
-**start** file is created by [celpprunner.py](celpprunner.py) when a stage/task is initially started.  This file will be of size 0, but in the future may contain debugging information.  
+**start** file is created by [celpprunner.py](celpprunner.py) when a stage/task is initially started.  In older versions of **D3R** this file had size 0, but now it contains the version of **D3R** that ran the stage/task.
