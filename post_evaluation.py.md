@@ -1,4 +1,6 @@
+**post_evaluation.py** is a commandline tool that examines all evaluation stages passed in via **-e** flag and generates summary reports that are written to **\<outdir\>**
 
+Output from calling **post_evaluation.py --help**
 ```Bash
 usage: post_evaluation.py [-h] [-e PATH] [-c PATH] [--stageprefix STAGEPREFIX]
                           [--evaluationsuffix EVALUATIONSUFFIX]
