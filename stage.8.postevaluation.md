@@ -2,15 +2,15 @@ In this stage [celpprunner.py](celpprunner.py) runs post_evaluation.py script on
 
 ```Bash
 stage.8.postevaluation/
-                   start
-                   complete
-                   summary.txt
-                   final.log
-                   Overall_RMSD_hiResApo.csv
-                   Overall_RMSD_hiResHolo.csv
-                   Overall_RMSD_hiTanimoto.csv
-                   Overall_RMSD_LMCSS.csv
-                   Overall_RMSD_SMCSS.csv
-                   post_evaluation.py.stderr
-                   post_evaluation.py.stdout
+                       start
+                       complete
+                       summary.txt
+                       final.log
+                       Overall_RMSD_hiResApo.csv
+                       Overall_RMSD_hiResHolo.csv
+                       Overall_RMSD_hiTanimoto.csv
+                       Overall_RMSD_LMCSS.csv
+                       Overall_RMSD_SMCSS.csv
+                       post_evaluation.py.stderr
+                       post_evaluation.py.stdout
 ```
