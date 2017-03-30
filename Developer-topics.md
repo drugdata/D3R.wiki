@@ -104,6 +104,15 @@ To run unit tests on multiple versions of python.  This requires **tox** be inst
 ```Bash
 make test-all
 ```
+To test just a single module (ie test_celpprunner.py just pass the module name minus .py with tests. )
+
+```Bash
+# to tests tests/test_celpprunner.py
+python setup.py test -s tests.test_celpprunner
+
+# or to run tests/celpp/test_task.py
+python setup.py test -s tests.celpp.test_task
+```
 
 # Coding conventions
 
