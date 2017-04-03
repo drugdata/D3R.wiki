@@ -47,6 +47,7 @@ Within the [tar][tar] file will be the following structure:
 
 ```
 readme.txt
+center.txt
 new_release_crystallization_pH.tsv
 new_release_structure_nonpolymer.tsv
 new_release_structure_sequence.tsv
