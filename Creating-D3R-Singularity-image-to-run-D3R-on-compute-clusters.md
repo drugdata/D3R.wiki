@@ -10,7 +10,7 @@ This page describes steps to follow to create a D3R [Singularity][singularity] i
 
 **NOTE:** At the time of this writing these instructions used version of D3R from **chrisdev** branch. Be sure to check this branch out when following the instructions below.
 
-# Requirements
+## Requirements
 
 
 * Linux distribution
@@ -18,7 +18,7 @@ This page describes steps to follow to create a D3R [Singularity][singularity] i
 * Must be able to [sudo][sudo] to **root** user
 * [Make][make]
 
-# Step 1 checking out code
+## Step 1 checking out code
 
 ```Bash
 git clone -b chrisdev https://github.com/drugdata/D3R.git
@@ -28,7 +28,7 @@ cd D3R/singularity
 **Note:** If you don't have [Git][git] you can always just go to https://github.com/drugdata/D3R and download a [zip][zip] file of the repository and uncompress the [zip][zip] file.
 
 
-# Step 2 build [Singularity][singularity] image
+## Step 2 build [Singularity][singularity] image
 
 **Note:** The command below assumes you ran **cd D3R/singularity** in **Step 1**
 
