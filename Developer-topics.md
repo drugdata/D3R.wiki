@@ -4,14 +4,13 @@ This page contains developer information about [CELPP](CELPP)
 
 [Cutting D3R Release aka Deploying D3R](Deploying-D3R)
 
-
 [CELPP Technical documentation](CELPP)
 
 [Current cronjobs on nif1](Current-cronjobs-on-nif1)
 
 [Commandline scripts in D3R](D3R-scripts)
 
-[Cutting D3R Release](Deploying-D3R)
+[Creating D3R Singularity image to run D3R on compute clusters](Creating-D3R-Singularity-image-to-run-D3R-on-compute-clusters)
 
 # Building D3R
 
