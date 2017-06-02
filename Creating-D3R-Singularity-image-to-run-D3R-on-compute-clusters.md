@@ -6,6 +6,8 @@
 [zip]: https://en.wikipedia.org/wiki/Zip_(file_format)
 [git]: https://git-scm.com/
 [centos]: https://www.centos.org/
+[pypi]: https://pypi.python.org/pypi
+[pip]: https://pypi.python.org/pypi/pip
 
 This page describes steps to follow to create a D3R [Singularity][singularity] image that allows one to run **CELPP** on any environment with [Singularity][singularity]. Please note you still need to have valid licenses for the commercial software tools used by **CELPP** ([Schrodinger][schrodinger] & [OpenEye][openeye]).
 
@@ -39,7 +41,7 @@ The command below builds the D3R [Singularity][singularity] image storing it in 
 make singularity
 ```
 
-**Tip:** The above command will download D3R from pypi using **pip**. To use an alternate version of **D3R** source code just build a d3r wheel file (ie d3r-1.9.0rc0-py2.py3-none-any.whl) and copy it **D3R/singularity** directory. The build system will see this file and use it instead. **WARNING** only put one **d3r...whl** file in directory otherwise code will randomly pick one.
+**Tip:** The above command will download D3R from [pypi][pypi] using [pip][pip]. To use an alternate version of **D3R** source code just build a d3r wheel file (ie d3r-1.9.0rc0-py2.py3-none-any.whl) and copy it **D3R/singularity** directory. The build system will see this file and use it instead. **WARNING** only put one **d3r...whl** file in directory otherwise code will randomly pick one.
 
 ## Step 3 Test run
 
