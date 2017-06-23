@@ -6,7 +6,7 @@ Runs [evaluate.py](evaluate.py) on external docked results.
  * Evaluation of docking
 
 * **<target id>/score/\*_complex.pdb**
- * * Docked complex pdb file
+  * * Docked complex pdb file
 
 
 **Partial example of output:**
