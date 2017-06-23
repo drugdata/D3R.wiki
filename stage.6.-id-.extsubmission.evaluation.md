@@ -5,7 +5,7 @@ Runs [evaluate.py](evaluate.py) on external docked results.
 * **RMSD.txt**
  * Evaluation of docking
 * **evaluate.exitcode**
- * Contains exit code returned from invocation of **evaluate.py** by **celpprunner.py**
+   * * Contains exit code returned from invocation of **evaluate.py** by **celpprunner.py**
 
 * **<target id>/score/\*_complex.pdb**
   * * Docked complex pdb file
