@@ -68,7 +68,8 @@ Runs [evaluate.py](evaluate.py) on external docked results.
 .
 |-- complete
 |-- evaluate.py.stderr
-|-- evaluate.py.stdout
+|-- evaluate.py.stdout'
+|-- evaluate.exitcode
 |-- final.log
 |-- RMSD.pickle
 |-- RMSD.txt
