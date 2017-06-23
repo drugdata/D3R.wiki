@@ -8,7 +8,7 @@ Runs [evaluate.py](evaluate.py) on external docked results.
    * Contains exit code returned from invocation of **evaluate.py** by **celpprunner.py**
 
 * **<target id>/score/\*_complex.pdb**
-  * * Docked complex pdb file
+  * Docked complex pdb file
 
 
 **Partial example of output:**
