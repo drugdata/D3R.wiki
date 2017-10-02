@@ -21,7 +21,27 @@ The above command will write out the database to the pickle file named **molecul
 In this mode the program takes the molecule database from genmoleculedb (which is passed in via --moleculedb flag) and validates all mol files found in the  tarfile specified by --usersubmission flag. Any issues found are output to standard out/error.
 
 ```Bash
-TODO
+molfilevalidator.py validate --usersubmission someusersubmission.tgz --moleculedb moleculedb.pickle  --skipligand FXR_33
+Molecule Errors
+------------
+
+In file: APO1-FXR_9-1.mol ligand: FXR_9
+	Unable to parse file: OEReadMolecule returned False when trying to read mol file
+
+In file: APO1-FXR_21-1.mol ligand: FXR_21 Number of heavy atoms and or molecular weight did not match 
+	Expected 226 for non hydrogen atomic weight, but got 215
+	Expected atom map { atomic #: # atoms,...} {8: 1, 9: 2, 7: 3, 6: 27, 17: 1}, but got {8: 1, 9: 2, 6: 28, 7: 3}
+
+In file: APO1-FXR_25-1.mol ligand: FXR_25 Number of heavy atoms and or molecular weight did not match 
+	Expected 239 for non hydrogen atomic weight, but got 228
+	Expected atom map { atomic #: # atoms,...} {8: 1, 9: 2, 7: 4, 6: 28, 17: 1}, but got {8: 1, 9: 2, 6: 29, 7: 4}
+
+In file: APO1-FXR_4-1.mol ligand: FXR_4 Number of heavy atoms and or molecular weight did not match 
+	Expected 202 for non hydrogen atomic weight, but got 180
+	Expected atom map { atomic #: # atoms,...} {8: 2, 17: 2, 6: 23, 7: 2}, but got {8: 2, 6: 25, 7: 2}
+
+In file: APO1-FXR_11-1.mol ligand: FXR_11
+	Unable to parse file: OEReadMolecule returned False when trying to read mol file
 ```
 
 
