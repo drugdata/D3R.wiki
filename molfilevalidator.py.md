@@ -16,6 +16,10 @@ molfilevalidator.py genmoleculedb --moldir ./foo --outputfile moleculedb.pickle
 ```
 The above command will write out the database to the pickle file named **moleculedb.pickle**
 
+```Bash
+TODO show example generating database from CSV file
+```
+
 ## Validation mode (validation)
 
 In this mode the program takes the molecule database from genmoleculedb (which is passed in via --moleculedb flag) and validates all mol files found in the  tarfile specified by --usersubmission flag. Any issues found are output to standard out/error.
