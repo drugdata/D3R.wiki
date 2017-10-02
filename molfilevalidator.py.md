@@ -1,11 +1,8 @@
 **molfilevalidator.py** performs mol file validation on files with .mol in gzipped tar files. 
 
-
-### molfilevalidator.py running modes
-
 **molfilevalidator.py** supports two modes of running (specified by first argument on command line)
 
-##### Molecule database generation mode (genmoleculedb)
+#### Molecule database generation mode (genmoleculedb)
 
 In this mode a database of molecules is generated from one of two sources. Either from a directory of .mol files (specified by --moldir) or from a CSV file containing Ligand IDS and Smile strings (specified by --molcsv).
 
