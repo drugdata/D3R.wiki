@@ -21,7 +21,8 @@ The above command will write out the database to the pickle file named **molecul
 In this mode the program takes the molecule database from genmoleculedb (which is passed in via --moleculedb flag) and validates all mol files found in the  tarfile specified by --usersubmission flag. Any issues found are output to standard out/error.
 
 ```Bash
-molfilevalidator.py validate --usersubmission someusersubmission.tgz \--moleculedb moleculedb.pickle  --skipligand FXR_33
+molfilevalidator.py validate --usersubmission someusersubmission.tgz \
+--moleculedb moleculedb.pickle  --skipligand FXR_33
 Molecule Errors
 ------------
 
