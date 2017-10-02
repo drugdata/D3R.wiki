@@ -1,5 +1,26 @@
-**molfilevalidator.py** performs mol file validation on files with .mol in gzipped tar files.
+**molfilevalidator.py** performs mol file validation on files with .mol in gzipped tar files. **molfilevalidator.py** can be run in two modes **Molecule database generation mode** (genmoleculedb) and **Validation mode** (validation). 
 
+#### Molecule database generation mode
+
+In this mode a database of molecules is generated from one of two sources. Either from a directory of .mol files (specified by --moldir) or from a CSV file containing Ligand IDS and Smile strings (specified by --molcsv).
+
+Example invocation using moldir on .mol files in **foo/** directory:
+
+```Bash
+ls foo/
+DVWB-FXR_10-1.mol  DVWB-FXR_11-1.mol
+
+export OE_LICENSE="/home/$USER/oe_license.txt"
+
+molfilevalidator.py genmoleculedb --moldir ./foo --outputfile moleculedb.pickle
+```
+The above command will write out the database to the pickle file named **moleculedb.pickle**
+
+
+
+
+
+Full documentation:
 ```Bash
 usage: molfilevalidator.py [-h] [--moldir MOLDIR] [--molcsv MOLCSV]
                            [--molcsvligandcol MOLCSVLIGANDCOL]
