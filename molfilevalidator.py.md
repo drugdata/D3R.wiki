@@ -1,6 +1,6 @@
 **molfilevalidator.py** performs mol file validation on files with .mol in gzipped tar files. 
 
-**molfilevalidator.py** supports two modes of running (specified by first argument on command line)
+## **molfilevalidator.py** supports two modes of running (specified by first argument on command line)
 
 #### Molecule database generation mode (genmoleculedb)
 
