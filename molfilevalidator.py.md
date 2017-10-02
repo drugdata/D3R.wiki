@@ -23,6 +23,10 @@ In this mode the program takes the molecule database from genmoleculedb (which i
 ```Bash
 molfilevalidator.py validate --usersubmission someusersubmission.tgz \
 --moleculedb moleculedb.pickle  --skipligand FXR_33
+```
+
+**Example of output:**
+```Bash
 Molecule Errors
 ------------
 
