@@ -3,27 +3,33 @@
 Documentation from calling **celpprunner.py -h**:
 
 ```Bash
-usage: celpprunner.py [-h] [--email EMAIL] [--createweekdir] [--customweekdir]
-                      --stage STAGE [--blastnfilter BLASTNFILTER]
+usage: celpprunner.py [-h] [--email EMAIL] [--summaryemail SUMMARYEMAIL]
+                      [--createweekdir] [--customweekdir] --stage STAGE
+                      [--blastnfilter BLASTNFILTER]
                       [--blastnfiltertimeout BLASTNFILTERTIMEOUT]
+                      [--evaluationtimeout EVALUATIONTIMEOUT]
+                      [--evaluationtimeoutkilldelay EVALUATIONTIMEOUTKILLDELAY]
                       [--postanalysis POSTANALYSIS]
                       [--proteinligprep PROTEINLIGPREP]
                       [--genchallenge GENCHALLENGE]
                       [--chimeraprep CHIMERAPREP] [--glide GLIDE]
-                      [--vina VINA] [--evaluation EVALUATION] [--pdbdb PDBDB]
+                      [--vina VINA] [--evaluation EVALUATION]
+                      [--postevaluation POSTEVALUATION] [--pdbdb PDBDB]
                       [--compinchi COMPINCHI] [--pdbfileurl PDBFILEURL]
                       [--makeblastdb MAKEBLASTDB] [--pdbsequrl PDBSEQURL]
-                      [--log {DEBUG,INFO,WARNING,ERROR,CRITICAL}]
-                      [--smtp SMTP] [--smtpport SMTPPORT] [--skipimportwait]
+                      [--rdkitpython RDKITPYTHON]
+                      [--log {DEBUG,INFO,ERROR,ERROR,CRITICAL}] [--smtp SMTP]
+                      [--smtpport SMTPPORT] [--skipimportwait]
                       [--importsleep IMPORTSLEEP] [--importretry IMPORTRETRY]
-                      [--ftpconfig FTPCONFIG] [--version]
+                      [--ftpconfig FTPCONFIG] [--replyto REPLYTOADDRESS]
+                      [--version]
                       celppdir
 
-              Version 1.5.0
+              Version 1.9.1
 
-              Runs the 9 stages (makedb, import, blast, challengedata,
-              proteinligprep, chimeraprep, extsubmission, glide, vina, &
-              evaluation) of CELPP processing pipeline
+              Runs the 11 stages (makedb, import, blast, challengedata,
+              proteinligprep, chimeraprep, extsubmission, glide, vina,
+              evaluation, & postevaluation) of CELPP processing pipeline
               (http://www.drugdesigndata.org)
 
               CELPP processing pipeline relies on a set of directories
@@ -97,6 +103,13 @@ usage: celpprunner.py [-h] [--email EMAIL] [--createweekdir] [--customweekdir]
               Breakdown of behavior of program is defined by
               value passed with --stage flag:
 
+              If --stage 'createchallenge'
+
+              This is NOT a stage, but has the same effect as
+              calling --stage makedb,import,blast,challengedata
+              The four stages that need to run to generate the challenge
+              data package.
+
               If --stage 'makedb'
 
               In this stage the file pdb_seqres.txt.gz is downloaded from
@@ -115,7 +128,7 @@ usage: celpprunner.py [-h] [--email EMAIL] [--createweekdir] [--customweekdir]
               download these files from):
 
               new_release_structure_nonpolymer.tsv
-              new_release_structure_sequence.tsv
+              new_release_structure_sequence_canonical.tsv
               new_release_crystallization_pH.tsv
 
               The Components ich file is (--compinchi flag sets base url to
@@ -222,6 +235,16 @@ usage: celpprunner.py [-h] [--email EMAIL] [--createweekdir] [--customweekdir]
               the script into stage.7.<algo>.evaluation. --pdbdb flag
               must also be set when calling this stage.
 
+              If --stage 'postevaluation'
+
+              Finds all stage.7.<algo>.evaluation directories and
+               runs script set via --postevaluation parameter storing a
+              summary of found docking evaluations into
+              stage.8.postevaluation into a file named summary.txt and a set
+              of files with name Overall_RMSD_<candidate_type>.csv.
+              In addition, results will be emailed to people in
+              --summaryemail and --email lists.
+
               
 
 positional arguments:
@@ -229,7 +252,12 @@ positional arguments:
 
 optional arguments:
   -h, --help            show this help message and exit
-  --email EMAIL         Comma delimited list of email addresses
+  --email EMAIL         Comma delimited list of email addresses to receive an
+                        email when each task startsand ends
+  --summaryemail SUMMARYEMAIL
+                        Comma delimited list of email addresses toreceive an
+                        email summarizing docking evaluations and when a task
+                        fails
   --createweekdir       Create new celpp week directory before running stages
   --customweekdir       Use directory set in celppdir instead of looking for
                         latest weekdir. NOTE: --createweekdir will create a
@@ -237,12 +265,18 @@ optional arguments:
   --stage STAGE         Comma delimited list of stages to run. Valid STAGES =
                         {makedb, import, blast, challengedata,chimeraprep,
                         proteinligprep, extsubmission, glide, vina,
-                        evaluation}
+                        evaluation, createchallenge, postevaluation,}
   --blastnfilter BLASTNFILTER
                         Path to BlastnFilter script (default blastnfilter.py)
   --blastnfiltertimeout BLASTNFILTERTIMEOUT
-                        DOES NOT WORK WILL BE IGNORED. Time in seconds script
-                        is allowed to run beforebeing killed (default 36000)
+                        Time in seconds script is allowed to run beforebeing
+                        killed (default 86400)
+  --evaluationtimeout EVALUATIONTIMEOUT
+                        Time in seconds script is allowed to run beforeSIGTERM
+                        is sent (default 43200)
+  --evaluationtimeoutkilldelay EVALUATIONTIMEOUTKILLDELAY
+                        Time in seconds script after SIGTERM is sentwhen
+                        SIGKILL is sent(default 120)
   --postanalysis POSTANALYSIS
                         Path to PostAnalysis script (default postanalysis.py)
   --proteinligprep PROTEINLIGPREP
@@ -259,6 +293,9 @@ optional arguments:
                         vinadocking.py)
   --evaluation EVALUATION
                         Path to evaluation script (default evaluate.py)
+  --postevaluation POSTEVALUATION
+                        Path to post evaluation script (default
+                        post_evaluation.py)
   --pdbdb PDBDB         Path to PDB database files (default /data/pdb)
   --compinchi COMPINCHI
                         URL to download Components-inchi.ich file fortask
@@ -266,7 +303,7 @@ optional arguments:
                         expo.rcsb.org/)
   --pdbfileurl PDBFILEURL
                         URL to download new_release_structure_nonpolymer.tsv,
-                        new_release_structure_sequence.tsv, and
+                        new_release_structure_sequence_canonical.tsv, and
                         new_release_crystallization_pH.tsv files for task
                         stage dataimport (default http://www.wwpdb.org/files)
   --makeblastdb MAKEBLASTDB
@@ -275,8 +312,11 @@ optional arguments:
   --pdbsequrl PDBSEQURL
                         ftp url to download rcsb sequences file (default ftp:/
                         /ftp.rcsb.org/pub/pdb/derived_data/pdb_seqres.txt.gz
-  --log {DEBUG,INFO,WARNING,ERROR,CRITICAL}
-                        Set the logging level (default WARNING)
+  --rdkitpython RDKITPYTHON
+                        Path to directory containing python with new rdkit
+                        installed
+  --log {DEBUG,INFO,ERROR,ERROR,CRITICAL}
+                        Set the logging level (default ERROR)
   --smtp SMTP           Sets smtpserver to use (default localhost)
   --smtpport SMTPPORT   Sets smtp server port (default 25)
   --skipimportwait      Normally the import stage will wait if any of the tsv
@@ -299,6 +339,9 @@ optional arguments:
                         fields (path, challengepath, submissionpath) SEE:
                         description of challengedata stage above for example
                         file
+  --replyto REPLYTOADDRESS
+                        Email address to set as reply-to for emails to
+                        external submitters
   --version             show program's version number and exit
 
 ```
