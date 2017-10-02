@@ -1,7 +1,7 @@
 **molfilevalidator.py** performs mol file validation on files with .mol in gzipped tar files. 
 
 
-#### molfilevalidator.py running modes
+### molfilevalidator.py running modes
 
 **molfilevalidator.py** supports two modes of running (specified by first argument on command line)
 
