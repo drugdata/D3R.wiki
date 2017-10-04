@@ -44,7 +44,7 @@ In file: blah-XXX_21-1.mol ligand: XXX_21 Number of heavy atoms and or molecular
 	Expected atom map { atomic #: # atoms,...} {8: 1, 9: 2, 7: 3, 6: 27, 17: 1}, but got {8: 1, 9: 2, 6: 28, 7: 3}
 ```
 
-
+**molfilevalidator.py** outputs errors into two categories **Ligand Errors** and **Molecule Errors**. **Ligand Errors** involve problems extracting the ligand name from the mol file or major parsing problems such as zero size mol file. **Molecule Errors** pertain to problems with the **mol** file such as a parsing error or a difference in counts or total atomic weight of non hydrogen molecules.
 
 
 
