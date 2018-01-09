@@ -135,6 +135,8 @@ If the above works perform the formal release by running:
 ```Bash
 make release
 ```
+**NOTE:** The above requires one to have accounts on [PyPI][pypi] server. [Click here for more information](Expected-configuration-for-.pypirc-file)
+
 
 Now test it by running this on a local machine:
 
