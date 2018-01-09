@@ -1,4 +1,8 @@
-To run **make testrelease** or **make release** to deploy D3R to Pypi you must have credentials set up. The easiest way to do this is to create a configuration file **~/.pypirc** and fill it with the following information replacing **\<XXX\>** values with correct information:
+[pypi]: https://pypi.python.org/pypi
+
+To run **make testrelease** or **make release** to deploy D3R to [PyPI][pypi] you must have credentials set up. 
+
+The easiest way to do this is to create a configuration file **~/.pypirc** and fill it with the following information replacing **\<XXX\>** values with correct information:
 
 ```Bash
 [distutils]
