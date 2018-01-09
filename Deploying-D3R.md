@@ -115,6 +115,8 @@ First deploy to [pypi test][testpypi] server by running this:
 make testrelease
 ```
 
+**NOTE:** The above requires one to have accounts on [Test PyPI][testpypi] server. [Click here for more information](Expected-configuration-for-.pypirc-file)
+
 Once the above is done verify deploy was successful by browsing to https://testpypi.python.org/pypi/d3r and verifying new release was deployed.
 
 Also test the package by installing it locally by running this:
