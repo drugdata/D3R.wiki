@@ -1,7 +1,7 @@
 
 
 ```Bash
-distutils]
+[distutils]
 index-servers=
     pypi
     testpypi
