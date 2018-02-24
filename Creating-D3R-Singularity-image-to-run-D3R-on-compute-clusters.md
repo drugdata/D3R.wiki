@@ -24,7 +24,7 @@ This page describes steps to follow to create a D3R [Singularity][singularity] i
 ## Step 1 Check out code
 
 ```Bash
-git clone -b chrisdev https://github.com/drugdata/D3R.git
+git clone https://github.com/drugdata/D3R.git
 cd D3R/singularity
 ```
 
@@ -52,6 +52,6 @@ build/d3r.img --version
 and you should see output like so (the version might be different)
 
 ```Bash
-celpprunner.py 1.9.0rc
+celpprunner.py 1.10.0
 ```
 
