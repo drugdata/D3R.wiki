@@ -16,7 +16,7 @@ This page describes steps to follow to create a D3R [Singularity][singularity] i
 ## Requirements
 
 * Linux distribution ([Centos 7][centos] is what we tested on)
-* [Singularity 2.2.1][singularity]
+* [Singularity 2.2.1+][singularity]
 * Must be able to [sudo][sudo] to **root** user
 * [Make][make]
 * 6-10 gigabytes of free disk space (The image file created will be 4 gigabytes)
