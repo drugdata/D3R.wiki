@@ -8,4 +8,5 @@ stage.2.dataimport/
                    Components-inchi.ich
                    new_release_structure_sequence.tsv
                    new_release_crystallization_pH.tsv
+                   participant_list.csv
 ```
