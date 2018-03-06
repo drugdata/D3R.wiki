@@ -1,6 +1,8 @@
 [virtualbox]: https://www.virtualbox.org/wiki/Downloads
 [vagrant]: https://www.vagrantup.com/
 
+# WARNING THIS IS NOT WORKING YET, JUST A PROPOSED APPROACH
+
 This is a proposed structure for generating CELPPADE Singularity containers that can be built to run on SDSC Comet, SDSC Tscc, or Tacc Stampede.
 
 ### Requirements
