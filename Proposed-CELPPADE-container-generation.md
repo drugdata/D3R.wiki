@@ -32,13 +32,7 @@ vagrant up
 vagrant ssh
 ```
 
-#### 3) Create Singularity image
-
-```Bash
-make singularity
-```
-
-#### 4) Edit definition file to install own software
+#### 3) Edit definition file to install own software
 
 User edits a file like this one:
 ```Bash
@@ -69,17 +63,17 @@ Include: yum
     yum -y install puppet-agent
     mkdir -p /oasis /projects /data /state/partition1 /scratch /scratch1 /scratch2 /ccdbprod
     
-    echo "Cloning puppet-d3r"
-    git clone -b chrisdev https://github.com/drugdata/puppet-d3r.git d3r
-    echo -e "\n# Run the d3r open class\nclass { 'd3r::open': }\n" >> /d3r/manifests/open.pp
+    pip install d3r
 
-    echo "Running puppet apply"
-    /opt/puppetlabs/bin/puppet apply /d3r/manifests/open.pp
-    rm /Miniconda2-latest-Linux-x86_64.sh 
-    rm /pymol-v1.8.4.0.tar.bz2
 %test
     /singularity --version
 
+```
+
+#### 4) Create Singularity image
+
+```Bash
+make singularity
 ```
 
 #### 5) Test image
