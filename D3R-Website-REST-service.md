@@ -9,7 +9,7 @@
           }
   'portal_name': 'd3r',
   'source': '<SERVER THAT GENERATED RESULTS>',
-  'submission_folder': '<SUBMISSION FOLDER'>,
+  'submission_folder': '<SUBMISSION FOLDER WITH stage.# prefix AND .extsubmission SUFFIX REMOVED'>,
   'week': '<CELPP WEEK>',
   'year': '<YEAR>'
 }
