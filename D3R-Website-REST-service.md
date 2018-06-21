@@ -7,7 +7,7 @@
             '<TARGET>': { '<ALIGNMENT TYPE>': <NUMERIC VALUE IN ANGSTROMS>},
             '<TARGET>': { '<ALIGNMENT TYPE>': <NUMERIC VALUE IN ANGSTROMS>},
           }
-  'portal_name': '<USERNAME>',
+  'portal_name': 'd3r',
   'source': '<SERVER THAT GENERATED RESULTS>',
   'submission_folder': '<SUBMISSION FOLDER'>,
   'week': '<CELPP WEEK>',
@@ -36,7 +36,7 @@
                         u'hiResHolo_dis': 2.902804312465094,
                         u'hiTanimoto': 7.58641089382886,
                         u'hiTanimoto_dis': 7.73814417271632},
-  u'portal_name': u'bobsmith',
+  u'portal_name': u'd3r',
   u'source': u'production',
   u'submission_folder': u'blahblah',
   u'week': 27,
