@@ -14,6 +14,8 @@
 
 This page describes steps to follow to create a D3R [Singularity][singularity] image that allows one to run **CELPP** on any environment with [Singularity][singularity]. Please note you still need to have valid licenses for the commercial software tools used by **CELPP** ([Schrodinger][schrodinger] & [OpenEye][openeye]).
 
+To make the image creation as painless as possible a [Vagrant][vagrant] virtual machine is used that has all base software including [Singularity][singularity] that is needed to build the image.
+
 ## Requirements
 
 * Linux or Mac os
