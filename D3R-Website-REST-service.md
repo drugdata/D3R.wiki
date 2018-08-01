@@ -40,6 +40,7 @@ This page describes the format of the REST service that CELPP needs to call to p
                         u'hiTanimoto': 7.58641089382886,
                         u'hiTanimoto_dis': 7.73814417271632},
   u'portal_name': u'd3r',
+  u'version': '1.10.0',
   u'source': u'production',
   u'submission_folder': u'blahblah',
   u'week': 27,
