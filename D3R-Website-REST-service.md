@@ -10,6 +10,7 @@ This page describes the format of the REST service that CELPP needs to call to p
             '<TARGET>': { '<ALIGNMENT TYPE>': <NUMERIC VALUE IN ANGSTROMS>},
           }
   'portal_name': 'd3r',
+  'version': '<VERSION OF CELPP/D3R that generated these results ie 1.10.0>',
   'source': '<SERVER THAT GENERATED RESULTS>',
   'submission_folder': '<SUBMISSION FOLDER WITH stage.# prefix AND .extsubmission SUFFIX REMOVED'>,
   'week': '<CELPP WEEK>',
