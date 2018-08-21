@@ -26,6 +26,10 @@ Highest resolution unbound **Candidate** protein.
 
   Highest resolution ligand-bound **Candidate** protein.
 
+### hiTanimoto
+
+  TODO ADD DEFINITION
+
 ### LMCSS
 
   The **Candidate** protein that contains the ligand with the largest maximum common substructure ([MCSS][mcss]) to the **Target** ligand.
@@ -57,3 +61,7 @@ The protein which has primary sequence released, but not the [3D coordinates][3d
 ### Target ligand
 
 The ligand linked with the **Target** protein which has [Inchi][inchi] format released.
+
+### Target selection Criteria
+
+A set of criteria used to select **Targets** The ones used by CELPP are _LMCSS, SMCSS, hiResApo, hiResHolo, hiTanimoto_
