@@ -62,6 +62,6 @@ The protein which has primary sequence released, but not the [3D coordinates][3d
 
 The ligand linked with the **Target** protein which has [Inchi][inchi] format released.
 
-### Target selection criteria (TSC this name is not set in stone yet and could change)
+### Target Selection Criteria (TSC this name is not set in stone yet and could change)
 
 A set of criteria used to select **Targets** The ones used by CELPP are **_LMCSS, SMCSS, hiResApo, hiResHolo, hiTanimoto_**
