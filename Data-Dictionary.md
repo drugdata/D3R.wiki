@@ -64,4 +64,4 @@ The ligand linked with the **Target** protein which has [Inchi][inchi] format re
 
 ### Target selection Criteria
 
-A set of criteria used to select **Targets** The ones used by CELPP are _LMCSS, SMCSS, hiResApo, hiResHolo, hiTanimoto_
+A set of criteria used to select **Targets** The ones used by CELPP are **_LMCSS, SMCSS, hiResApo, hiResHolo, hiTanimoto_**
