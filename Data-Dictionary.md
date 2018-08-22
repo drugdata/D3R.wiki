@@ -28,7 +28,7 @@ Highest resolution unbound **Candidate** protein.
 
 ### hiTanimoto
 
-  TODO ADD DEFINITION
+  The Candidate protein that contains the ligand with highest fingerprint Tanimoto similarity to the Target ligand.
 
 ### LMCSS
 
