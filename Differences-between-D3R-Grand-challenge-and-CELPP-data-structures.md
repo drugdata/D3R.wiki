@@ -2,7 +2,7 @@ This page attempts to roughly document how the data structures between D3R Grand
 
 Below the target (ligand with no known structure) **5lqj** is to be docked into **4p7k**
 
-### Above in CELPP:
+### In CELPP:
 
 ```Bash
 <target id>/
@@ -16,7 +16,7 @@ Below the target (ligand with no known structure) **5lqj** is to be docked into 
      LMCSS-5lqj_2eb2_docked.mol
 ```
 
-### Above in D3R Grand Challenge:
+### In D3R Grand Challenge:
 
 ```Bash
 <ProteinID>-<LigandID>-<PoseRank>.pdb
