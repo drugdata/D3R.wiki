@@ -6,8 +6,8 @@ Below the target (ligand with no known structure) **5lqj** is to be docked into 
 
 ```Bash
 <target id>/
-        <Protein Label>-<target id>_<candidate id>_docked.pdb
-        <Protein Label>-<target id>_<candidate id>_docked.mol
+        <Candidate Selection Criteria>-<target id>_<candidate id>_docked.pdb
+        <Candidate Selection Criteria>-<target id>_<candidate id>_docked.mol
 ```
 
 ```Bash
