@@ -30,7 +30,7 @@ Below the target (ligand with no known structure) **5lqj** is to be docked into 
 
 ### How they compare
 
-* **\<LigandID\>** in D3R Grand Challenge maps to **\<target id\>**
+* **\<LigandID\>** in D3R Grand Challenge maps to **\<target id\>** in CELPP.
 * There is no **\<ProteinId\>** in CELPP. Instead CELPP uses the **\<Candidate Selection Criteria\>** which corresponds to a pdb file provided in the [Challenge data file structure](Challenge-data-file-structure) to denote the candidate protein to dock into
 * There is no [Candidate id](Data-dictionary#candidate-ligand) in D3R Grand Challenge
 * There is no **\<PoseRank\>** in CELPP
