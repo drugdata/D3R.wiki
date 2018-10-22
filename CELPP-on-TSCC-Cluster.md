@@ -347,8 +347,12 @@ Make `$HOME/bin/evaluation.qsub executable` by running:
 chmod a+x $HOME/bin/evaluation.qsub
 ```
 
-
 ### Step 11 Add Evaluation generation job to [cron][cron]
 
+Add this to [cron][cron] which will run **evaluation.qsub** script we created in previous step at 1am on Wednesday morning.
+
+```Bash
+0 1 * * 3 /opt/torque/bin/qsub $HOME/bin/evaluation.qsub
+```
 
 
