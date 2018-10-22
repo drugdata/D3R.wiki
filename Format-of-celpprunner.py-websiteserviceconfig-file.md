@@ -1,6 +1,6 @@
 [rest]: https://en.wikipedia.org/wiki/Representational_state_transfer
 
-The `--websiteserviceconfig` parameter of [celpprunner.py](celpprunner.py) expects a file with the following format:
+The `--websiteserviceconfig` parameter (added in 1.11.0) of [celpprunner.py](celpprunner.py) expects a file with the following format:
 
 ```Bash
 [websiteservice]
