@@ -1,6 +1,6 @@
 [ftp]: https://en.wikipedia.org/wiki/File_Transfer_Protocol
 
-The `--ftpconfig` parameter of `celpprunner.py` expects a file with the following format:
+The `--ftpconfig` parameter of [celpprunner.py](celpprunner.py) expects a file with the following format:
 
 ```Bash
 host <HOSTNAME>
