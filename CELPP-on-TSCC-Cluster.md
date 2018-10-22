@@ -1,3 +1,100 @@
 [tscc]: http://www.sdsc.edu/support/user_guides/tscc-quick-start.html
+[singularity]: https://www.sylabs.io/singularity/
+[pdb]: https://www.rcsb.org/
 
 This page provides steps and tasks to run CELPP on [Triton Shared Computing Cluster (TSCC)][tscc] cluster
+
+### Step 1 Creation Singularity D3R Image
+
+The easiest way to get CELPP running on [TSCC][tscc] cluster is to create a [Singularity][singularity] image. Instructions for this can be found [here](Creating-D3R-Singularity-image-to-run-D3R-on-compute-clusters)
+
+### Step 2 Create a celpp directory on Oasis filesystem
+
+Create the following directories on [TSCC][tscc] Oasis filesystem:
+
+```Bash
+/oasis/tscc/scratch/$USER
+/oasis/tscc/scratch/$USER/data
+/oasis/tscc/scratch/$USER/pdb
+/oasis/tscc/scratch/$USER/archive
+```
+These directories will store the copy of the [pdb][pdb] as well as the outputs of the runs of CELPP.
+
+### Step 3 Create pdb download script
+
+Write the following code to a file named ~/bin/pdb-data-updater.sh on [TSCC][tscc] cluster:
+
+```Bash
+#!/bin/bash
+CONTACTS="<PUT YOUR EMAIL ADDRESS HERE>"
+
+if [ $# -ne 2 ] ; then
+  echo "$0 <tmpdir> <base download directory>"
+  exit 1
+fi
+
+base_dir=$1
+pdb_dir_name="pdb.`date +%s`"
+pdb_dir_name_tar="${pdb_dir_name}.tar"
+pdb_dir="$base_dir/${pdb_dir_name}"
+
+dest_dir="$2/pdb"
+
+#
+# TODO: If $dest_dir/latest_pdb exists and points to a
+#       pdb entry, need to copy that tar file to
+#       $base_dir, uncompress it and move its contents
+#       into $pdb_dir folder so that the rsynce will
+#       run faster
+#
+
+rsync -rlpt -v -z --delete --port=33444 \
+rsync.rcsb.org::ftp_data/structures/divided/pdb/ $pdb_dir
+if [ $? != 0 ]; then
+        echo -e "RSYNC failed rsync.rcsb.org::ftp_data/structures/divided/pdb/\n\nSincerely,\n$0"
+        exit 1
+fi
+
+echo "Tarring $pdb_dir"
+cd $base_dir
+tar -c $pdb_dir_name > $pdb_dir_name_tar
+
+if [ $? != 0 ] ; then
+   echo "Error running tar -c $pdb_dir_name > $pdb_dir_name_tar"
+   exit 2
+fi
+
+echo "Copying $pdb_dir_name_tar to $dest_dir"
+cp $pdb_dir_name_tar $dest_dir/.
+
+if [ $? != 0 ] ; then
+  echo "Error running cp $pdb_dir_name_tar $dest_dir/."
+  exit 3
+fi
+
+
+echo "Updating latest_pdb symbolic link"
+rm $dest_dir/latest_pdb
+
+if [ -e "$dest_dir/latest_pdb" ] ; then
+  if [ $? != 0 ] ; then
+    echo "Error running rm $dest_dir/latest_pdb"
+    exit 4
+  fi
+fi
+
+ln -s $dest_dir/$pdb_dir_name_tar $dest_dir/latest_pdb
+
+if [ $? != 0 ] ; then
+  echo "Error running ln -s $dest_dir/$pdb_dir_name_tar $dest_dir/latest_pdb"
+  exit 5
+fi
+
+exit 0
+```
+
+Make the above script executable by running:
+
+```Bash
+chmod a+x ~/bin/pdb-data-updater.sh
+```
