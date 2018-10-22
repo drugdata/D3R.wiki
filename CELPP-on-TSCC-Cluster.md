@@ -3,6 +3,7 @@
 [pdb]: https://www.rcsb.org/
 [tar]: https://www.gnu.org/software/tar/
 [rsync]: https://en.wikipedia.org/wiki/Rsync
+[openeye]: https://www.eyesopen.com/
 
 This page provides steps and tasks to run CELPP on [Triton Shared Computing Cluster (TSCC)][tscc] cluster
 
