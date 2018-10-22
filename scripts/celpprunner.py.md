@@ -18,14 +18,16 @@ usage: celpprunner.py [-h] [--email EMAIL] [--summaryemail SUMMARYEMAIL]
                       [--compinchi COMPINCHI] [--pdbfileurl PDBFILEURL]
                       [--makeblastdb MAKEBLASTDB] [--pdbsequrl PDBSEQURL]
                       [--rdkitpython RDKITPYTHON]
-                      [--log {DEBUG,INFO,ERROR,ERROR,CRITICAL}] [--smtp SMTP]
-                      [--smtpport SMTPPORT] [--skipimportwait]
+                      [--log {DEBUG,INFO,ERROR,ERROR,CRITICAL}]
+                      [--smtpconfig SMTPCONFIG] [--skipimportwait]
                       [--importsleep IMPORTSLEEP] [--importretry IMPORTRETRY]
-                      [--ftpconfig FTPCONFIG] [--replyto REPLYTOADDRESS]
+                      [--extsleep EXTSLEEP] [--extretry EXTRETRY]
+                      [--ftpconfig FTPCONFIG]
+                      [--websiteserviceconfig WEBSITESERVICECONFIG]
                       [--version]
                       celppdir
 
-              Version 1.9.1
+              Version 1.11.0
 
               Runs the 11 stages (makedb, import, blast, challengedata,
               proteinligprep, chimeraprep, extsubmission, glide, vina,
@@ -62,8 +64,9 @@ usage: celpprunner.py [-h] [--email EMAIL] [--summaryemail SUMMARYEMAIL]
               If previous steps have failed or current stage already
               exists in an error or uncomplete state then program will
               report the error via email using addresses set in --email
-              flag. Errors will also be reported via stderr/stdout.
-              The program will also exit with nonzero exit code.
+              and in --summaryemail flag. Errors will also be reported
+              via stderr/stdout. The program will also exit with nonzero
+              exit code.
 
               This program utilizes simple token files to denote stage
               completion.  If within the stage directory there is a:
@@ -76,7 +79,20 @@ usage: celpprunner.py [-h] [--email EMAIL] [--summaryemail SUMMARYEMAIL]
               'start' file - then stage is running.
 
               Notification of stage start and end will be sent to
-              addresses set via --email flag.
+              addresses set via --email flag and only errors will
+              be sent to addresses in --summaryemail.
+
+              Emails are sent via smtp which can be configured via
+              --smtpconfig parameter which takes a configuration
+              file in the following format:
+
+              [smtp]
+              host = smtp.foo.com
+              port = 1234
+              user = bob
+              password = somepass
+              from_address = no-reply@foo.com
+              replyto_address = reply@foo.com
 
               Unless --customweekdir is set, this program will
               examine the 'celppdir' (last argument passed on
@@ -233,7 +249,28 @@ usage: celpprunner.py [-h] [--email EMAIL] [--summaryemail SUMMARYEMAIL]
               files in them which do not end in name 'webdata' and runs
               script set via --evaluation parameter storing the result of
               the script into stage.7.<algo>.evaluation. --pdbdb flag
-              must also be set when calling this stage.
+              must also be set when calling this stage. If
+               --websiteserviceconfig is set to a config file then the
+               results of the evaluation will be persisted to the website
+               REST service defined in the config file that should
+               have this format:
+
+              Example --websiteserviceconfig config file:
+
+              [websiteservice]
+
+              url =  https://blah.com/api/1/d3r/celpp
+              apikey = asdlkjas
+              basicauth_user = joe
+              basicauth_password = secret123
+              source = dev
+              portal_name = d3r
+              timeout = 5
+
+              NOTE: basicauth_user and basicauth_password are optional and
+                    only needed if HTTP Basic Authentication is required.
+                    Also if timeout is omitted the default
+                    is 0.001 seconds
 
               If --stage 'postevaluation'
 
@@ -243,7 +280,10 @@ usage: celpprunner.py [-h] [--email EMAIL] [--summaryemail SUMMARYEMAIL]
               stage.8.postevaluation into a file named summary.txt and a set
               of files with name Overall_RMSD_<candidate_type>.csv.
               In addition, results will be emailed to people in
-              --summaryemail and --email lists.
+              --summaryemail and --email lists. If --websiteserviceconfig
+              is set to a config file then completion of evaluation will be
+              posted to the website REST service defined in the config file
+               described in see 'evaluation' section above.
 
               
 
@@ -253,7 +293,7 @@ positional arguments:
 optional arguments:
   -h, --help            show this help message and exit
   --email EMAIL         Comma delimited list of email addresses to receive an
-                        email when each task startsand ends
+                        email when each task starts and ends
   --summaryemail SUMMARYEMAIL
                         Comma delimited list of email addresses toreceive an
                         email summarizing docking evaluations and when a task
@@ -317,8 +357,11 @@ optional arguments:
                         installed
   --log {DEBUG,INFO,ERROR,ERROR,CRITICAL}
                         Set the logging level (default ERROR)
-  --smtp SMTP           Sets smtpserver to use (default localhost)
-  --smtpport SMTPPORT   Sets smtp server port (default 25)
+  --smtpconfig SMTPCONFIG
+                        File containing configuration to connect to smtp
+                        server. If set any emails sent will use this
+                        configuration. Also if set this valueignores values
+                        set in --smtp and --smtpport
   --skipimportwait      Normally the import stage will wait if any of the tsv
                         files have not been updated since thestart of the
                         current celpp week. Setting this flag bypasses this
@@ -331,6 +374,11 @@ optional arguments:
                         Number of times import stage should check if tsv files
                         have been updated (default 60, or 10 hours with
                         default --importsleep set to 600 seconds)
+  --extsleep EXTSLEEP   Number of seconds to wait before trying to get list of
+                        external submissions from remote server (default 600)
+  --extretry EXTRETRY   Number of times extsubmission should try to get list
+                        of external submissions from remote server (default
+                        10)
   --ftpconfig FTPCONFIG
                         File containing configuration to connect to ftp
                         server. If set, data from stages run during this
@@ -339,9 +387,9 @@ optional arguments:
                         fields (path, challengepath, submissionpath) SEE:
                         description of challengedata stage above for example
                         file
-  --replyto REPLYTOADDRESS
-                        Email address to set as reply-to for emails to
-                        external submitters
+  --websiteserviceconfig WEBSITESERVICECONFIG
+                        File containing configuration to connect to website
+                        REST services. If set evaluation results in evaluation
+                        stage will be persisted to REST service
   --version             show program's version number and exit
-
 ```
