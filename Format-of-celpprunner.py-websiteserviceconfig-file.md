@@ -29,7 +29,7 @@ timeout = <TIMEOUT>
 
 * **\<HTTP BASIC AUTH PASSWORD - OPTIONAL\>**
 
-      Optional parameter that lets caller set password for [HTTP Basic Auth][auth].
+   Optional parameter that lets caller set password for [HTTP Basic Auth][auth].
 
 * **\<ENVIRONMENT\>**
 
