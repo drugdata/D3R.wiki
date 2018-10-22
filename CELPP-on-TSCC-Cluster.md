@@ -105,6 +105,8 @@ chmod a+x ~/bin/pdb-data-updater.sh
 
 ### Step 4 Create [pdb][pdb] job script to run on [TSCC][tscc]
 
+Write the following to `~/bin/pdb-data-updater.qsub` replacing values within **\<\>** such as **\<ACCOUNT\>** etc.
+
 ```Bash
 #!/bin/bash
 
