@@ -357,4 +357,46 @@ Add this to [cron][cron] which will run **evaluation.qsub** script we created in
 0 1 * * 3 /opt/torque/bin/qsub $HOME/bin/evaluation.qsub
 ```
 
+### Step 12 Create external submission download script
+
+Write the following to `$HOME/extsubdownload_datamover.sh`:
+
+```Bash
+#!/bin/bash -l
+
+module load python/1
+module load singularity
+
+export SCHRODINGER=/opt/schrodinger
+export SCHROD_LICENSE_FILE=<ADD SCHRODINGER LICENSE SERVER>
+
+
+celppdir="/oasis/tscc/scratch/$USER/celpp/data"
+cd $celppdir
+
+
+singularity run --bind /oasis --bind /proc --bind /state $HOME/d3r.img --stage extsubmission  --log DEBUG --email <UCSD EMAIL ADDRESS> --ftpconfig $HOME/box.config --smtpconfig $HOME/smtp.config $celppdir
+ecode=$?
+
+echo "Done time is `date` and exit code is: $ecode"
+
+exit $ecode
+```
+
+Make the above script executable by running the following command:
+
+```Bash
+chmod a+x $HOME/bin/extsubdownload_datamover.sh
+```
+
+### Step 13 Add external submission download script to datamover [cron][cron]
+
+Log into the [TSCC][tscc] data mover server. This can be done by logging into a login node then running `ssh tscc-dm1` from that machine. Add the following to [cron][cron] which will run the external submission download at 3:10pm every Tuesday:
+
+```Bash
+10 15 * * 2 $HOME/bin/extsubdownload_datamover.sh >> $HOME/bin/extsubdownload_datamover.sh.log 2>&1
+```
+
+**NOTE:** If this is production change the time to 3:00 by changing the **10** above to **0**
+
 
