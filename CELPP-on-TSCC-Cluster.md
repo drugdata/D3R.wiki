@@ -20,13 +20,12 @@ chmod a+x $HOME/bin/d3r.img
 
 ### Step 2 Create a celpp directory on Oasis filesystem
 
-Create the following directories on [TSCC][tscc] Oasis filesystem:
+Create directories on [TSCC][tscc] Oasis filesystem by running these commands:
 
 ```Bash
-/oasis/tscc/scratch/$USER
-/oasis/tscc/scratch/$USER/data
-/oasis/tscc/scratch/$USER/pdb
-/oasis/tscc/scratch/$USER/archive
+mkdir -p /oasis/tscc/scratch/$USER/data
+mkdir -p /oasis/tscc/scratch/$USER/pdb
+mkdir -p /oasis/tscc/scratch/$USER/archive
 ```
 These directories will store the copy of the [pdb][pdb] as well as the outputs of the runs of CELPP.
 
