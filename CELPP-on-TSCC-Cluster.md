@@ -125,7 +125,15 @@ Write the following to `~/bin/pdb-data-updater.qsub` replacing values within **\
 /usr/bin/time -v $HOME/bin/pdb-data-updater.sh /state/partition1/$USER/$PBS_JOBID /oasis/tscc/scratch/$USER/celpp
 ```
 
+Make the above script executable by running:
+
+```Bash
+chmod a+x ~/bin/pdb-data-updater.qsub
+```
+
 ### Step 5 Add [pdb][pdb] job script to cron
+
+This will run the pdb download at 8pm every Tuesday.
 
 ```Bash
 0 20 * * 2 /opt/torque/bin/qsub /home/$USER/bin/pdb-data-updater.qsub
