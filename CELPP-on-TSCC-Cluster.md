@@ -26,7 +26,7 @@ These directories will store the copy of the [pdb][pdb] as well as the outputs o
 
 The following script downloads the [pdb][pdb] using [rsync][rsync] and [tars][tar] up the data into a single file for each week since the oasis filesystem has problems with lots of little files. 
 
-Write the following code to a file named ~/bin/pdb-data-updater.sh on [TSCC][tscc] cluster:
+Write the following code to a file named `~/bin/pdb-data-updater.sh` on [TSCC][tscc] cluster replacing **\<\>** with valid values like in case of **\<PUT YOUR EMAIL ADDRESS HERE\>**:
 
 ```Bash
 #!/bin/bash
