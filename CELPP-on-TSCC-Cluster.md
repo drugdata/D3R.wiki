@@ -12,10 +12,10 @@ This page provides steps and tasks to run CELPP on [Triton Shared Computing Clus
 
 The easiest way to get CELPP running on [TSCC][tscc] cluster is to create a [Singularity][singularity] image. Instructions for this can be found [here](Creating-D3R-Singularity-image-to-run-D3R-on-compute-clusters)
 
-One above is done, upload this image file to [TSCC][tscc] cluster and put in `~/bin` directory. Then run the following (assuming the image file is named **d3r.img**):
+One above is done, upload this image file to [TSCC][tscc] cluster and put in `$HOME/bin` directory. Then run the following (assuming the image file is named **d3r.img**):
 
 ```Bash
-chmod a+x ~/bin/d3r.img
+chmod a+x $HOME/bin/d3r.img
 ``` 
 
 ### Step 2 Create a celpp directory on Oasis filesystem
@@ -34,7 +34,7 @@ These directories will store the copy of the [pdb][pdb] as well as the outputs o
 
 The following script downloads the [pdb][pdb] using [rsync][rsync] and [tars][tar] up the data into a single file for each week since the oasis filesystem has problems with lots of little files. 
 
-Write the following code to a file named `~/bin/pdb-data-updater.sh` on [TSCC][tscc] cluster replacing **\<\>** with valid values like in case of **\<PUT YOUR EMAIL ADDRESS HERE\>**:
+Write the following code to a file named `$HOME/bin/pdb-data-updater.sh` on [TSCC][tscc] cluster replacing **\<\>** with valid values like in case of **\<PUT YOUR EMAIL ADDRESS HERE\>**:
 
 ```Bash
 #!/bin/bash
@@ -108,12 +108,12 @@ exit 0
 Make the above script executable by running:
 
 ```Bash
-chmod a+x ~/bin/pdb-data-updater.sh
+chmod a+x $HOME/bin/pdb-data-updater.sh
 ```
 
 ### Step 4 Create [pdb][pdb] job script to run on [TSCC][tscc]
 
-Write the following to `~/bin/pdb-data-updater.qsub` replacing values within **\<\>** such as **\<ACCOUNT\>** etc.
+Write the following to `$HOME/bin/pdb-data-updater.qsub` replacing values within **\<\>** such as **\<ACCOUNT\>** etc.
 
 ```Bash
 #!/bin/bash
@@ -136,7 +136,7 @@ Write the following to `~/bin/pdb-data-updater.qsub` replacing values within **\
 Make the above script executable by running:
 
 ```Bash
-chmod a+x ~/bin/pdb-data-updater.qsub
+chmod a+x $HOME/bin/pdb-data-updater.qsub
 ```
 
 ### Step 5 Add [pdb][pdb] job script to [cron][cron]
@@ -156,7 +156,7 @@ Name this file `oe_license.txt` and run the following command to restrict visibi
 ```Bash
 chmod go-rwx $HOME/oe_license.txt
 ```
-Also set the environment variable **OE_LICENSE** to `$HOME/oe_license.txt`. This can be done automatically by adding this to `~/.bash_profile` file:
+Also set the environment variable **OE_LICENSE** to `$HOME/oe_license.txt`. This can be done automatically by adding this to `$HOME/.bash_profile` file:
 
 ```Bash
 export OE_LICENSE=$HOME/oe_license.txt
@@ -180,7 +180,7 @@ chmod go-rwx $HOME/box.config $HOME/rest.config $HOME/smtp.config
 
 ### Step 8 Create Challenge generation job script
 
-Add the following to `~/bin/genchallenge.qsub` file replacing any **\<\>** text with valid values:
+Add the following to `$HOME/bin/genchallenge.qsub` file replacing any **\<\>** text with valid values:
 
 ```Bash
 #!/bin/bash
@@ -246,10 +246,10 @@ echo "Done time is `date` and exit code is: $ecode"
 exit $ecode
 ```
 
-Make `~/bin/genchallenge.qsub executable` by running:
+Make `$HOME/bin/genchallenge.qsub executable` by running:
 
 ```Bash
-chmod a+x ~/bin/genchallenge.qsub
+chmod a+x $HOME/bin/genchallenge.qsub
 ```
 
 ### Step 9 Add Challenge generation job to [cron][cron]
@@ -261,6 +261,93 @@ Add this to [cron][cron] which will run **genchallenge.qsub** script we created 
 ```
 
 ### Step 10 Create Evaluation job script
+
+Add the following to `$HOME/bin/evaluation.qsub` file replacing any **\<\>** text with valid values:
+
+```Bash
+#!/bin/bash
+
+#PBS -q home
+#PBS -N evaluation
+#PBS -l nodes=1:ppn=8
+#PBS -l walltime=96:00:00
+#PBS -j oe
+#PBS -o /oasis/tscc/scratch/<USER>/celpp/joblogs/evaluation.$PBS_JOBID.out
+#PBS -w /oasis/tscc/scratch/<USER>/celpp/testy
+#PBS -V
+#PBS -M <UCSD EMAIL ADDRESS>
+#PBS -m abe
+#PBS -A <ACCOUNT>
+
+module load python/1
+module load singularity
+
+export SCHRODINGER=/opt/schrodinger
+export SCHROD_LICENSE_FILE=<ADD SCHRODINGER LICENSE SERVER>
+
+echo "Current time is `date` ... evaluation job"
+
+c_epoch=`date +%s`
+link_age=`stat -c %Z /oasis/tscc/scratch/$USER/celpp/pdb/latest_pdb`
+age_of_symlink=`echo "$c_epoch - $link_age" | bc -l`
+
+while [ $age_of_symlink -gt 259200 ] ; do
+  echo "Sleeping 600 seconds"
+  sleep 600
+
+  c_epoch=`date +%s`
+  link_age=`stat -c %Z /oasis/tscc/scratch/$USER/celpp/pdb/latest_pdb`
+  age_of_symlink=`echo "$c_epoch - $link_age" | bc -l`
+done
+
+
+echo "Copying pdb from /oasis/tscc/scratch/$USER/celpp/pdb/latest_pdb to $TMPDIR"
+cd $TMPDIR
+
+pdb_dir=""
+for Y in `seq 1 10` ; do
+  /usr/bin/time -p tar -xf /oasis/tscc/scratch/$USER/celpp/pdb/latest_pdb 
+  ecode=$?
+  if [ $ecode == 0 ] ; then
+    pdb_dir=`find $TMPDIR -maxdepth 1 -name "pdb*" -type d`
+    break
+  fi
+  echo "`date` : Untar of pdb failed. Sleeping 60 seconds and trying again"
+  sleep 60
+done
+
+if [ "$pdb_dir" == "" ] ; then
+  echo "Error unable to uncompress /oasis/tscc/scratch/$USER/celpp/pdb/latest_pdb to $TMPDIR"
+  exit 1
+fi
+echo "PDB dir: $pdb_dir"
+cd $pdb_dir
+if [ $? != 0 ] ; then
+  echo "Error unable to cd to $pdb_dir"
+  exit 2
+fi
+echo "Uncompressing pdb files"
+
+/usr/bin/time -p find . -name *.gz -exec gunzip {} \;
+
+export MGL_ROOT=/usr/local/mgltools/
+export PATH=$PATH:/opt/UCSF/Chimera64-1.10.2/bin
+
+singularity run --bind /oasis --bind /proc --bind /state $HOME/d3r.img --stage evaluation,postevaluation --pdbdb $pdb_dir --evaluation evaluate.py --ftpconfig $HOME/box.config --rdkitpython /opt/miniconda2 --log DEBUG --createweekdir --email <UCSD EMAIL ADDRESS> --smtpconfig $HOME/smtp.config --websiteserviceconfig $HOME/rest.config /oasis/tscc/scratch/$USER/celpp/data
+ecode=$?
+
+echo "Done time is `date` and exit code is: $ecode"
+
+exit $ecode
+```
+
+
+Make `$HOME/bin/evaluation.qsub executable` by running:
+
+```Bash
+chmod a+x $HOME/bin/evaluation.qsub
+```
+
 
 ### Step 11 Add Evaluation generation job to [cron][cron]
 
