@@ -20,7 +20,7 @@ chmod a+x $HOME/bin/d3r.img
 
 ### Step 2 Create a celpp directory on Oasis filesystem
 
-Create directories on [TSCC][tscc] Oasis filesystem by running these commands:
+Log into [TSCC][tscc] and create directories on [TSCC][tscc] Oasis filesystem by running these commands:
 
 ```Bash
 mkdir -p /oasis/tscc/scratch/$USER/data
@@ -140,7 +140,7 @@ chmod a+x $HOME/bin/pdb-data-updater.qsub
 
 ### Step 5 Add [pdb][pdb] job script to [cron][cron]
 
-This will run the pdb download at 8pm every Tuesday.
+This will run the pdb download at 8pm every Tuesday. Add the following to [cron][cron] on the [TSCC][tscc] login node, its easiest to put all the crons on the same login node:
 
 ```Bash
 0 20 * * 2 /opt/torque/bin/qsub /home/$USER/bin/pdb-data-updater.qsub
@@ -253,7 +253,8 @@ chmod a+x $HOME/bin/genchallenge.qsub
 
 ### Step 9 Add Challenge generation job to [cron][cron]
 
-Add this to [cron][cron] which will run **genchallenge.qsub** script we created in Step 8 at 9:01pm on Friday nights.
+Add this to [cron][cron] which will run **genchallenge.qsub** script we created in Step 8 at 9:01pm on Friday nights. Add the following to [cron][cron] on the [TSCC][tscc] login node, its easiest to put all the crons on the same login node:
+
 
 ```Bash
 1 21 * * 5 . $HOME/.bash_profile;/opt/torque/bin/qsub $HOME/bin/genchallenge.qsub 
@@ -349,7 +350,8 @@ chmod a+x $HOME/bin/evaluation.qsub
 
 ### Step 11 Add Evaluation generation job to [cron][cron]
 
-Add this to [cron][cron] which will run **evaluation.qsub** script we created in previous step at 1am on Wednesday morning.
+Add this to [cron][cron] which will run **evaluation.qsub** script we created in previous step at 1am on Wednesday morning. Add the following to [cron][cron] on the [TSCC][tscc] login node, its easiest to put all the crons on the same login node:
+
 
 ```Bash
 0 1 * * 3 /opt/torque/bin/qsub $HOME/bin/evaluation.qsub
