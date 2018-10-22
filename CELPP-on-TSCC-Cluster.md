@@ -10,6 +10,12 @@ This page provides steps and tasks to run CELPP on [Triton Shared Computing Clus
 
 The easiest way to get CELPP running on [TSCC][tscc] cluster is to create a [Singularity][singularity] image. Instructions for this can be found [here](Creating-D3R-Singularity-image-to-run-D3R-on-compute-clusters)
 
+One above is done, upload this image file to [TSCC][tscc] cluster and put in `~/bin` directory. Then run the following (assuming the image file is named **d3r.img**):
+
+```Bash
+chmod a+x ~/bin/d3r.img
+``` 
+
 ### Step 2 Create a celpp directory on Oasis filesystem
 
 Create the following directories on [TSCC][tscc] Oasis filesystem:
