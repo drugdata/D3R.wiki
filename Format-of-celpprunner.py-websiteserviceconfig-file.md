@@ -1,6 +1,6 @@
-[ftp]: https://en.wikipedia.org/wiki/File_Transfer_Protocol
+[rest]: https://en.wikipedia.org/wiki/Representational_state_transfer
 
-The `--ftpconfig` parameter of [celpprunner.py](celpprunner.py) expects a file with the following format:
+The `--websiteserviceconfig` parameter of [celpprunner.py](celpprunner.py) expects a file with the following format:
 
 ```Bash
 [websiteservice]
