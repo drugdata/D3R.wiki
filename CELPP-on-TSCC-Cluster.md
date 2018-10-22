@@ -1,6 +1,8 @@
 [tscc]: http://www.sdsc.edu/support/user_guides/tscc-quick-start.html
 [singularity]: https://www.sylabs.io/singularity/
 [pdb]: https://www.rcsb.org/
+[tar]: https://en.wikipedia.org/wiki/Tar
+[rsync]: https://en.wikipedia.org/wiki/Rsync
 
 This page provides steps and tasks to run CELPP on [Triton Shared Computing Cluster (TSCC)][tscc] cluster
 
@@ -20,7 +22,9 @@ Create the following directories on [TSCC][tscc] Oasis filesystem:
 ```
 These directories will store the copy of the [pdb][pdb] as well as the outputs of the runs of CELPP.
 
-### Step 3 Create pdb download script
+### Step 3 Create [pdb][pdb] download script
+
+The following script downloads the [pdb][pdb] using [rsync][rsync] and [tars][tar] up the data into a single file for each week since the oasis filesystem has problems with lots of little files. 
 
 Write the following code to a file named ~/bin/pdb-data-updater.sh on [TSCC][tscc] cluster:
 
@@ -44,7 +48,7 @@ dest_dir="$2/pdb"
 # TODO: If $dest_dir/latest_pdb exists and points to a
 #       pdb entry, need to copy that tar file to
 #       $base_dir, uncompress it and move its contents
-#       into $pdb_dir folder so that the rsynce will
+#       into $pdb_dir folder so that the rsync will
 #       run faster
 #
 
