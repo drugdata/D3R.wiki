@@ -1,3 +1,5 @@
+[ftp]: https://en.wikipedia.org/wiki/File_Transfer_Protocol
+
 The `--ftpconfig` parameter of `celpprunner.py` expects a file with the following format:
 
 ```Bash
@@ -10,20 +12,27 @@ submissionpath <SUBMISSION DIRECTORY>
 ```
 * **\<HOSTNAME\>**
 
+   Address of of the [ftp][ftp] server. This can be an ip address or a domain name
+
 * **\<USERNAME\>**
+
+   Username to use to authenticate with the [ftp][ftp] server.
 
 * **\<PASSWORD\>**
 
+   Password to use to authenticate with the [ftp][ftp] server.
+
 * **\<CELPP DIRECTORY\>**
+
+   Directory on remote server where backup data from the CELPP processing is uploaded by each task. This directory structure will mimic the structure for CELPP ie `<YEAR>/dataset.week.<#>/stage.1...`
 
 * **\<CHALLENGE DIRECTORY\>**
 
+   Directory where [challenge data packages](Challenge-data-file-structure) are uploaded to.
+
 * **\<SUBMISSION DIRECTORY\>**
 
-
-
-
-
+   Directory where users upload their docking submissions.
 
 **Example:**
 
