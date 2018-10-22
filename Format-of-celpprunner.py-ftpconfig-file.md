@@ -44,3 +44,5 @@ path /celpp
 challengepath /challenge
 submissionpath /submissions
 ```
+
+**NOTE:** More information about this can be found by running `celpprunner.py --help`
