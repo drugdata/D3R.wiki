@@ -4,6 +4,7 @@
 [tar]: https://www.gnu.org/software/tar/
 [rsync]: https://en.wikipedia.org/wiki/Rsync
 [openeye]: https://www.eyesopen.com/
+[cron]: https://en.wikipedia.org/wiki/Cron
 
 This page provides steps and tasks to run CELPP on [Triton Shared Computing Cluster (TSCC)][tscc] cluster
 
@@ -138,7 +139,7 @@ Make the above script executable by running:
 chmod a+x ~/bin/pdb-data-updater.qsub
 ```
 
-### Step 5 Add [pdb][pdb] job script to cron
+### Step 5 Add [pdb][pdb] job script to [cron][cron]
 
 This will run the pdb download at 8pm every Tuesday.
 
@@ -251,7 +252,7 @@ Make `~/bin/genchallenge.qsub executable` by running:
 chmod a+x ~/bin/genchallenge.qsub
 ```
 
-### Step 9 Add Challenge generation job to cron
+### Step 9 Add Challenge generation job to [cron][cron]
 
 Add this to [cron][cron] which will run **genchallenge.qsub** script we created in Step 8 at 9:01pm on Friday nights.
 
@@ -261,7 +262,7 @@ Add this to [cron][cron] which will run **genchallenge.qsub** script we created 
 
 ### Step 10 Create Evaluation job script
 
-### Step 11 Add Evaluation generation job to cron
+### Step 11 Add Evaluation generation job to [cron][cron]
 
 
 
