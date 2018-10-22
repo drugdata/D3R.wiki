@@ -10,6 +10,7 @@
 [pip]: https://pypi.python.org/pypi/pip
 [vagrant]: https://www.vagrantup.com/
 [virtualbox]: https://www.virtualbox.org/wiki/VirtualBox
+[ssh]: https://en.wikipedia.org/wiki/Secure_Shell
 
 
 This page describes steps to follow to create a D3R [Singularity][singularity] image that allows one to run **CELPP** on any environment with [Singularity][singularity]. Please note you still need to have valid licenses for the commercial software tools used by **CELPP** ([Schrodinger][schrodinger] & [OpenEye][openeye]).
