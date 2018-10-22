@@ -1,7 +1,7 @@
 [tscc]: http://www.sdsc.edu/support/user_guides/tscc-quick-start.html
 [singularity]: https://www.sylabs.io/singularity/
 [pdb]: https://www.rcsb.org/
-[tar]: https://en.wikipedia.org/wiki/Tar
+[tar]: https://www.gnu.org/software/tar/
 [rsync]: https://en.wikipedia.org/wiki/Rsync
 
 This page provides steps and tasks to run CELPP on [Triton Shared Computing Cluster (TSCC)][tscc] cluster
