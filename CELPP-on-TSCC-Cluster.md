@@ -6,7 +6,7 @@
 
 This page provides steps and tasks to run CELPP on [Triton Shared Computing Cluster (TSCC)][tscc] cluster
 
-### Step 1 Creation Singularity D3R Image
+### Step 1 Creation of Singularity D3R Image
 
 The easiest way to get CELPP running on [TSCC][tscc] cluster is to create a [Singularity][singularity] image. Instructions for this can be found [here](Creating-D3R-Singularity-image-to-run-D3R-on-compute-clusters)
 
