@@ -102,3 +102,31 @@ Make the above script executable by running:
 ```Bash
 chmod a+x ~/bin/pdb-data-updater.sh
 ```
+
+### Step 4 Create [pdb][pdb] job script to run on [TSCC][tscc]
+
+```Bash
+#!/bin/bash
+
+#PBS -q condo
+#PBS -N pdbdownload
+#PBS -l nodes=1:ppn=1
+#PBS -l walltime=4:00:00
+#PBS -j oe
+#PBS -o /oasis/tscc/scratch/<USER>/celpp/joblogs/pdbdownload.$PBS_JOBID.out
+#PBS -w /oasis/tscc/scratch/<USER>/celpp
+#PBS -V
+#PBS -M <UCSD EMAIL ADDRESS>
+#PBS -m abe
+#PBS -A <ACCOUNT>
+
+/usr/bin/time -v $HOME/bin/pdb-data-updater.sh /state/partition1/$USER/$PBS_JOBID /oasis/tscc/scratch/$USER/celpp
+```
+
+### Step 5 Add [pdb][pdb] job script to cron
+
+```Bash
+0 20 * * 2 /opt/torque/bin/qsub /home/$USER/bin/pdb-data-updater.qsub
+```
+
+
