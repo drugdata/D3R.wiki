@@ -145,11 +145,30 @@ This will run the pdb download at 8pm every Tuesday.
 0 20 * * 2 /opt/torque/bin/qsub /home/$USER/bin/pdb-data-updater.qsub
 ```
 
-### Step 6 Setup config files and needed license files
+### Step 6 Setup [Openeye][openeye] license file
+
+For [Openeye][openeye], the license file should be placed in `$HOME` directory and only be visible to the user. 
+
+Name this file `oe_license.txt` and run the following command to restrict visibility:
+
+```Bash
+chmod go-rwx $HOME/oe_license.txt
+```
+Also set the environment variable **OE_LICENSE** to `$HOME/oe_license.txt`. This can be done automatically by adding this to `~/.bash_profile` file:
+
+```Bash
+export OE_LICENSE=$HOME/oe_license.txt
+```
+
+### Step 7 Create CELPP configuration files
 
 Create the following configuration files in `$HOME` directory:
 
-[`box.config`](Format-of-celpprunner.py-ftpconfig-file)
+`box.config` -- [Click here for what to put in this file](Format-of-celpprunner.py-ftpconfig-file)
+
+`rest.config` -- [Click here for what to put in this file](Format-of-celpprunner.py-websiteserviceconfig-file)
+
+`smtp.config` -- [Click here for what to put in this file](Format-of-celpprunner.py-smtpconfig-file) 
 
 
 
