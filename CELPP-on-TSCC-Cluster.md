@@ -145,4 +145,11 @@ This will run the pdb download at 8pm every Tuesday.
 0 20 * * 2 /opt/torque/bin/qsub /home/$USER/bin/pdb-data-updater.qsub
 ```
 
+### Step 6 Setup config files and needed license files
+
+Create the following configuration files in `$HOME` directory:
+
+[`box.config`](Format-of-celpprunner.py-ftpconfig-file)
+
+
 
