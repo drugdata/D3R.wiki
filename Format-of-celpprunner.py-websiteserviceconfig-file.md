@@ -1,6 +1,7 @@
 [rest]: https://en.wikipedia.org/wiki/Representational_state_transfer
+[1.11.0]: https://github.com/drugdata/D3R/releases/tag/v1.11.0
 
-The `--websiteserviceconfig` parameter (added in [1.11.0][https://github.com/drugdata/D3R/releases/tag/v1.11.0]) of [celpprunner.py](celpprunner.py) expects a file with the following format:
+The `--websiteserviceconfig` parameter (added in [1.11.0][1.11.0]) of [celpprunner.py](celpprunner.py) expects a file with the following format:
 
 ```Bash
 [websiteservice]
