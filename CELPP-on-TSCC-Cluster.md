@@ -171,5 +171,97 @@ Create the following configuration files in `$HOME` directory:
 
 `smtp.config` -- [Click here for what to put in this file](Format-of-celpprunner.py-smtpconfig-file) 
 
+Be sure to restrict visibility of these files since they contain passwords with the following command:
+
+```Bash
+chmod go-rwx $HOME/box.config $HOME/rest.config $HOME/smtp.config
+```
+
+### Step 8 Create Challenge generation job script
+
+Add the following to `~/bin/genchallenge.qsub` file replacing any **\<\>** text with valid values:
+
+```Bash
+#!/bin/bash
+
+#PBS -q home
+#PBS -N genchallenge
+#PBS -l nodes=1:ppn=3
+#PBS -l walltime=96:00:00
+#PBS -j oe
+#PBS -o /oasis/tscc/scratch/<USER>/celpp/joblogs/genchall.$PBS_JOBID.out
+#PBS -w /oasis/tscc/scratch/<USER>/celpp/testy
+#PBS -V
+#PBS -M <UCSD EMAIL ADDRESS>
+#PBS -m abe
+#PBS -A <ACCOUNT>
+
+module load python/1
+module load singularity
+
+export SCHRODINGER=/opt/schrodinger
+export SCHROD_LICENSE_FILE=<ADD SCHRODINGER LICENSE SERVER>
+
+echo "Current time is `date` ... createchallenge job"
+
+echo "Copying pdb from /oasis/tscc/scratch/$USER/celpp/pdb/latest_pdb to $TMPDIR"
+cd $TMPDIR
+
+pdb_dir=""
+for Y in `seq 1 10` ; do
+  /usr/bin/time -p tar -xf /oasis/tscc/scratch/$USER/celpp/pdb/latest_pdb 
+  ecode=$?
+  if [ $ecode == 0 ] ; then
+    pdb_dir=`find $TMPDIR -maxdepth 1 -name "pdb*" -type d`
+    break
+  fi
+  echo "`date` : Untar of pdb failed. Sleeping 60 seconds and trying again"
+  sleep 60
+done
+
+if [ "$pdb_dir" == "" ] ; then
+  echo "Error unable to uncompress /oasis/tscc/scratch/$USER/celpp/pdb/latest_pdb to $TMPDIR"
+  exit 1
+fi
+echo "PDB dir: $pdb_dir"
+cd $pdb_dir
+if [ $? != 0 ] ; then
+  echo "Error unable to cd to $pdb_dir"
+  exit 2
+fi
+echo "Uncompressing pdb files"
+
+/usr/bin/time -p find . -name *.gz -exec gunzip {} \;
+
+export MGL_ROOT=/usr/local/mgltools/
+export PATH=$PATH:/opt/UCSF/Chimera64-1.10.2/bin
+
+singularity run --bind /oasis --bind /proc --bind /state $HOME/d3r.img --importsleep 1200 --importretry 144 --blastnfiltertimeout 72000 --stage createchallenge --pdbdb $pdb_dir --compinchi http://ligand-expo.rcsb.org/dictionaries --ftpconfig $HOME/box.config --rdkitpython /opt/miniconda2 --log DEBUG --createweekdir --email <UCSD EMAIL ADDRESS> --smtpconfig $HOME/smtp.config /oasis/tscc/scratch/$USER/celpp/data
+
+ecode=$?
+
+echo "Done time is `date` and exit code is: $ecode"
+
+exit $ecode
+```
+
+Make `~/bin/genchallenge.qsub executable` by running:
+
+```Bash
+chmod a+x ~/bin/genchallenge.qsub
+```
+
+### Step 9 Add Challenge generation job to cron
+
+Add this to [cron][cron] which will run **genchallenge.qsub** script we created in Step 8 at 9:01pm on Friday nights.
+
+```Bash
+1 21 * * 5 . $HOME/.bash_profile;/opt/torque/bin/qsub $HOME/bin/genchallenge.qsub 
+```
+
+### Step 10 Create Evaluation job script
+
+### Step 11 Add Evaluation generation job to cron
+
 
 
