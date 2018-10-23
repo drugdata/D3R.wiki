@@ -359,7 +359,7 @@ Add this to [cron][cron] which will run **evaluation.qsub** script we created in
 
 ### Step 12 Create external submission download script
 
-Write the following to `$HOME/extsubdownload_datamover.sh`:
+Write the following to `$HOME/bin/extsubdownload_datamover.sh`:
 
 ```Bash
 #!/bin/bash -l
