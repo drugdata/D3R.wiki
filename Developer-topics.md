@@ -10,6 +10,8 @@ This page contains developer information about [CELPP](CELPP)
 
 [Commandline scripts in D3R](D3R-scripts)
 
+[CELPP on TSCC Cluster](CELPP-on-TSCC-Cluster)
+
 [Creating D3R Singularity image to run D3R on compute clusters](Creating-D3R-Singularity-image-to-run-D3R-on-compute-clusters)
 
 # Building D3R
