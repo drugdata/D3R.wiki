@@ -23,6 +23,7 @@ chmod a+x $HOME/bin/d3r.img
 Log into [TSCC][tscc] and create directories on [TSCC][tscc] Oasis filesystem by running these commands:
 
 ```Bash
+mkdir -p $HOME/bin
 mkdir -p /oasis/tscc/scratch/$USER/data
 mkdir -p /oasis/tscc/scratch/$USER/pdb
 mkdir -p /oasis/tscc/scratch/$USER/archive
