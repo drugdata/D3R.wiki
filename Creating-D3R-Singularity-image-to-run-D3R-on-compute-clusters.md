@@ -68,4 +68,7 @@ and you should see output like so (the version might be different)
 ```Bash
 celpprunner.py 1.10.0
 ```
-
+After copying the image, logout of vagrant and shut down the vagrant machine
+```Bash
+vagrant suspend
+```
