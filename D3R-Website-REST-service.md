@@ -11,8 +11,10 @@ This page describes the format of the REST service that CELPP needs to call to p
           }
   'portal_name': 'd3r',
   'version': '<VERSION OF CELPP/D3R that generated these results ie 1.10.0>',
+  'schrodinger_version': '<VERSION OF SCHRODINGER USED FOR EVALUATIONS'>,
   'source': '<SERVER THAT GENERATED RESULTS>',
   'submission_folder': '<SUBMISSION FOLDER WITH stage.# prefix AND .extsubmission SUFFIX REMOVED'>,
+  'targets_user': '<number of target submitted by user>',
   'week': '<CELPP WEEK>',
   'year': '<YEAR>'
 }
@@ -41,8 +43,10 @@ This page describes the format of the REST service that CELPP needs to call to p
                         u'hiTanimoto_dis': 7.73814417271632},
   u'portal_name': u'd3r',
   u'version': '1.10.0',
+  u'schrodinger_version': u'2016-2, Build 14',
   u'source': u'production',
   u'submission_folder': u'blahblah',
+  u'targets_user': 22,
   u'week': 27,
   u'year': 2018}
 
